@@ -1,0 +1,1579 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>اللحية في الإسلام — গবেষণা প্রতিবেদন</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700;800&family=Amiri:ital,wght@0,400;0,700;1,400&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#fbfbf9; --surface:#ffffff; --surface-2:#f3f1ea; --ink:#1d1a15; --ink-2:#4c463c; --ink-3:#7a7263;
+        --line:#e2ddd0; --line-strong:#c9c2ae;
+        --accent:#0e5b3f; --accent-soft:#e3efe8; --accent-ink:#0a4630;
+        --gold:#9a6a14; --gold-soft:#f6ecd4;
+        --red:#9c2b1e; --red-soft:#f8e7e3;
+        --amber:#8a5a08; --amber-soft:#f7ecd2;
+        --green:#1c6b3c; --green-soft:#e4f0e6;
+        --shadow:0 1px 2px rgba(29,26,21,.05),0 8px 24px -12px rgba(29,26,21,.14);
+        --radius:14px;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#14120e; --surface:#1d1a14; --surface-2:#26221a; --ink:#efe9db; --ink-2:#c9c0ab; --ink-3:#9a917c;
+          --line:#37321f; --line-strong:#4c4630;
+          --accent:#4cc08a; --accent-soft:#173427; --accent-ink:#8fd9b4;
+          --gold:#e0aa4e; --gold-soft:#33270f;
+          --red:#e08a7d; --red-soft:#3a1d17;
+          --amber:#e0b45e; --amber-soft:#33270f;
+          --green:#7cc794; --green-soft:#17301f;
+          --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.6);
+        }
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+      body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Serif Bengali",serif;font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased}
+      [lang="ar"],.ar{font-family:"Amiri","Noto Serif Bengali",serif}
+      .ui{font-family:"Hind Siliguri",sans-serif}
+      a{color:var(--accent);text-decoration:none}
+      a:hover{text-decoration:underline}
+      button,[role="button"],summary{min-height:2.25rem}
+      ::selection{background:var(--accent-soft)}
+
+      /* ---------- progress ---------- */
+      #progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:60}
+
+      /* ---------- hero ---------- */
+      .hero{border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--surface) 0%,var(--bg) 100%)}
+      .hero-in{max-width:1060px;margin:0 auto;padding:52px 24px 40px}
+      .hero .kicker{font-family:"Hind Siliguri",sans-serif;font-size:.82rem;letter-spacing:.14em;color:var(--accent);font-weight:600;text-transform:uppercase}
+      .hero h1{font-family:"Amiri",serif;font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.35;margin:.35em 0 .1em;font-weight:700}
+      .hero .sub{font-size:clamp(1.15rem,2.6vw,1.45rem);font-weight:600;color:var(--ink);margin:0 0 6px}
+      .hero .lede{color:var(--ink-2);max-width:46em;margin:10px 0 0;font-size:1.02rem}
+      .meta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+      .meta-chip{font-family:"Hind Siliguri",sans-serif;font-size:.82rem;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:5px 13px;color:var(--ink-2)}
+      .meta-chip b{color:var(--ink)}
+
+      /* ---------- layout ---------- */
+      .layout{max-width:1060px;margin:0 auto;padding:0 24px 80px;display:grid;grid-template-columns:230px 1fr;gap:44px}
+      @media (max-width:860px){.layout{grid-template-columns:1fr;gap:0}}
+      nav.toc{position:sticky;top:20px;align-self:start;padding-top:36px}
+      @media (max-width:860px){nav.toc{position:static;padding-top:22px}}
+      nav.toc .toc-title{font-family:"Hind Siliguri",sans-serif;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:0 0 10px}
+      nav.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}
+      nav.toc li{margin:2px 0}
+      nav.toc a{display:flex;gap:9px;align-items:baseline;color:var(--ink-2);font-size:.93rem;line-height:1.5;padding:7px 10px;border-radius:8px;border-left:3px solid transparent}
+      nav.toc a:hover{text-decoration:none;background:var(--surface-2)}
+      nav.toc a.active{color:var(--accent-ink);background:var(--accent-soft);border-left-color:var(--accent);font-weight:600}
+      nav.toc a .n{font-family:"Hind Siliguri",sans-serif;font-size:.75rem;color:var(--ink-3);min-width:1.1em}
+      nav.toc a.active .n{color:var(--accent)}
+      @media (max-width:860px){nav.toc ol{display:flex;flex-wrap:wrap;gap:6px}nav.toc a{border:1px solid var(--line);border-left:1px solid var(--line);background:var(--surface)}nav.toc a.active{border-color:var(--accent)}}
+
+      main{min-width:0}
+      section{padding-top:44px;scroll-margin-top:16px}
+      section:first-of-type{padding-top:36px}
+      h2{font-size:1.55rem;line-height:1.45;margin:0 0 6px;font-weight:700;display:flex;gap:12px;align-items:baseline}
+      h2 .num{font-family:"Hind Siliguri",sans-serif;color:var(--accent);font-size:1.05rem;font-weight:700}
+      h3{font-size:1.18rem;margin:30px 0 6px;font-weight:700;line-height:1.55}
+      h4{font-size:1.02rem;margin:20px 0 4px;font-weight:700}
+      p{margin:.55em 0}
+      .sec-lede{color:var(--ink-2)}
+      hr.sep{border:none;border-top:1px solid var(--line);margin:0}
+
+      /* ---------- position map ---------- */
+      .pos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 6px}
+      @media (max-width:760px){.pos-grid{grid-template-columns:1fr}}
+      .pos{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 14px;box-shadow:var(--shadow)}
+      .pos .tag{font-family:"Hind Siliguri",sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.06em;padding:3px 10px;border-radius:999px;display:inline-block}
+      .pos.p1 .tag{background:var(--gold-soft);color:var(--gold)}
+      .pos.p2 .tag{background:var(--amber-soft);color:var(--amber)}
+      .pos.p3 .tag{background:var(--red-soft);color:var(--red)}
+      .pos h3{margin:10px 0 4px;font-size:1.05rem}
+      .pos p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+      /* ---------- scholar cards ---------- */
+      .filterbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+      .fbtn{font-family:"Hind Siliguri",sans-serif;font-size:.88rem;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:7px 16px;cursor:pointer;min-height:2.25rem}
+      .fbtn:hover{border-color:var(--accent);color:var(--accent-ink)}
+      .fbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+      @media (prefers-color-scheme: dark){.fbtn.on{color:#0c241a}}
+      .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:16px 0;box-shadow:var(--shadow)}
+      .card.hide{display:none}
+      .card-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+      .card h3{margin:0;font-size:1.14rem}
+      .badges{display:flex;gap:6px;flex-wrap:wrap}
+      .badge{font-family:"Hind Siliguri",sans-serif;font-size:.72rem;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap}
+      .badge.pos-permit{background:var(--gold-soft);color:var(--gold)}
+      .badge.pos-mid{background:var(--amber-soft);color:var(--amber)}
+      .badge.pos-prohibit{background:var(--red-soft);color:var(--red)}
+      .badge.verified{background:var(--green-soft);color:var(--green)}
+      .badge.index{background:var(--surface-2);color:var(--ink-3);border:1px solid var(--line)}
+      .badge.unverified{background:var(--red-soft);color:var(--red)}
+      .src-line{font-family:"Hind Siliguri",sans-serif;font-size:.85rem;color:var(--ink-3);margin:4px 0 0}
+      .card p{font-size:.98rem}
+      blockquote.arq{direction:rtl;text-align:right;font-family:"Amiri",serif;font-size:1.28rem;line-height:2.05;background:var(--surface-2);border-radius:10px;padding:16px 20px;margin:14px 0;color:var(--ink)}
+      blockquote.arq.small{font-size:1.12rem;line-height:1.95}
+      .link-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+      .ext-link{font-family:"Hind Siliguri",sans-serif;font-size:.86rem;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-strong);border-radius:8px;padding:7px 13px;color:var(--accent-ink);background:var(--surface);min-height:2.25rem}
+      .ext-link:hover{text-decoration:none;border-color:var(--accent);background:var(--accent-soft)}
+      .warn{background:var(--amber-soft);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:.94rem;margin:12px 0}
+      .warn b{color:var(--amber)}
+      .note-box{background:var(--accent-soft);border-radius:10px;padding:14px 18px;font-size:.96rem;margin:14px 0}
+      .danger-box{background:var(--red-soft);border-radius:10px;padding:16px 20px;margin:16px 0}
+      .danger-box h3{margin-top:0;color:var(--red)}
+
+      /* ---------- tables ---------- */
+      .tbl-wrap{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+      table{border-collapse:collapse;width:100%;font-size:.94rem}
+      th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+      th{font-family:"Hind Siliguri",sans-serif;font-size:.8rem;letter-spacing:.04em;color:var(--ink-3);background:var(--surface-2);font-weight:600}
+      tr:last-child td{border-bottom:none}
+      td .ar{font-size:1.05rem}
+      @media (max-width:640px){
+        .tbl-wrap{border:none;background:transparent;overflow:visible}
+        table,tbody,tr,td{display:block;width:100%}
+        thead{display:none}
+        tr{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;padding:8px 4px}
+        td{border-bottom:1px dashed var(--line);padding:8px 14px}
+        td:last-child{border-bottom:none}
+        td::before{content:attr(data-label);display:block;font-family:"Hind Siliguri",sans-serif;font-size:.72rem;color:var(--ink-3);letter-spacing:.05em;margin-bottom:2px}
+      }
+
+      /* ---------- lists / misc ---------- */
+      ul.tight,ol.tight{margin:.4em 0 .8em;padding-left:1.4em}
+      ul.tight li,ol.tight li{margin:.3em 0}
+      .legend{display:flex;flex-wrap:wrap;gap:14px;font-family:"Hind Siliguri",sans-serif;font-size:.83rem;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:16px 0}
+      .legend span{display:inline-flex;align-items:center;gap:7px}
+      .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+      .dot.v{background:var(--green)} .dot.i{background:var(--ink-3)} .dot.u{background:var(--red)}
+      .copy-btn{font-family:"Hind Siliguri",sans-serif;font-size:.82rem;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);border-radius:8px;padding:6px 13px;cursor:pointer;min-height:2.25rem}
+      .copy-btn:hover{border-color:var(--accent);color:var(--accent-ink)}
+      .copy-btn.done{border-color:var(--green);color:var(--green)}
+      .biblio-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin:14px 0;box-shadow:var(--shadow)}
+      .biblio-group h3{margin-top:0}
+      .src-list{list-style:none;margin:0;padding:0;counter-reset:src}
+      .src-list li{padding:12px 0;border-bottom:1px solid var(--line);font-size:.94rem;display:flex;gap:12px}
+      .src-list li:last-child{border-bottom:none}
+      .src-list .sn{font-family:"Hind Siliguri",sans-serif;font-weight:700;color:var(--accent);min-width:1.6em}
+      .src-list .url{word-break:break-all;font-size:.82rem;color:var(--ink-3);font-family:"Hind Siliguri",sans-serif}
+      footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;color:var(--ink-3);font-size:.88rem;font-family:"Hind Siliguri",sans-serif}
+      .kbd-note{font-size:.9rem;color:var(--ink-2)}
+      .two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+      @media (max-width:700px){.two-col{grid-template-columns:1fr}}
+      .mini-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+      .mini-card h4{margin-top:0}
+      .mini-card p{font-size:.93rem;color:var(--ink-2)}
+      .flow{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin:16px 0;box-shadow:var(--shadow)}
+      .flow .step{background:var(--surface-2);border-radius:10px;padding:12px 16px;font-size:.96rem}
+      .flow .step b{color:var(--accent-ink)}
+      .flow .arr{text-align:center;color:var(--accent);font-size:1.25rem;line-height:1.3;font-family:"Hind Siliguri",sans-serif}
+    </style>
+  </head>
+  <body>
+    <div id="progress"></div>
+
+    <header class="hero">
+      <div class="hero-in">
+        <p class="kicker">গবেষণা প্রতিবেদন · Research Report</p>
+        <h1 lang="ar" dir="rtl" style="text-align:left">اللحية في الإسلام</h1>
+        <p class="sub">দাড়ি বিষয়ে মিশরীয় ওলামাদের অবস্থান, দালালাতুল ইকতিরান বিতর্ক, খণ্ডন-গ্রন্থ ও এক মুষ্টির কম ছাঁটার দলিল — যাচাইকৃত সূত্রসহ</p>
+        <p class="lede">এই প্রতিবেদনটি «اللحية في الإسلام» শীর্ষক মাকালার (গবেষণা-প্রবন্ধ) জন্য প্রস্তুত। এতে ছয়টি প্রশ্নের উত্তর আলাদা আলাদা দেওয়া হয়েছে: (১) শেভ বৈধ বলেন এমন মিশরীয় ওলামা ও তাঁদের লিখিত বই/ফতোয়া, (২) তাঁদের মূল দলিল দালালাতুল ইকতিরান ও দশ ফিতরাত হাদীসের উসূলী মূল্যায়ন, (৩) সেই অবস্থানের জবাবে লিখিত খণ্ডন-গ্রন্থ, (৪) এক মুষ্টির (قبضة) কম দাড়ি রাখার পক্ষে কোনো দলিল বা লিখিত সূত্র আছে কিনা, (৫) দারুল ইফতা থেকে আলাদা করে আল-আজহার আল-শরীফের নিজস্ব প্রাতিষ্ঠানিক ফতোয়া আছে কিনা, এবং (৬) সালাফ-মুতাকাদ্দিমীন ও চার মাযহাবে এক মুষ্টি রাখা ওয়াজিব হওয়া নিয়ে ইখতিলাফ আছে কিনা। এর সঙ্গে আছে ই‘ফার আমর (ওয়াজিব নাকি মুস্তাহাব) নিয়ে স্বতন্ত্র বিভাগ এবং হানাফী মাযহাবের স্তরভিত্তিক পূর্ণাঙ্গ বিশ্লেষণ — সালাহ আবুল হাজ্জের «رفع المرية»-সহ। প্রতিটি বই ও লিংকের যাচাই-মর্যাদা স্পষ্টভাবে চিহ্নিত করা হয়েছে।</p>
+        <div class="meta-row">
+          <span class="meta-chip">গবেষণার তারিখ: <b>২৮–২৯ নভেম্বর ২০২৬</b> · চূড়ান্ত সংস্করণ</span>
+          <span class="meta-chip">বিষয়: <b>اللحية في الإسلام</b></span>
+          <span class="meta-chip">সূত্র: <b>আরবি · বাংলা · ইংরেজি</b></span>
+          <span class="meta-chip">লিংক যাচাই: <b>verified live / index / অযাচাইকৃত</b></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav class="toc" aria-label="সূচিপত্র">
+        <p class="toc-title">সূচিপত্র</p>
+        <ol>
+          <li><a href="#summary"><span class="n">১</span>সারসংক্ষেপ: তিনটি অবস্থান</a></li>
+          <li><a href="#egypt"><span class="n">২</span>মিশরীয় ওলামাদের অবস্থান</a></li>
+          <li><a href="#azhar"><span class="n">৩</span>আল-আজহারের নিজস্ব অবস্থান</a></li>
+          <li><a href="#iqtiran"><span class="n">৪</span>দালালাতুল ইকতিরান বিতর্ক</a></li>
+          <li><a href="#rebuttals"><span class="n">৫</span>খণ্ডন-গ্রন্থসমূহ</a></li>
+          <li><a href="#ifa"><span class="n">৬</span>ই‘ফা: আমর ওয়াজিব নাকি মুস্তাহাব</a></li>
+          <li><a href="#qabda"><span class="n">৭</span>এক মুষ্টির কম ছাঁটা</a></li>
+          <li><a href="#ijma"><span class="n">৮</span>ইজমা‘ দাবির পরীক্ষা ও হলকের ওজন</a></li>
+          <li><a href="#hanafi"><span class="n">৯</span>হানাফী মাযহাবে কবযা: স্তরে স্তরে</a></li>
+          <li><a href="#qabda-ikhtilaf"><span class="n">১০</span>কবযা ওয়াজিব? সালাফ ও চার মাযহাব</a></li>
+          <li><a href="#sarih"><span class="n">১১</span>সরীহ প্রমাণের পরীক্ষা</a></li>
+          <li><a href="#usul"><span class="n">১২</span>উসূল অডিট: কবযা-ওয়াজিবের ইস্তিনবাত</a></li>
+          <li><a href="#modern"><span class="n">১৩</span>আধুনিক ফতোয়া কেন্দ্রসমূহ</a></li>
+          <li><a href="#ready"><span class="n">১৪</span>তৈরি উত্তর</a></li>
+          <li><a href="#biblio"><span class="n">১৫</span>মাকালার গ্রন্থপঞ্জি</a></li>
+          <li><a href="#unverified"><span class="n">১৬</span>যা যাচাই করা যায়নি</a></li>
+          <li><a href="#sources"><span class="n">১৭</span>সূত্র তালিকা</a></li>
+        </ol>
+      </nav>
+
+      <main>
+        <!-- ================= SUMMARY ================= -->
+        <section id="summary">
+          <h2><span class="num">১</span> সারসংক্ষেপ — তিনটি স্বতন্ত্র অবস্থান</h2>
+          <p class="sec-lede">দাড়ি-বিতর্কে তিনটি আলাদা অবস্থান গুলিয়ে ফেললে পুরো আলোচনা ভুল বোঝা হয়। মাকালায় এই তিনটিকে আলাদা রাখা জরুরি:</p>
+          <div class="pos-grid">
+            <div class="pos p1">
+              <span class="tag">অবস্থান ১ · ইবাহা / ‘আদত</span>
+              <h3>দাড়ি রাখা ওয়াজিব নয়, ক্লিন-শেভে গুনাহ নেই</h3>
+              <p>শায়খ মাহমূদ শালতূত, মুহাম্মদ আবূ যাহরা, জাদুল হক ও ড. আলী জুমআ — এবং দারুল ইফতা আল-মিসরিয়্যার প্রাতিষ্ঠানিক লাইন। যুক্তি: দাড়ি ‘ইবাদত নয়, পরিবেশ-নির্ভর ‘আদত (عادة)।</p>
+            </div>
+            <div class="pos p2">
+              <span class="tag">অবস্থান ২ · নদব / কারাহা</span>
+              <h3>সুন্নাহ-মুস্তাহাব; শেভ মাকরূহ — কিন্তু জায়েয নয়</h3>
+              <p>মু‘তামাদ শাফি‘ঈ মত এবং ইউসূফ আল-কারযাভীর মধ্যপন্থা। <b>লক্ষ্য করুন: এটি ক্লিন-শেভের অনুমতি নয়</b> — শেভকে মাকরূহ বলা হয়েছে, বৈধ বলা হয়নি।</p>
+            </div>
+            <div class="pos p3">
+              <span class="tag">অবস্থান ৩ · ওয়াজুব / তাহরীম</span>
+              <h3>দাড়ি বাড়ানো ওয়াজিব, শেভ হারাম</h3>
+              <p>জুমহূর — হানাফী, মালিকী ও হাম্বলীদের প্রচলিত বর্ণনা; আধুনিক যুগে ইবন বায, আল-আলবানী, যাকারিয়া কান্ধলভী ও মুহাম্মদ আল-মুকাদ্দিম। কব্জার নিচে ছাঁটাও তাঁদের মতে নিষিদ্ধ।</p>
+            </div>
+          </div>
+          <div class="legend" role="note">
+            <span><span class="dot v"></span><b>verified live</b> — এই গবেষণায় সরাসরি খুলে পড়া হয়েছে</span>
+            <span><span class="dot i"></span><b>index</b> — সার্চ-ইনডেক্সে পাওয়া, URL হুবহু নেওয়া; পূর্ণ পেজ খোলা হয়নি</span>
+            <span><span class="dot u"></span><b>অযাচাইকৃত</b> — বিখ্যাত বই, কিন্তু ফ্রি PDF লিংক যাচাই করা যায়নি</span>
+          </div>
+          <div class="note-box">
+            <b>প্রধান সিদ্ধান্তসমূহ:</b> (ক) আল-আজহারের নিজস্ব ফতোয়া কেন্দ্রের <b>প্রকাশিত কোনো প্রাতিষ্ঠানিক দাড়ি-ফতোয়া পাওয়া যায়নি</b>; আজহার-সংশ্লিষ্ট ব্যক্তিগত ফতোয়াগুলো দারুল ইফতার ২৩১০ নম্বর ফতোয়ার সঙ্গেই মূলত একমত (<a href="#azhar">বিভাগ ৩</a>)। (খ) ই‘ফার আমরকে সবাই ওয়াজিব অর্থে ধরেননি — জুমহূর ওয়াজিব, শাফিঈ মু‘তামাদে ই‘ফা সুন্নাহ/মানদূব (<a href="#ifa">বিভাগ ৬</a>)। (গ) এক মুষ্টি রাখা ওয়াজিব হওয়ার ব্যাপারে <b>মুতাকাদ্দিমীনদের ইজমা‘ নেই</b> — সীমা আছে কিনা তা নিয়েই সালাফদের মধ্যে মতভেদ ছিল (<a href="#qabda-ikhtilaf">বিভাগ ১০</a>); তবে কবযার কম থাকা অবস্থায় ছাঁটার <b>সরীহ (সুস্পষ্ট) অনুমতিও ধ্রুপদি কোনো পাঠে পাওয়া যায়নি</b> — “সীমা নির্ধারণ করেননি” ও “অতিরিক্ত লম্বা হলে ছাঁটা যাবে” থেকে সেই অনুমতি সরাসরি প্রমাণ হয় না (<a href="#sarih">বিভাগ ১১</a>)। (ঘ) কবযা-ওয়াজিব <b>নস্ নয়, তিন-ধাপের ইস্তিনবাত</b>; হানাফী কাঠামোতেও তা সর্বোচ্চ ওয়াজিবে যন্নী, এবং মাযহাবের ভেতরেই র‍্যাংক সুন্নাহ থেকে ওয়াজিব পর্যন্ত ছড়িয়ে আছে (<a href="#usul">বিভাগ ১২</a>, <a href="#hanafi">বিভাগ ৯</a>)। (ঙ) হলকে কারাহা-পক্ষ “কয়েকজন ব্যক্তি” নয় — শাফিঈ মাযহাবের মু‘তামাদ; তবে পূর্ণ ইবাহার পেছনে ধ্রুপদি কোনো মাযহাব নেই (<a href="#ijma">বিভাগ ৮</a>)। (চ) বিন বায ও লাজনা দায়িমা কবযা-শিবিরে <b>নন</b> — তাঁদের মতে কিছুই কাটা যাবে না। (ছ) “ছোট দাড়ির মত শুধু জামা‘আতে ইসলামীর” — এই দাবি বড় ফতোয়া-কেন্দ্রগুলোর অবস্থানের সামনে টেকে না (<a href="#modern">বিভাগ ১৩</a>)।
+          </div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= EGYPT ================= -->
+        <section id="egypt">
+          <h2><span class="num">২</span> মিশরীয় ওলামা যাঁরা শেভ বৈধ বলেন / দাড়িকে শুধু সুন্নাহ-মুস্তাহাব বলেন</h2>
+          <p class="sec-lede">নিচের কার্ডগুলো অবস্থান অনুযায়ী ফিল্টার করা যায়। প্রতিটি কার্ডে মূল বক্তব্য, উৎস (বই/ফতোয়া নম্বর/পৃষ্ঠা) এবং লিংকের যাচাই-মর্যাদা দেওয়া আছে।</p>
+
+          <div class="filterbar ui" role="group" aria-label="অবস্থান অনুযায়ী ফিল্টার">
+            <button class="fbtn on" data-filter="all">সবাই</button>
+            <button class="fbtn" data-filter="permit">শেভ বৈধ / ‘আদত-পন্থী</button>
+            <button class="fbtn" data-filter="mid">মধ্যম: কারাহা (শেভ জায়েয নয়)</button>
+          </div>
+
+          <article class="card" data-pos="permit">
+            <div class="card-head">
+              <h3>দারুল ইফতা আল-মিসরিয়্যা — ড. আলী জুমআ, ফতোয়া নং ২৩১০</h3>
+              <div class="badges"><span class="badge pos-permit">শেভে গুনাহ নেই</span><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p class="src-line">دار الإفتاء المصرية · «حكم حلق اللحية» · ২৬ জুন ২০১২ · ফতোয়াদাতা: فضيلة الأستاذ الدكتور علي جمعة محمد</p>
+            <p>প্রাতিষ্ঠানিক ফতোয়ার হুবহু মূল বক্তব্য:</p>
+            <blockquote class="arq" lang="ar" dir="rtl">إعفاء اللحية وقصُّ الشارب وسائر الهيئات لا إثم في تركها وإن كانت من المأثورات من هدي الرسول صلى الله عليه وآله وسلم؛ لأنها من شؤون العادات التي مردُّها إلى ما تستحسنه بيئة الشخص ويألفه الناس ويعتادونه كما يُفهم ذلك من قول النبي صلى الله عليه وآله وسلم: «عَشْرٌ مِنَ الْفِطْرَةِ: -وذكر منها- قَصّ الشَّارِبِ، وَإِعْفَاء اللِّحْيَةِ» رواه مسلم، فيُحمل الأمر فيها على الاستحباب.</blockquote>
+            <p>একই ফতোয়ার খুলাসা:</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">الحق الذي ترشد إليه السنة الشريفة وآداب الإسلام في الجملة أن أمر الملبس والمأكل وهيئة الإنسان الشخصية لا تدخل في العبادات التي يجب على المسلم وجوبًا شرعيًّا الالتزامُ بما ورد في شأنها… بل للمسلم أن يتبع فيها ما تستحسنه بيئته</blockquote>
+            <p>গুরুত্বপূর্ণ পর্যবেক্ষণ: ফতোয়াটি নিজেই স্বীকার করে যে একদল আলিম (আল-কাসানী, ইবনুল হুমাম, আল-হাসকাফী, আল-কুরতুবী, আন-নাফরাভী, ইবন তাইমিয়া ও মুতাআখখির হাম্বলীরা) ওয়াজুব বলেন, আর অপর দল ইরশাদ/ইস্তিহবাব বলেন — এবং দারুল ইফতা দ্বিতীয় দলকেই “أكثر العلماء”-র মত বলে রশীদ রিযা, আল-ইরাকী ও আন-নববীর বরাতে উপস্থাপন করে। <b>অর্থাৎ প্রাতিষ্ঠানিক ফতোয়া নিজেই ইজমা‘র দাবি অস্বীকার করে</b> (বিস্তারিত: <a href="#ijma">বিভাগ ৮</a>)।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://www.dar-alifta.org/ar/fatwa/details/12706/%d8%ad%d9%83%d9%85-%d8%ad%d9%84%d9%82-%d8%a7%d9%84%d9%84%d8%ad%d9%8a%d8%a9" target="_blank" rel="noopener">ফতোয়া ২৩১০ — dar-alifta.org ↗</a>
+              <a class="ext-link" href="https://www.dar-alifta.org/ar/Fatwa/Details/11541/حكم-حلق-اللحية-وأخذ-الوجه-بالفتلة-لمن-يعمل-حلاقا" target="_blank" rel="noopener">সংশ্লিষ্ট ফতোয়া: নাপিতের জন্য শেভ করা (index) ↗</a>
+            </div>
+            <p class="kbd-note">সংশ্লিষ্ট ফতোয়ায় নাপিতের পেশা প্রসঙ্গে বলা হয়েছে: <span class="ar" lang="ar">«حلق اللحية من الأمور المختلف فيها… يرى الشافعية أن حلقها مكروه»</span></p>
+          </article>
+
+          <article class="card" data-pos="permit">
+            <div class="card-head">
+              <h3>শায়খ মাহমূদ শালতূত <span class="ar" lang="ar">(ت 1383هـ)</span> — «الفتاوى»</h3>
+              <div class="badges"><span class="badge pos-permit">‘আদত-পন্থী</span><span class="badge index">index</span><span class="badge unverified">PDF অযাচাইকৃত</span></div>
+            </div>
+            <p class="src-line">«الفتاوى: دراسة لمشكلات المسلم المعاصر في حياته اليومية العامة» · প্রকাশক: দারুশ শুরূক / দারুল কালাম, কায়রো · প্রথম প্রকাশ ১৯৫৯ / ১৩৭৯هـ · দাড়ি-প্রসঙ্গ: পৃ. ১৯৯ / ২১০ (সংস্করণভেদে)</p>
+            <p>তাঁর অবস্থান (দারুল ইফতা কর্তৃক উদ্ধৃত):</p>
+            <blockquote class="arq" lang="ar" dir="rtl">والحَقُّ أن أمر اللباس والهيئات الشخصية -ومنها حلق اللحية- من العادات التي ينبغي أن ينزل المرء فيها على استحسان البيئة، فمن درجت بيئته على استحسان شيء منها كان عليه أن يساير بيئته، وكان خروجه عما أَلِف الناس فيها شذوذاً عن البيئة</blockquote>
+            <p>তাঁর যুক্তির কাঠামো তিনটি: <b>(ক)</b> ফিতরাহ-হাদীসের সব খাসলাতের হুকুম সুন্নিয়্যাহ/ইস্তিহবাব, দাড়িও তার একটি — <span class="ar" lang="ar">«إعفاء اللحية واحدة من هذا الخصال لا يعدو حُكمه حُكمها وهو السُّنية والاستحباب»</span>; <b>(খ)</b> মুশরিকদের বিরোধিতার ‘ইল্লত শুধু তাদের <b>ধর্মীয়</b> খাসাইসের ক্ষেত্রে প্রযোজ্য, সাধারণ আদতে নয়; <b>(গ)</b> আমর (আদেশসূচক শব্দ) কখনো ওয়াজুবের জন্য, কখনো ইরশাদের জন্য আসে।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://www.khizanat.com/book/ftawy-mahmud-shltut" target="_blank" rel="noopener">শামেলা-ভিত্তিক পাঠ্য — khizanat.com (index) ↗</a>
+              <a class="ext-link" href="https://shamela.ws/book/769/269" target="_blank" rel="noopener">সমালোচনামূলক সংকলনে উদ্ধৃতি, পৃ. ২৬৭ (index) ↗</a>
+            </div>
+            <p class="kbd-note">দ্বিতীয় লিংকটি «كتاب الآراء الفقهية المعاصرة المحكوم عليها بالشذوذ في العبادات»-এর পৃষ্ঠা — শালতূতের পৃ. ১৯৯-এর উদ্ধৃতি এখান থেকেও যাচাই করা যায়। বইটির স্বতন্ত্র ফ্রি PDF এই গবেষণায় যাচাই করা যায়নি।</p>
+          </article>
+
+          <article class="card" data-pos="permit">
+            <div class="card-head">
+              <h3>শায়খ জাদুল হক আলী জাদুল হক — ফতোয়া, ১৯৮১</h3>
+              <div class="badges"><span class="badge pos-permit">শেভ কাবীরা নয়</span><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p class="src-line">«فتاوى دار الإفتاء المصرية» ج2 ص166 · ১১ আগস্ট ১৯৮১ · শামেলা পাঠ্য</p>
+            <p>ফতোয়ার নীতিমালা (مبادئ) হুবহু:</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">١- إعفاء اللحية وعدم حلقها مأثور عن النبي… ٢- ما ترشد إليه السنة… أن أمر الملبس والمأكل وهيئة الإنسان الشخصية لا تدخل في العبادات… ٣- الأمر الوارد في إعفاء اللحية مختلف فيه بين الوجوب والسنة والندب</blockquote>
+            <p>প্রসঙ্গ ছিল পিতামাতার আদেশে শেভ করা — তিনি কুরআনের ক্বত‘ঈ ওয়াজিব (পিতামাতার সাথে সদাচরণ) কে বিতর্কিত সুন্নাহর উপর অগ্রাধিকার দিয়েছেন।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://shamela.ws/book/432/666" target="_blank" rel="noopener">فتاوى دار الإفتاء المصرية ج2 ص166 — shamela.ws (verified live) ↗</a>
+            </div>
+          </article>
+
+          <article class="card" data-pos="permit">
+            <div class="card-head">
+              <h3>শায়খ মুহাম্মদ আবূ যাহরা — «أصول الفقه»</h3>
+              <div class="badges"><span class="badge pos-permit">‘আদত-পন্থী</span><span class="badge verified">✓ উদ্ধৃতি verified live</span><span class="badge unverified">বইয়ের PDF অযাচাইকৃত</span></div>
+            </div>
+            <p>দারুল ইফতার ফতোয়া ২৩১০-এ (verified live) তাঁর বরাত এভাবে এসেছে:</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">ومثله الشيخ محمد أبو زهرة في كتابه: أصول الفقه، حيث اختار أن إطلاق اللحية من أمور العادات وليس من قبيل الشرعيات</blockquote>
+            <p>অর্থাৎ আবূ যাহরার মতে দাড়ি বাড়ানো ‘আদতের বিষয়, শর‘ঈয়্যাতের অন্তর্ভুক্ত নয়। তবে «أصول الفقه» বইটির স্বতন্ত্র PDF এই গবেষণায় যাচাই করা যায়নি — মাকালায় বরাত দিতে হলে ফতোয়া ২৩১০-এর উদ্ধৃতি হিসেবেই উল্লেখ করা নিরাপদ।</p>
+          </article>
+
+          <article class="card" data-pos="mid">
+            <div class="card-head">
+              <h3>ড. ইউসূফ আল-কারযাভী (মিশরে জন্ম, কাতারে কর্মজীবন)</h3>
+              <div class="badges"><span class="badge pos-mid">কারাহা — মধ্যম মত</span><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p class="src-line">«الحلال والحرام في الإسلام» · «فقه الطهارة» · IslamOnline-এ পুনঃপ্রকাশিত পাঠ্য</p>
+            <div class="warn"><b>সতর্কতা:</b> কারযাভীকে “শেভ জায়েয” তালিকায় রাখা ভুল হবে। তিনি ক্লিন-শেভের অনুমতি দেননি — তাঁর মত হলো শেভ <b>মাকরূহ</b>, এবং দাড়ি বাড়ানো <b>সুন্নাহ মুআক্কাদাহ</b>।</div>
+            <p>তিন মতের সার করে তাঁর তারজীহ:</p>
+            <blockquote class="arq" lang="ar" dir="rtl">نرى أن في حلق اللحية ثلاثة أقوال: قول بالتحريم وهو الذي ذكره ابن تيمية وغيره. وقول بالكراهة وهو الذي ذكر في الفتح عن عياض… وقول بالإباحة وهو الذي يقول به بعض علماء العصر. ولعل أوسطها أقربها وأعدلها -وهو القول بالكراهة- فإن الأمر لا يدل على الوجوب جزما وإن علل بمخالفة الكفار، وأقرب مثل على ذلك هو الأمر بصبغ الشيب مخالفة لليهود والنصارى، فإن بعض الصحابة لم يصبغوا، فدل على أن الأمر للاستحباب</blockquote>
+            <p>অন্য জায়গায় তিনি আধুনিক ‘আদত’-পন্থীদের সাথে স্পষ্ট দ্বিমত করেন: <span class="ar" lang="ar">«ذهب بعض مشايخ العصر إلى اعتبار إعفائها سنة من سنن العادات… وأنا أخالف هؤلاء، كما أخالف الأولين، وأرى: أنها سنة مؤكدة»</span>। তবে তিনি দাড়ির দৈর্ঘ্য-প্রস্থ থেকে কিছু নেওয়া (‘আইয়াযের বরাতে) জায়েয মনে করেন — বিস্তারিত <a href="#qabda">বিভাগ ৭</a>-এ।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://fiqh.islamonline.net/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%B4%D8%B9%D8%B1-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9/" target="_blank" rel="noopener">কারযাভী: দাড়ি থেকে নেওয়ার হুকুম — IslamOnline (verified live) ↗</a>
+            </div>
+          </article>
+
+          <div class="note-box">
+            <b>যাঁদের নামে নির্দিষ্ট দাড়ি-ফতোয়া যাচাই করা যায়নি:</b> মুহাম্মদ বাখীত আল-মুতী‘ঈ, হাসান মা’মূন, মুহাম্মদ সাইয়্যিদ তানতাভী ও শাওকী ‘আল্লাম — এঁদের নামে স্বতন্ত্র, উদ্ধৃতিযোগ্য দাড়ি-ফতোয়ার পাঠ্য বা PDF এই গবেষণায় পাওয়া যায়নি। তানতাভী/‘আল্লাম দারুল ইফতার প্রাতিষ্ঠানিক লাইনের সময়ে দায়িত্বে ছিলেন বলেই তাঁদের ব্যক্তিগত অনুমতি অনুমান করা যাবে না; মাকালায় এঁদের নাম “যাচাই হয়নি” হিসেবেই রাখতে হবে।
+          </div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= AZHAR ================= -->
+        <section id="azhar">
+          <h2><span class="num">৩</span> আল-আজহার আল-শরীফের নিজস্ব প্রাতিষ্ঠানিক অবস্থান — দারুল ইফতা থেকে আলাদা করে</h2>
+          <p class="sec-lede">অনুরোধ ছিল নির্দিষ্ট: দারুল ইফতা মিসরিয়্যা (বিশেষত ড. আলী জুমআর আমল, যাঁর কিছু ফতোয়া নিয়ে সমালোচনা হয়েছিল) আর আল-আজহার আল-শরীফ এক প্রতিষ্ঠান নয় — আজহারের <b>নিজস্ব</b> ফতোয়া কী বলে? এখানে আজহারের নিজস্ব অঙ্গসমূহের (مركز الأزهر العالمي للفتوى الإلكترونية, هيئة كبار العلماء, مجمع البحوث الإسلامية) প্রকাশিত অবস্থান এবং আজহার-সংশ্লিষ্ট ব্যক্তিদের ফতোয়া আলাদা করে দেওয়া হলো — প্রতিষ্ঠান বনাম ব্যক্তির পার্থক্য স্পষ্ট রেখে।</p>
+
+          <div class="danger-box">
+            <h3>প্রধান ফলাফল: ফতোয়া কেন্দ্রের প্রকাশিত কোনো দাড়ি-ফতোয়া পাওয়া যায়নি</h3>
+            <p>আজহার পোর্টাল (azhar.eg) থেকে কেন্দ্রের হোমপেজ <b>সরাসরি খুলে যাচাই করা হয়েছে</b> (verified live, ২৮ নভেম্বর ২০২৬)। সেখানে «بنك الفتاوى» একটি অনুরোধ-ভিত্তিক সেবা; প্রকাশিত ফতোয়ার তালিকায় (عبادات / معاملات / أحوال شخصية) দাড়ি বা حلق اللحية শিরোনামে কোনো আইটেম নেই, এবং ওয়েব-ইনডেক্সে «مركز الأزهر العالمي للفتوى + اللحية» অনুসন্ধানেও কেন্দ্রের কোনো দাড়ি-ফতোয়া আসেনি — যা এসেছে তা ইহরামের মহযূরাত সংক্রান্ত বক্তব্য মাত্র। অতএব সৎ উত্তর: <b>কবযা বিষয়ে তো বটেই, হলক আল-লিহইয়া বিষয়েও আল-আজহারের বর্তমান বৈশ্বিক ফতোয়া কেন্দ্রের কোনো প্রকাশিত প্রাতিষ্ঠানিক ফতোয়া এই গবেষণায় পাওয়া যায়নি।</b> কেউ “আজহার বলেছে কবযা ওয়াজিব/হারাম” দাবি করলে, কেন্দ্রের ফতোয়া-নম্বর বা লিংক ছাড়া তা গ্রহণযোগ্য নয়।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://azhar.eg/fatwacenter" target="_blank" rel="noopener">مركز الأزهر العالمي للفتوى الإلكترونية — azhar.eg/fatwacenter ↗</a>
+              <a class="ext-link" href="https://service.azhar.eg/Services/FatawaBank/Home" target="_blank" rel="noopener">بنك الفتاوى — service.azhar.eg ↗</a>
+            </div>
+          </div>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>তুলনা: দারুল ইফতা ২৩১০ বনাম আজহার-লাইনের ঐতিহাসিক ফতোয়া — পার্থক্য কোথায়?</h3>
+              <div class="badges"><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p>প্রচলিত ধারণার বিপরীতে, আজহার-সংশ্লিষ্ট ঐতিহাসিক ফতোয়াগুলো (নিচে জাদুল হক ও আতিয়া সাকর) দারুল ইফতার চেয়ে <b>কঠোর নয়</b> — মূলত <b>একই সিদ্ধান্তে</b> পৌঁছায়: ই‘ফা সুন্নাহ/মানদূব, হলক মাকরূহ, নিশ্চিতভাবে “হারাম” বলা যায় না। জাদুল হকের ১৯৮১ সালের ফতোয়াই ২৩১০ নম্বর ফতোয়ার প্রায় হুবহু পূর্বসূরি — একই <span class="ar" lang="ar">«الملبس والمأكل وهيئة الإنسان… من العادات»</span> যুক্তি। আসল পার্থক্য শুধু এই: ২৩১০ স্পষ্টভাবে <span class="ar" lang="ar">«لا إثم»</span> (ছাড়লে গুনাহ নেই) বলে; জাদুল হক ও আতিয়া সাকর “মাকরূহ” শব্দটি ধরে রাখেন, এবং আতিয়া সাকর ব্যক্তিগতভাবে ওয়াজিব-মতকে রাজিহ মনে করেন।</p>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>জাদুল হক আলী জাদুল হক — মুফতি হিসেবে দেওয়া ফতোয়া, আজহারের প্রাতিষ্ঠানিক ফতোয়া নয়</h3>
+              <div class="badges"><span class="badge pos-permit">ই‘ফা সুন্নাহ · হলক মাকরূহ</span><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p class="src-line">বিষয় (1198) «حلق اللحية واعفاؤها» · ১১ আগস্ট ১৯৮১ · «فتاوى دار الإفتاء المصرية» খণ্ড ২, পৃ. ১৬৬ · শামেলা</p>
+            <p>তিনি একাধারে মিসরের মুফতি (১৯৭৮–৮২) ও পরে শায়খুল আজহার (১৯৮২–৯৬) ছিলেন; কিন্তু তাঁর দাড়ি-ফতোয়াগুলো ছাপা হয়েছে <b>দারুল ইফতার সংকলনে</b>, আজহারের ফতোয়া কেন্দ্রের প্রকাশনায় নয় — তাই এগুলোকে “আজহারের প্রাতিষ্ঠানিক ফতোয়া” বলা যাবে না। নীতিমালায় তিনি বলেন, আমরটি বিতর্কিত: <span class="ar" lang="ar">«الأمر الوارد في إعفاء اللحية مختلف فيه بين الوجوب والسنة والندب»</span>; সিদ্ধান্ত:</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">حلق اللحية ليس من المعاصى الثابتة قطعا، إذ إعفاؤها من السنن، والسنة… بما يثاب فاعلها ولا يعاقب تاركها</blockquote>
+            <p>সৈনিকদের দাড়ি বিষয়ক ফতোয়ায় (নং ১২৮২ হিসেবে প্রচলিত, index): <span class="ar" lang="ar">«إطلاق اللحى من سنن الإسلام التي ينبغي المحافظة عليها»</span> এবং <span class="ar" lang="ar">«مَن حلقها، فقد فعل مكروهًا، لا يأثم بفعله هذا»</span>। অর্থাৎ জাদুল হকের রায় — <b>সুন্নাহ, হলক মাকরূহ, গুনাহ নয়</b> — দারুল ইফতা ২৩১০-এর সঙ্গে সারগতভাবে একমত। (তাঁর ১৯৮১ ফতোয়ার নীতিমালার পূর্ণ পাঠ্য <a href="#egypt">বিভাগ ২</a>-তেও আছে।)</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://shamela.ws/book/432/666" target="_blank" rel="noopener">فتاوى دار الإفتاء المصرية ج2 ص166 — shamela.ws (verified live) ↗</a>
+              <a class="ext-link" href="https://shamela.ws/book/37018/1374" target="_blank" rel="noopener">সৈনিকদের দাড়ি-ফতোয়া ১২৮২ — shamela.ws (index) ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>আতিয়া সাকর — লাজনাতুল ফতওয়ার সাবেক প্রধান, কিন্তু ফতোয়াটি ব্যক্তিগত</h3>
+              <div class="badges"><span class="badge pos-mid">ওয়াজিব রাজিহ · শাস্তি অনিশ্চিত</span><span class="badge index">index</span></div>
+            </div>
+            <p class="src-line">«موسوعة أحسن الكلام في الفتاوى والأحكام / فتاوى الأزهر» থেকে পুনর্মুদ্রিত · ব্লগ-পুনর্মুদ্রণ (মূল ছাপা পৃষ্ঠা যাচাই হয়নি)</p>
+            <p>তিনি দুই মত বর্ণনা করে নিজের তারজীহ দেন:</p>
+            <blockquote class="arq" lang="ar" dir="rtl">هذه هي الآراء، ولكل مسلم أن يختار منها ما يطمئن إليه قلبه، وإن كنت أرى أن أدلة الطلب قوية وأن القول بالوجوب هو قول جمهور الفقهاء فهو أرجح، وعليه فمن أعفى لحيته يطمئن إلى ثوابه، ومن حلقها لا يجزم بعقابه</blockquote>
+            <p>তিনি আরও বলেন: <span class="ar" lang="ar">«فالحرمة ليس مجمعًا عليها من الفقهاء»</span>। লক্ষণীয়: আতিয়া সাকর <b>কবযাকে ওয়াজিব সীমা হিসেবে উল্লেখই করেননি</b> — তাঁর বিতর্ক হলক নিয়ে, এবং সেখানেও তিনি “ওয়াজিব রাজিহ, তবে হলককারীর শাস্তি নিশ্চিত নয়”। এটি লাজনাতুল ফতওয়ার প্রাতিষ্ঠানিক সিদ্ধান্ত নয়, সাবেক প্রধানের গ্রন্থভুক্ত ব্যক্তিগত ফতোয়া — ব্যক্তিগত আজহারী অবস্থান হিসেবেও এটি কঠোর সালাফী লাইনের চেয়ে নরম।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://fatawaeslam.blogspot.com/2020/03/blog-post_18.html" target="_blank" rel="noopener">আতিয়া সাকরের ফতোয়ার পুনর্মুদ্রণ (index) ↗</a>
+            </div>
+          </article>
+
+          <div class="note-box"><b>A-সারসংক্ষেপ:</b> আল-আজহারের <i>প্রতিষ্ঠান</i> হিসেবে (ফতোয়া কেন্দ্র / হাইআতু কিবারিল উলামা / মাজমা‘ আল-বুহূস) দাড়ি বা কবযা নিয়ে কোনো প্রকাশিত ফতোয়া যাচাই করা যায়নি; আজহার-সংশ্লিষ্ট <i>ব্যক্তিদের</i> যাচাইকৃত অবস্থান দারুল ইফতা ২৩১০-এর সঙ্গে মৌলিকভাবে <b>একমত</b> (সুন্নাহ/মাকরূহ ধারা), তার বিরোধী নয়। শালতূতের ‘আদত’-মতের পাঠ্য <a href="#egypt">বিভাগ ২</a>-তে দেওয়া আছে (আতিয়া সাকরের উদ্ধৃতিতে তাঁর «الفتاوى»-এর পৃ. ২১০-এর বাক্যটিও একই ধারার); ‘আব্দুল হালীম মাহমূদের নামে যাচাইযোগ্য প্রাথমিক দাড়ি-ফতোয়া এই গবেষণায় পাওয়া যায়নি (<a href="#unverified">বিভাগ ১৬</a>)।</div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= IQTIRAN ================= -->
+        <section id="iqtiran">
+          <h2><span class="num">৪</span> মূল দলিলের বিশ্লেষণ — দালালাতুল ইকতিরান ও দশ ফিতরাত হাদীস</h2>
+          <p class="sec-lede">অনুমতিপন্থীদের সবচেয়ে আলোচিত যুক্তি আসে এই হাদীস থেকে:</p>
+          <blockquote class="arq" lang="ar" dir="rtl">عَشْرٌ مِنَ الْفِطْرَةِ: قَصُّ الشَّارِبِ، وَإِعْفَاءُ اللِّحْيَةِ، وَالسِّوَاكُ، وَاسْتِنْشَاقُ الْمَاءِ، وَقَصُّ الأَظْفَارِ، وَغَسْلُ الْبَرَاجِمِ، وَنَتْفُ الإِبْطِ، وَحَلْقُ الْعَانَةِ، وَانْتِقَاصُ الْمَاءِ</blockquote>
+          <p class="src-line">সহীহ মুসলিম, ‘আয়িশা (রাঃ) থেকে বর্ণিত · দারুল ইফতা ফতোয়া ২৩১০-এ হুবহু উদ্ধৃত (verified live)</p>
+
+          <h3>অনুমতিপন্থীদের যুক্তি যেভাবে সাজানো হয়</h3>
+          <p>যুক্তিটি হলো: দাড়ি বাড়ানো (<span class="ar" lang="ar">إعفاء اللحية</span>) একই বাক্যে মিসওয়াক, নখ কাটা, বগলের লোম তোলার মতো <b>নিঃসন্দেহে মুস্তাহাব</b> কাজগুলোর সাথে <b>মুকরান</b> (সংযুক্ত) হয়ে এসেছে — দালালাতুল ইকতিরান (دلالة الاقتران) অনুযায়ী সংযুক্ত বিষয়গুলো একই হুকুম ভাগ করে, তাই দাড়ি বাড়ানোও মুস্তাহাব, ওয়াজিব নয়। দারুল ইফতার ফতোয়া বলে:</p>
+          <blockquote class="arq small" lang="ar" dir="rtl">ويؤيد ذلك أيضًا: أنه جاء في سياق الأمر بخصال الفطرة، وكلها أمورٌ مستحبة… لتَعَلُّق الأمر فيها بالعادات، وتحسين الهيئات، والجمال والنظافة</blockquote>
+          <div class="note-box"><b>গুরুত্বপূর্ণ সূক্ষ্মতা:</b> দারুল ইফতার মূল পাঠ্য “دلالة الاقتران” পরিভাষাটি সরাসরি ব্যবহার করে না — তারা মূলত <b>করীনা</b> (আদত, নাযাফা, হাইআত-সৌন্দর্য) দিয়ে যুক্তি দেয়। ইকতিরান তাদের যুক্তির একটি অন্তর্নিহিত রূপ মাত্র, একমাত্র ভিত্তি নয়। তাই খণ্ডন লিখতে হলে দুটোকে আলাদা করে জবাব দিতে হবে: (ক) ইকতিরানের উসূলী মর্যাদা, (খ) করীনাতুল ‘আদার দাবি।</div>
+
+          <h3>উসূলী বাস্তবতা: জুমহূর উসূলবিদ ইকতিরান প্রত্যাখ্যান করেন</h3>
+          <article class="card">
+            <div class="card-head">
+              <h3>আল-বাহরুল মুহীত — বদরুদ্দীন আয-যারকাশী <span class="ar" lang="ar">(ت 794هـ)</span></h3>
+              <div class="badges"><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p class="src-line">دار الكتبي ج8 ص109-113 · دار الكتب العلمية ج4 ص397 (সংস্করণভেদে পৃষ্ঠা ভিন্ন হতে পারে)</p>
+            <blockquote class="arq" lang="ar" dir="rtl">دلالة الاقتران قال بها المزني وابن أبي هريرة والصيرفي منا، وأبو يوسف من الحنفية، ونقله الباجي عن نص المالكية… وأنكرها الجمهور فيقولون: القران في النظم لا يوجب القران في الحكم</blockquote>
+            <p>জুমহূরের প্রতিপক্ষ-উদাহরণ: <span class="ar" lang="ar">«كلوا من ثمره إذا أثمر وآتوا حقه يوم حصاده»</span> — এখানে খাওয়া ওয়াজিব নয় অথচ হক/যাকাত আদায় ওয়াজিব; আবার <span class="ar" lang="ar">«محمد رسول الله والذين معه أشداء»</span>-তে দ্বিতীয় জুমলা রিসালাতের হুকুমে শরীক নয়। শর্ত হলো: জুমলা <b>তাম্মাহ</b> (পূর্ণাঙ্গ) হলে হুকুমে শরীক হয় না; <b>নাকিসা</b> (খবর উহ্য) হলে শরীক — এতে মতভেদ নেই। আর কোথাও ‘ইল্লতে অংশীদারিত্ব থাকলে সমতা আসে ‘ইল্লতের কারণে, ইকতিরানের কারণে নয়।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://www.islamweb.net/ar/library/content/35/1558/%D8%AF%D9%84%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener">البحر المحيط: دلالة الاقتران — Islamweb ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>ইরশাদুল ফুহূল — ইমাম আশ-শাওকানী <span class="ar" lang="ar">(ت 1250هـ)</span></h3>
+              <div class="badges"><span class="badge index">index</span></div>
+            </div>
+            <p class="src-line">ج2 ص197 · الفائدة الخامسة: دلالة الاقتران · শামেলা পূর্ণ পাঠ্য</p>
+            <blockquote class="arq" lang="ar" dir="rtl">وأنكر دلالة الاقتران الجمهور فقالوا: إن الاقتران في النظم لا يستلزم الاقتران في الحكم</blockquote>
+            <p>ইকতিরানের সমর্থক সংখ্যালঘু পক্ষ: আবূ ইউসূফ (হানাফী), আল-মুযানী, ইবন আবী হুরায়রা ও আস-সায়রাফী (শাফি‘ঈ), এবং আল-বাজীর বর্ণনায় কিছু মালিকী। ইমাম মালিকের ঘোড়ার যাকাত-প্রসঙ্গ এর বিখ্যাত প্রয়োগ হিসেবে উল্লেখিত হয়।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://shamela.ws/book/11437/778" target="_blank" rel="noopener">إرشاد الفحول ج2 ص197 — shamela.ws (index) ↗</a>
+            </div>
+          </article>
+
+          <div class="warn"><b>যাচাই-ঘাটতি:</b> আশ-শানকীতীর «مذكرة أصول الفقه»-এর ইকতিরান-অংশের স্বতন্ত্র যাচাইকৃত পৃষ্ঠা এই গবেষণায় পাওয়া যায়নি — <b>known book, PDF link not verified</b>। ইবনুল হাজিব ও আল-আমিদীর ক্ষেত্রেও একই অবস্থা: তাঁদের সাধারণ অবস্থান জুমহূরের সাথে উল্লেখ করা হয়, কিন্তু যাচাইকৃত পৃষ্ঠা-লিংক ছাড়া মাকালায় নির্দিষ্ট পৃষ্ঠা-নম্বর দেওয়া যাবে না।</div>
+
+          <div class="note-box"><b>মাকালার জন্য সঠিক উপসংহার:</b> ইকতিরান দিয়ে “সব ফিতরাহ-খাসলাত সমহুকুম” বলা জুমহূর উসূল অনুযায়ী দুর্বল (<span class="ar" lang="ar">دلالة ضعيفة عند جماهير الأصوليين</span>)। অনুমতিপন্থীদের শক্তিশালী রূপটি ইকতিরান নয়, বরং <b>করীনাতুল ‘আদা</b> — আমর যখন আদত/হাইআতের বিষয়ে আসে, তখন তা নদবের দিকে সরে যায়, এই দাবি। খণ্ডন অধ্যায়ে দুটো যুক্তিকেই পৃথকভাবে মোকাবিলা করতে হবে।</div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= REBUTTALS ================= -->
+        <section id="rebuttals">
+          <h2><span class="num">৫</span> খণ্ডন-গ্রন্থ — অনুমতি-অবস্থানের জবাবে লিখিত বই (PDF/পাঠ্যসহ)</h2>
+          <p class="sec-lede">যেসব বই দাড়ি বাড়ানো ওয়াজিব ও শেভ হারাম প্রমাণে এবং ইকতিরান-যুক্তি খণ্ডনে লেখা হয়েছে:</p>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>মুহাম্মদ যাকারিয়া আল-কান্ধলভী — «وجوب إعفاء اللحية»</h3>
+              <div class="badges"><span class="badge pos-prohibit">ওয়াজুব-পন্থী</span><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p class="src-line">মূল রচনা উর্দুতে · আরবি অনুবাদ: মুহাম্মদ ‘আশিক ইলাহী আল-বারনী · রচনা সমাপ্ত: ৫ সফর ১৩৯০هـ (মসজিদে নববীতে শুরু ২৯ যিলহজ্জ) · এই সংস্করণের সাথে শায়খ ইবন বাযের তাকরীয/সমর্থন প্রচারিত (index)</p>
+            <p>বইয়ের মূল যুক্তি (পূর্ণ পাঠ্য থেকে): <span class="ar" lang="ar">«ظاهر أن الأمر إنما يكون للإيجاب مالم يصرف عنه صارف ولا صارف ههنا»</span> — আমর ওয়াজুবের জন্যই হয়, যতক্ষণ কোনো সারিফ (অন্যদিকে ঘোরানো প্রমাণ) না থাকে; এখানে কোনো সারিফ নেই। আরও: ফিতরাহ অর্থ সুন্নানুল আম্বিয়া/দীন, ‘আদত’ নয়; শেভ হলো <span class="ar" lang="ar">تغيير خلق الله</span> (আন-নিসা ১১৯); এবং কব্জার কম ছাঁটা কারো থেকে বর্ণিত নয়।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://archive.org/stream/Besturdubooks1/%D9%88%D8%AC%D9%88%D8%A8%20%D8%A7%D8%B9%D9%81%D8%A7%D8%A1%20%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9---Wojoob-e-Ihya-ul-Lihyah_djvu.txt" target="_blank" rel="noopener">পূর্ণ পাঠ্য — archive.org ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>মুহাম্মদ আহমদ ইসমা‘ঈল আল-মুকাদ্দিম — «أدلة تحريم حلق اللحية» ও «اللحية لماذا؟»</h3>
+              <div class="badges"><span class="badge pos-prohibit">তাহরীম-পন্থী</span><span class="badge verified">✓ পৃ. ৮৯ verified live</span></div>
+            </div>
+            <p class="src-line">«اللحية لماذا؟» — دار طيبة, الرياض, ط1, 1413هـ/1993م · এটি মূল «أدلة تحريم حلق اللحية»-এর সংক্ষেপ: <span class="ar" lang="ar">«فهذا مختصر “أدلة تحريم حلق اللحية” قرَّبتُه ليكون سهل التناول»</span></p>
+            <p>খণ্ডনের ধরন: পাঁচটি আমর-সীগা (<span class="ar" lang="ar">أعفوا، أوفوا، أرخوا، أرجوا، وفروا</span>) ওয়াজুব নির্দেশ করে। আর একটি সূক্ষ্ম যুক্তি: এমনকি নদব মানলেও, নদব হলো <b>ইতালা/তাওফীর</b> (লম্বা করা) — দাড়ির আসলু ওজূদ নয়; তাই নদব থেকে কখনো শেভের ইবাহা বের হয় না। তাঁর বইয়ে চার মাযহাবের উদ্ধৃতি এক জায়গায় পাওয়া যায়, যেমন দুররুল মুখতার: <span class="ar" lang="ar">«ويحرم على الرجل قطع لحيته… وأما الأخذ منها وهي دون ذلك… فلم يبحه أحد»</span>, তামহীদ: <span class="ar" lang="ar">«ويحرم حلق اللحية»</span>, আন-নাফরাভী: <span class="ar" lang="ar">«لا شك في حرمته عند جميع الأئمة»</span>।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://shamela.ws/book/98119/89" target="_blank" rel="noopener">أدلة تحريم حلق اللحية, পৃ. ৮৯ — shamela.ws ↗</a>
+              <a class="ext-link" href="https://www.arabic-keyboard.info/books/ar/read-book/%d8%a7%d9%84%d9%84%d8%ad%d9%8a%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7" target="_blank" rel="noopener">اللحية لماذا؟ পাঠ্য (index) ↗</a>
+              <a class="ext-link" href="https://shamela.ws/book/36999/54" target="_blank" rel="noopener">দারস-সংকলন — shamela.ws (index) ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>‘আব্দুল ‘আযীয ইবন বায — «وجوب إعفاء اللحية وتحريم حلقها أو قصها»</h3>
+              <div class="badges"><span class="badge pos-prohibit">তাহরীম-পন্থী</span><span class="badge index">index</span></div>
+            </div>
+            <p class="src-line">«مجموع فتاوى ومقالات»-এ অন্তর্ভুক্ত রিসালা/ফতোয়া · অফিসিয়াল সাইট binbaz.org.sa</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">وهذا اللفظ في الأحاديث المذكورة يقتضي وجوب إعفاء اللحى وإرخائها، وتحريم حلقها وقصها؛ لأن الأصل في الأوامر: هو الوجوب… ولم يرد في الكتاب ولا في السنة ما يدل على أن الأمر في هذه الأحاديث للاستحباب</blockquote>
+            <p>তিরমিযীর ‘আমর ইবন শু‘আইব হাদীস (দাড়ি ছাঁটার দলিল) সম্পর্কে তাঁর মন্তব্য: <span class="ar" lang="ar">«فهو حديث باطل عند أهل العلم؛ لأن في إسناده عمر بن هارون البلخي وهو متهم بالكذب»</span>। মাকালায় একটি পার্থক্য রাখা জরুরি: তাঁর মতে শেভকারী ‘আসী (গুনাহগার), কাফির নয়।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://binbaz.org.sa/categories/fiqhi/13?page=10" target="_blank" rel="noopener">ফতোয়া-তালিকা — binbaz.org.sa (index) ↗</a>
+              <a class="ext-link" href="https://al-fatawa.com/fatwa/72493/وجوب-اعفاء-اللحية-وتحريم-حلقها-او-قصها-ابن-باز" target="_blank" rel="noopener">পূর্ণ পাঠ্যের প্রতিলিপি (index) ↗</a>
+            </div>
+          </article>
+
+          <div class="two-col">
+            <div class="mini-card">
+              <h4>‘আব্দুর রাহমান ইবন কাসিম — «تحريم حلق اللحى»</h4>
+              <p>মুকাদ্দিমের বইয়ে ও IslamQA-তে ব্যাপকভাবে উদ্ধৃত (index), কিন্তু স্বতন্ত্র PDF এই গবেষণায় যাচাই করা যায়নি। <span class="badge unverified">PDF অযাচাইকৃত</span></p>
+            </div>
+            <div class="mini-card">
+              <h4>আল-আলবানী — «آداب الزفاف» ও «تمام المنة»</h4>
+              <p>«آداب الزفاف» ص210-211-তে অধ্যায়: «وجوب إعفاء اللحية وحرمة حلقها» (দুরারে উদ্ধৃত, index)। উভয় বইয়ের স্বতন্ত্র PDF যাচাই হয়নি। তাঁর অডিও অবস্থান (সিলসিলাতুল হুদা ওয়ান-নূর ১৭৬): কব্জার বেশি ছাঁটা জায়েয, কম নয়।</p>
+              <div class="link-row">
+                <a class="ext-link" href="https://dorar.net/feqhia/3252/%D8%A7%D9%84%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%AD%D9%83%D9%85-%D8%AD%D9%84%D9%82-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9" target="_blank" rel="noopener">দুরার: حكم حلق اللحية (index) ↗</a>
+                <a class="ext-link" href="https://ia903403.us.archive.org/8/items/Al-Huda_Wan-Noor/H0176.pdf" target="_blank" rel="noopener">হুদা ওয়ান-নূর ১৭৬ — PDF (index) ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <h3>খণ্ডনকারীদের তিনটি অভিন্ন পাল্টা-যুক্তি</h3>
+          <ol class="tight">
+            <li><b>الأصل في الأمر الوجوب</b> — আমরের আসল হুকুম ওয়াজুব; এখানে ওয়াজুব থেকে সরানোর মতো কোনো সারিফ (صارف) নেই।</li>
+            <li><b>الاقتران ضعيف عند الجمهور</b> — ইকতিরান জুমহূর উসূলবিদদের কাছে দুর্বল দলিল, হুকুমে সমতা প্রমাণ করে না (<a href="#iqtiran">বিভাগ ৪</a>)।</li>
+            <li><b>الفطرة = الدين/الملة/سنن الأنبياء</b> — ফিতরাহ অর্থ দীন/মিল্লাত/নবীদের সুন্নাহসমূহ (আর-রূম ৩০), উসূলী পরিভাষায় ‘সুন্নাহ = মুস্তাহাব’ অর্থে নয়। কান্ধলভী বাযলুল মাজহূদ ও ফাতহুল বারী (আবূ শামা/আল-বায়যাভীর উদ্ধৃতি) দিয়ে এটি প্রতিষ্ঠা করেন।</li>
+          </ol>
+          <div class="warn"><b>শালতূত/দারুল ইফতার নাম ধরে সরাসরি খণ্ডন-গ্রন্থ:</b> নির্দিষ্ট শিরোনামে (যেমন «الرد على شلتوت») যাচাইকৃত PDF পাওয়া যায়নি। সবচেয়ে কাছের যাচাইকৃত উপাদান হলো মুকাদ্দিমের দারসে দারুল ইফতা-ফতোয়ার সরাসরি জবাব (Shamela, index): <span class="ar" lang="ar">«من قال: إن عدم حلق اللحية سنة مؤكدة؟! إعفاء اللحية سنة واجبة… ولم يقل بأنها عادة إلا بعض المحدثين في هذا الزمان»</span> — <a href="https://shamela.ws/book/37018/796" target="_blank" rel="noopener">shamela.ws/book/37018/796 ↗</a></div>
+        </section>
+
+        <hr class="sep" />
+
+        <hr class="sep" />
+
+        <!-- ================= IFA ================= -->
+        <section id="ifa">
+          <h2><span class="num">৬</span> ই‘ফা — আমর (أعفوا / وفروا) ওয়াজিব নাকি মুস্তাহাব?</h2>
+          <p class="sec-lede">পরিমাণের প্রশ্নের আগের প্রশ্নটি হলো এটি: দাড়ি ছেড়ে দেওয়ার (إعفاء) নির্দেশটি নিজে কোন মর্যাদার? হাদীসে নির্দেশটি এসেছে আমর (আদেশসূচক) আকারে — <span class="ar" lang="ar">أعفوا اللحى، وفروا اللحى، أرخوا اللحى</span>। উসূলের সাধারণ নিয়মে আমরের আসল অর্থ ওয়াজুব, যতক্ষণ কোনো কারীনা (قرينة) তা অন্যদিকে না ঘোরায়। কিন্তু এই নির্দিষ্ট আমরটিকে সব মাযহাব একইভাবে পড়েনি — এবং এই পার্থক্যটিই পরবর্তী সব বিতর্কের (হলকের হুকুম, কবযার প্রশ্ন) ভিত্তি।</p>
+
+          <h3>মাযহাব ধরে ধরে অবস্থান</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>মাযহাব / ধারা</th><th>ই‘ফার হুকুম</th><th>পরিণতি</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td data-label="মাযহাব / ধারা"><b>হানাফী</b> (জুমহূর)</td>
+                  <td data-label="ই‘ফার হুকুম"><b>ওয়াজিব</b> — আমরকে ওয়াজুব অর্থে নেওয়া হয়েছে (আল-কাসানী, ইবনুল হুমাম, আল-হাসকাফী — দারুল ইফতার নিজের সারাংশ অনুযায়ী)</td>
+                  <td data-label="পরিণতি">হলক হারাম; পরিমাণের প্রশ্নটি এই ওয়াজুবের ভেতরেই ওঠে (<a href="#hanafi">বিভাগ ৯</a>)</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / ধারা"><b>মালিকী</b> (জুমহূর)</td>
+                  <td data-label="ই‘ফার হুকুম"><b>ওয়াজিব</b></td>
+                  <td data-label="পরিণতি">হলক হারাম (মু‘তামাদ); অতিরিক্ত লম্বা হলে ছাঁটার প্রশস্ততা আছে (<a href="#qabda-ikhtilaf">বিভাগ ১০</a>)</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / ধারা"><b>হাম্বলী</b> (জুমহূর)</td>
+                  <td data-label="ই‘ফার হুকুম"><b>ওয়াজিব</b> — ইবন তাইমিয়ার ভাষায় হলক হারাম, <span class="ar" lang="ar">«ولم يبحه أحد»</span></td>
+                  <td data-label="পরিণতি">হলক হারাম; কবযার ঊর্ধ্বাংশ নেওয়া যায় (আহমদের নস)</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / ধারা"><b>শাফিঈ</b> (মু‘তামাদ)</td>
+                  <td data-label="ই‘ফার হুকুম"><b>সুন্নাহ / মানদূব</b> — ই‘ফা নিজেই ওয়াজিব নয়</td>
+                  <td data-label="পরিণতি">হলক মাকরূহ (কারাহা), হারাম নয়; “কমপক্ষে এক মুষ্টি রাখা ওয়াজিব” — এই প্রশ্নটিই এই কাঠামোতে ওঠে না</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / ধারা"><b>আধুনিক দারুল ইফতা-ধারা</b> (দারুল ইফতা মিসর, শালতূত)</td>
+                  <td data-label="ই‘ফার হুকুম">আমরকে <b>ইস্তিহবাবে</b> বহন করা হয় — কারীনা হলো বিষয়টির ‘আদাত-সম্পৃক্ততা: পোশাক ও ব্যক্তিগত হাইআতের বিষয়ে আমর ইরশাদ/নদবের দিকে সরে যায়</td>
+                  <td data-label="পরিণতি">ই‘ফা সুন্নাহ/মুস্তাহাব; হলকে গুনাহ নেই (<a href="#egypt">বিভাগ ২</a>, <a href="#iqtiran">বিভাগ ৪</a>)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p><b>সারসংক্ষেপ:</b> জুমহূর (হানাফী, মালিকী, হাম্বলী) আমরকে ওয়াজুব অর্থে নিয়েছেন; শাফিঈ মু‘তামাদে ই‘ফা সুন্নাহ/মানদূব; আধুনিক দারুল ইফতা-ধারা ‘আদাতের কারীনা দিয়ে আমরকে ইস্তিহবাবে বহন করে। অর্থাৎ “সবাই আমরকে ওয়াজিব অর্থে ধরেছেন” — এই দাবি সঠিক নয়; মতভেদটি ধ্রুপদি স্তরেই বিদ্যমান।</p>
+
+          <h3>ই‘ফা কি মুতলাক — ছেড়ে দেওয়া মানে কি একেবারে পূর্ণ ছেড়ে দেওয়া?</h3>
+          <p>আমরকে ওয়াজিব মানলেও পরের প্রশ্ন থাকে: ওয়াজিব ই‘ফাটি কি মুতলাক (কোনো ছাঁটাই-ই নয়), নাকি অতিরিক্ত বেড়ে গেলে ছাঁটার ব্যতিক্রম আছে? এখানে চিত্রটি মিশ্র: অতিরিক্ত লম্বা হলে কিছুটা ছাঁটার সুযোগ <b>অধিকাংশ</b> মাযহাবেই সাব্যস্ত — হানাফীতে কবযার ঊর্ধ্বাংশ, মালিকীতে ফাহিশ/তাতাইয়ুর হলে, হাম্বলীতে কবযার ঊর্ধ্বাংশ (আহমদের নস)। শাফিঈ মু‘তামাদে নববীর পছন্দ হলো কোনো ছাঁটাই-ই না করা, যদিও গাযালী কবযার ঊর্ধ্বাংশ নেওয়ার অনুমতি দিয়েছেন। ব্যতিক্রমটি সব ক্ষেত্রেই <b>“অতিরিক্ত”র সঙ্গে বাঁধা</b> — কোনো পাঠই ছোট দাড়িকে আরও ছোট করার অনুমতি দেয় না (<a href="#sarih">বিভাগ ১১</a>)।</p>
+          <p>মুতলাক ই‘ফার সবচেয়ে কঠোর আধুনিক রূপটি ইবন বায ও লাজনা দায়িমার: তাঁদের মতে কিছুই কাটা যাবে না, কোনো সীমাই নেই, এবং ইবন উমরের কবযা-আমলকে তাঁরা <span class="ar" lang="ar">«اجتهد فأخطأ»</span> (ইজতিহাদ করে ভুল করেছেন) বলেন (<a href="#usul">বিভাগ ১২</a>)। এটি সংখ্যাগরিষ্ঠ মাযহাবি অবস্থান নয়, একটি স্বতন্ত্র কঠোর পাঠ।</p>
+
+          <h3>পরিভাষা-বিভাগ — শাফিঈ “কারাহা” ও “সুন্নাহ” কি আসলে হারাম/ওয়াজিব বোঝায়?</h3>
+          <p>শাফিঈ অবস্থানটি ব্যবহারের সময় একটি পরিচিত আপত্তি ওঠে: প্রাচীন আলিমদের পরিভাষায় «يكره» (কারাহা) কখনো কখনো তাহরীম অর্থে এসেছে, এবং «سنة» কখনো ব্যাপক অর্থে (রাসূল ﷺ-এর পথ, যার মধ্যে ওয়াজিবও পড়ে) ব্যবহৃত হয়েছে — তাহলে রাফিঈ ও নববী যখন হলককে “মাকরূহ” ও ই‘ফাকে “সুন্নাহ” বলেন, তাঁরা কি আসলে হারাম/ওয়াজিবই বুঝিয়েছেন? এই আপত্তির মূল্যায়ন দুই স্তরে করতে হয়।</p>
+          <p><b>যে ব্যবহারটি সত্যিই আছে:</b> সালাফ ও মুতাকাদ্দিমীনের স্তরে পরিভাষা পরবর্তী যুগের মতো শক্ত ছিল না; «يكره» দিয়ে তাহরীম বোঝানোর নজির আছে, কুরআনেও «مكروها» হারাম অর্থে এসেছে। কাযী ‘ইয়াযের (মৃ. ৫৪৪হি) «يكره حلقها»-এর ক্ষেত্রে এই সতর্কতা প্রযোজ্য — তিনি মুতাকাদ্দিম, এবং মালিকী মু‘তামাদ পরে তাহরীমেই গেছে, তাই তাঁর “কারাহা”কে মাকরূহে তানযীহী পড়া দুর্বল (<a href="#ijma">বিভাগ ৮</a>)।</p>
+          <p><b>কিন্তু রাফিঈ-নববীর ক্ষেত্রে তা প্রযোজ্য নয় — তিনটি কারণে:</b></p>
+          <ol class="tight">
+            <li><b>প্রসঙ্গটি তুলনামূলক:</b> শাফিঈ মাযহাবের ভেতরেই হলক নিয়ে দুটি মত পাশাপাশি ছিল — হালিমী ও কাফফাল আশ-শাশীর তাহরীম, আর রাফিঈ-নববীর কারাহা। আশ-শাইখান যখন কারাহাকে সহীহ/মাযহাব বলে গ্রহণ করেন, তাঁরা তা তাহরীমের <i>বিপরীতে দাঁড়িয়ে</i> বলেন। কারাহা মানেই যদি হারাম হতো, এই অভ্যন্তরীণ মতভেদটিই অর্থহীন হয়ে যেত।</li>
+            <li><b>তাঁরা মাযহাবের পরিভাষা-নির্মাতা:</b> রাফিঈ ও নববী শাফিঈ মাযহাবের তাহরীরের ইমাম; নববী পরিভাষা নিয়ে স্বতন্ত্র গ্রন্থও লিখেছেন (تحرير ألفاظ التنبيه)। পাঁচ হুকুমের কারিগরি স্কেলে তাঁদের «سنة» মানে মানদূব (ওয়াজিব নয়) এবং «مكروه» মানে মাকরূহে তানযীহী (হারাম নয়) — ওয়াজিব বোঝাতে হলে তাঁরা সরাসরি “ওয়াজিব”ই লেখেন, যেমন অন্য মাসআলায় লিখেছেন।</li>
+            <li><b>পরবর্তী পুরো শাফিঈ ধারা এভাবেই পড়েছে:</b> ইবন হাজার হায়তমী (তুহফা), রমলী (নিহায়া), যাকারিয়া আনসারী, খতীব শিরবীনী — সবাই হলককে মাকরূহ হিসেবেই নথিভুক্ত করেছেন; কেউই বলেননি “শাইখান আসলে হারাম বুঝিয়েছেন”। মু‘তামাদ পাঠের অর্থ তাহরীম হলে শতাব্দীর পর শতাব্দী ধরে মাযহাবের ধারকেরা তা ধরে ফেলতেন।</li>
+          </ol>
+          <div class="note-box"><b>উপসংহার:</b> “প্রাচীনদের কারাহা মানেই হারাম” — এই কায়েদাটি সালাফ-যুগের ঢিলেঢালা ব্যবহারের জন্য প্রযোজ্য, মাযহাবের তাহরীর-স্তরের কারিগরি পরিভাষার জন্য নয়। শাফিঈ মু‘তামাদের কারাহা/সুন্নাহ তাই তার আক্ষরিক মর্যাদাতেই পড়তে হবে: ই‘ফা সুন্নাহ, হলক মাকরূহে তানযীহী।</div>
+        </section>
+
+
+        <!-- ================= QABDA ================= -->
+        <section id="qabda">
+          <h2><span class="num">৭</span> দ্বিতীয় দল — এক মুষ্টির (قبضة) কম দাড়ি রাখা</h2>
+          <p class="sec-lede">বাংলাদেশে জামা‘আতে ইসলামীর কর্মীদের মধ্যে প্রচলিত ছোট দাড়ির চর্চা — এর পেছনে লিখিত দলিল আছে কিনা, এবং ছাঁটা (الأخذ من اللحية) বিষয়ে ধ্রুপদি দলিলগুলো কী বলে।</p>
+
+          <h3>৭.ক &nbsp;মওদূদী / জামা‘আতে ইসলামীর সূত্র — মূল স্ক্যান থেকে সরাসরি যাচাইকৃত</h3>
+          <article class="card">
+            <div class="card-head">
+              <h3>আবুল আ‘লা মওদূদী — «رسائل ومسائل», খণ্ড ১–৫</h3>
+              <div class="badges"><span class="badge pos-mid">কোনো সীমা নির্ধারিত নয়</span><span class="badge verified">✓ প্রাথমিক উৎস verified live</span></div>
+            </div>
+            <p class="src-line">মূল স্ক্যান: archive.org আইটেম 1-5_20260609_202606 · «رسائل ومسائل» খণ্ড ১–৫ একত্র স্ক্যান · প্রাসঙ্গিক অংশ এই সংস্করণে ছাপা পৃ. ১১৩–১১৯ · DjVu OCR থেকে খুঁজে স্ক্যান-পাতার ছবি (leaf n109–n114) চোখে পড়ে যাচাই করা হয়েছে, ২৮ নভেম্বর ২০২৬</p>
+            <p>এই অবস্থানটি <b>মূল স্ক্যান থেকে সরাসরি পড়ে যাচাই করা হয়েছে</b>। এই সংস্করণে তিনটি প্রশ্নোত্তরে মওদূদীর অবস্থান পাওয়া যায়:</p>
+            <h4>১ · «ڈاڑھی کے متعلق ایک سوال» — ছাপা পৃ. ১১৩</h4>
+            <blockquote class="arq small" lang="ur" dir="rtl">ڈاڑھی کے متعلق نبی ﷺ نے کوئی مقدار مقرر نہیں کی ہے، صرف یہ ہدایت فرمائی ہے کہ رکھی جائے… اتنی ڈاڑھی رکھ لیں جس پر عرف عام میں ڈاڑھی رکھنے کا اطلاق ہوتا ہو… تو شارع کا منشا پورا ہو جاتا ہے، خواہ اہل فقہ کی استنباطی شرائط پر وہ پوری اترے یا نہ اترے</blockquote>
+            <p>অর্থাৎ নবী ﷺ দাড়ির কোনো পরিমাণ নির্ধারণ করেননি; ‘উরফে (সাধারণ প্রচলনে) যাকে দাড়ি রাখা বলা হয়, ততটুকু রাখলেই শার‘-এর উদ্দেশ্য পূরণ হয় — ফকীহদের ইস্তিনবাতী শর্তে তা পূর্ণ হোক বা না হোক। (মূল প্রকাশ: ترجمان القرآن, রমযান–শাওয়াল ১৩৬২হি / সেপ্টেম্বর–অক্টোবর ১৯৪৩।)</p>
+            <h4>২ · «ڈاڑھی کی مقدار کا مسئلہ» — ছাপা পৃ. ১১৭–১১৮</h4>
+            <p>প্রশ্নকারী লিখেছিলেন, বড় বড় ওলামার সর্বসম্মত ফতোয়া আছে যে দাড়ি এক মুষ্টি লম্বা হতে হবে, এর কম রাখলে ফাসিক — মওদূদী কোন দলিলে এই “ইজমা‘ঈ ফতোয়া” প্রত্যাখ্যান করেন? উত্তরে মওদূদী:</p>
+            <blockquote class="arq small" lang="ur" dir="rtl">یہ تو انھیں علماء سے پوچھنا چاہیے کہ ان کے پاس مقدار کے تعین کے لیے کیا دلیل ہے؟… ڈاڑھی کے متعلق شارع نے کوئی حد مقرر نہیں کی ہے۔ علماء نے جو حد مقرر کرنے کی کوشش کی ہے، وہ محض ایک استنباطی چیز ہے…</blockquote>
+            <p>অর্থাৎ শরীয়ত দাড়ির কোনো সীমা নির্ধারণ করেনি; ওলামারা যে সীমা নির্ধারণের চেষ্টা করেছেন, তা নিছক ইস্তিনবাত (অনুমান-নির্ভর সিদ্ধান্ত) মাত্র।</p>
+            <h4>৩ · জামা‘আতে ইসলামীর প্রসঙ্গ — ছাপা পৃ. ১১৮–১১৯</h4>
+            <p>তৃতীয় প্রশ্নের শিরোনামেই জামা‘আতের নাম আছে:</p>
+            <blockquote class="arq small" lang="ur" dir="rtl">سوال: ڈاڑھی کی مقدار کے عدم تعین کا مسئلہ جماعت اسلامی میں پھیل نکلا ہے…</blockquote>
+            <p>মওদূদীর উত্তর:</p>
+            <blockquote class="arq small" lang="ur" dir="rtl">میرے نزدیک کسی کی ڈاڑھی کے چھوٹے یا بڑے ہونے سے کوئی خاص فرق واقع نہیں ہوتا</blockquote>
+            <p>অর্থাৎ “আমার কাছে কারো দাড়ি ছোট বা বড় হওয়ায় কোনো বিশেষ পার্থক্য ঘটে না।” প্রশ্নকারী নিজেই লিখেছেন বিষয়টি জামা‘আতে ইসলামীর মধ্যে ছড়িয়ে পড়েছে, আর মওদূদী তার জবাবে নিজের অবস্থান বহাল রেখেছেন — অর্থাৎ মতটির সঙ্গে জামা‘আতের সম্পর্ক মওদূদীর নিজের প্রশ্নোত্তরেই স্বীকৃত। তবে (<a href="#qabda-ikhtilaf">বিভাগ ১০</a> ও <a href="#modern">১৩</a> অনুযায়ী) একই মত মালিকী মাযহাব, সালাফের একটি স্তর (হাসান বসরী/‘আতা/তাবারী) এবং কারযাভীর কাছেও আছে — তাই এটি জামা‘আতের একক আবিষ্কার নয়।</p>
+            <div class="warn"><b>পৃষ্ঠা নম্বর সম্পর্কে সতর্কতা:</b> পৃষ্ঠা নম্বর <b>সংস্করণভেদে বদলায়</b>। এই স্ক্যান-সংস্করণে প্রাসঙ্গিক অংশ ছাপা <b>পৃ. ১১৩–১১৯</b>-এ; অন্য সংস্করণে একই বক্তব্য পৃ. ১১৪ / পৃ. ১৮১ / পৃ. ২৪৭–২৪৮ বলে উদ্ধৃত হয় (গৌণ সূত্রে উর্দু খ.১ পৃ. ১১৪ ও বাংলা খ.১ পৃ. ১১৩-ও বলা হয়েছে)। মাকালায় উদ্ধৃতি দিতে হলে সংস্করণ নির্দিষ্ট করে এই স্ক্যানের পৃ. ১১৩–১১৯ ব্যবহার করতে হবে। গৌণ সংকলনে আরও একটি উদ্ধৃতি আছে — নবীর দাড়ির পরিমাণকে ‘সুন্নাতে রাসূল’ বলা ও তাতে জোর দেওয়াকে তিনি <span class="ar" lang="ar">«سخت قسم کی بدعت اور خطرناک تحریف دین»</span> (কঠোর বিদ‘আত ও ধর্মের বিপজ্জনক বিকৃতি) বলেছেন, অন্য সংস্করণে পৃ. ২৪৭–২৪৮ বলে উদ্ধৃত — সেটি গৌণ সূত্রের বরাত হিসেবেই রাখা হলো। জামা‘আতে ইসলামী বাংলাদেশের কোনো স্বতন্ত্র দলিলী বই বা ফতোয়া-সংকলন এখনো যাচাই হয়নি (<a href="#unverified">বিভাগ ১৬</a>)।</div>
+            <div class="link-row">
+              <a class="ext-link" href="https://archive.org/details/1-5_20260609_202606" target="_blank" rel="noopener">মূল স্ক্যান — archive.org: رسائل ومسائل খণ্ড ১–৫ (verified live) ↗</a>
+              <a class="ext-link" href="https://rijwanrafiqi.com/archives/3958" target="_blank" rel="noopener">রিজওয়ান রফিকীর সংকলন — উর্দু পাঠ্য ও বাংলা অনুবাদ (index) ↗</a>
+              <a class="ext-link" href="https://khalilreligionweb.blogspot.com/2025/05/maududis-belief-on-beard-trimming-and.html" target="_blank" rel="noopener">দ্বিতীয় গৌণ উদ্ধৃতি (index) ↗</a>
+            </div>
+          </article>
+
+          <h3>৭.খ &nbsp;ছাঁটার পক্ষে ব্যবহৃত ধ্রুপদি দলিলসমূহ</h3>
+          <ul class="tight">
+            <li><b>ইবন ‘উমার (রাঃ)-এর আমল — সহীহ বুখারী ৫৮৯২:</b> <span class="ar" lang="ar">«وكان ابن عمر إذا حج أو اعتمر قبض على لحيته، فما فضل أخذه»</span> — লক্ষ্য করুন, বর্ণনাটি <b>হজ্জ/‘উমরার সাথে সীমাবদ্ধ</b>; মালিকের মুওয়াত্তা (হজ্জ ১৮৭)-তেও এসেছে। <a href="https://dorar.net/h/mZbd2ZTd?osoul=1" target="_blank" rel="noopener">তাখরীজ — dorar.net (index) ↗</a></li>
+            <li><b>আবূ হুরায়রা / জাবির (রাঃ)-এর আসার:</b> আবূ হুরায়রার কব্জা-অতিরিক্ত অংশ নেওয়ার আসার দুর্বল সনদে বর্ণিত বলে IslamQA উল্লেখ করে (index); জাবির-আসার <span class="ar" lang="ar">«كنا نعفي السبال إلا في حج أو عمرة»</span> জাতীয় বর্ণনায় এসেছে — মাকালায় সনদ-মন্তব্য ছাড়া এগুলো ব্যবহার করা যাবে না।</li>
+            <li><b>তিরমিযী ২৭৬২, ‘আমর ইবন শু‘আইব:</b> <span class="ar" lang="ar">«كان يأخذ من لحيته من عرضها وطولها»</span> — নবী (সাঃ) দাড়ির দৈর্ঘ্য-প্রস্থ থেকে নিতেন। <b>তাহকীক:</b> তিরমিযী নিজে বলেছেন «هذا حديث غريب»; আন-নববী, আল-মাজমূ‘: <span class="ar" lang="ar">«رواه الترمذي بإسناد ضعيف لا يحتج به»</span>; আল-আলবানী, আস-সিলসিলা আদ-দা‘ঈফা ২৮৮: <b>মাওদূ‘ (জাল)</b>; ইবন বায: বাতিল। <a href="https://www.islamweb.org/ar/fatwa/print.php?id=71215" target="_blank" rel="noopener">Islamweb ফতোয়া (index) ↗</a></li>
+          </ul>
+
+          <h3>মাযহাবসমূহের অবস্থান — কব্জার নিচে ছাঁটা</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>মাযহাব / আলিম</th><th>অবস্থান</th><th>উৎস</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td data-label="মাযহাব / আলিম"><b>হানাফী (মুতাআখখির)</b></td>
+                  <td data-label="অবস্থান">কব্জার নিচে নেওয়া কেউ জায়েয বলেননি: <span class="ar" lang="ar">«وأما الأخذ منها وهي دون ذلك كما يفعله بعض المغاربة ومخنثة الرجال فلم يبحه أحد»</span></td>
+                  <td data-label="উৎস">ইবনুল হুমাম, ফাতহুল কাদীর ২/৩৪৮ · ইবন ‘আবিদীন, রাদ্দুল মুহতার ২/৪১৮ · <a href="https://archive-1446.islamqa.info/ar/downloads/answers/391702" target="_blank" rel="noopener">IslamQA-তে উদ্ধৃত (index)</a></td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / আলিম"><b>মালিকী</b></td>
+                  <td data-label="অবস্থান">বিক্ষিপ্ত/ঝুলে-পড়া অংশ নেওয়া যায়; বেশি লম্বা হলে নেওয়া যায়। আল-ক্বাযী ‘আইয়ায: দৈর্ঘ্য-প্রস্থ থেকে নেওয়া ‘হাসান’ (উত্তম) — ফাতহুল বারীর সংস্করণে শর্তসহ: «إذا عظمت»। (গ্রেডিং: অতিরিক্ত-বৃদ্ধির প্রসঙ্গ; কবযার নিচের সরীহ অনুমতি নয় — <a href="#sarih">বিভাগ ১১</a>।)</td>
+                  <td data-label="উৎস">আল-বাজী, আল-মুনতাকা — মালিকের বরাতে: <span class="ar" lang="ar">«لا بأس أن يؤخذ ما تطاير من اللحية وشذ»</span></td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / আলিম"><b>শাফি‘ঈ</b></td>
+                  <td data-label="অবস্থান">ছাঁটা সর্বাবস্থায় মাকরূহ; দাড়ি যেমন আছে তেমনই রেখে দেওয়া মুখতার মত: <span class="ar" lang="ar">«والصحيح كراهة الأخذ منها مطلقا، بل يتركها على حالها… والمختار ترك اللحية على حالها وألا يتعرض لها بتقصير شيء أصلا»</span></td>
+                  <td data-label="উৎস">আন-নববী, আল-মাজমূ‘ ১/৩৪৩ ও শারহ মুসলিম</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / আলিম"><b>হাম্বলী</b></td>
+                  <td data-label="অবস্থান">কব্জার বেশি অংশ নেওয়া যায়, তবে না নেওয়া উত্তম (ইমাম আহমদের নস্)।</td>
+                  <td data-label="উৎস">ইবন মুফলিহ, আল-আদাব আশ-শার‘ইয়্যা</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / আলিম"><b>ইবন তাইমিয়া · ইবন ‘আব্দিল বারর</b></td>
+                  <td data-label="অবস্থান">শেভ হারাম — ইবন তাইমিয়া: <span class="ar" lang="ar">«لم يبحه أحد»</span>; ইবন ‘আব্দিল বারর আত-তামহীদে শেভ হারাম বলেছেন।</td>
+                  <td data-label="উৎস">আত-তামহীদ · ইবন তাইমিয়ার ফতোয়া-সংকলন</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / আলিম"><b>আল-কারযাভী (আধুনিক)</b></td>
+                  <td data-label="অবস্থান">দৈর্ঘ্য-প্রস্থ থেকে নেওয়া জায়েয — তিরমিযী হাদীস + সালাফের আমল + ‘আইয়াযের বরাতে। এটিই কব্জার-কম ছাঁটার সবচেয়ে প্রসিদ্ধ আধুনিক আলিম-ভিত্তিক দলিল, যদিও তাঁর ব্যবহৃত হাদীসটি মুহাদ্দিসদের কাছে দুর্বল/মাওদূ‘।</td>
+                  <td data-label="উৎস"><a href="https://fiqh.islamonline.net/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%B4%D8%B9%D8%B1-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9/" target="_blank" rel="noopener">IslamOnline (verified live)</a> · <a href="https://www.islamweb.net/ar/fatwa/185583/%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%84%D9%88%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D8%B2-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9-%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87%D9%85" target="_blank" rel="noopener">Islamweb ফতোয়া ১৮৫৫৮৩ (verified live)</a></td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব / আলিম"><b>আল-আলবানী (আধুনিক)</b></td>
+                  <td data-label="অবস্থান">শুধু কব্জার বেশি অংশ নেওয়া জায়েয; কম ছাঁটা ই‘ফার (বাড়ানোর নির্দেশের) পরিপন্থী।</td>
+                  <td data-label="উৎস">সিলসিলাতুল হুদা ওয়ান-নূর ১৭৬</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= IJMA ================= -->
+        <section id="ijma">
+          <h2><span class="num">৮</span> ইজমা‘ দাবির পরীক্ষা — “সবাই ঐকমত্যে শেভ হারাম বলেছেন” কি সঠিক?</h2>
+          <div class="danger-box">
+            <h3>দাবিটি এই আকারে সঠিক নয়</h3>
+            <p>একটি প্রচলিত দাবি হলো: ক্লিন-শেভ হারাম হওয়ার ব্যাপারে সব ওলামা ঐকমত্য (ইজমা‘)। গবেষণায় দেখা গেছে, <b>এই আকারে বক্তব্যটি সঠিক নয়</b> — তিনটি কারণে, নিচে দেওয়া হলো। মাকালায় ইজমা‘কে অকাট্য ভিত্তি হিসেবে উপস্থাপন করলে পাঠকের কাছে ভুল বার্তা যাবে।</p>
+          </div>
+          <ol class="tight">
+            <li><b>ইবন হাযমের পাঠ্য সীমিত অর্থ বহন করে:</b> <span class="ar" lang="ar">«وَاتَّفَقُوا أَن حلق جَمِيع اللِّحْيَةِ مُثلَة لا تجوز»</span> — مراتب الإجماع ص157 (কিছু সংস্করণে ১৮২); ইবন ক্বাত্তান, الإقناع في مسائل الإجماع 2/299-এ একই বর্ণনা। এখানে নিষেধ এসেছে ‘মুস্‌লা’ (অঙ্গ-বিকৃতি) হিসেবে — এটি প্রতিটি যুগের প্রতিটি মতকে ধারণ করে না। (খণ্ডনপন্থীরা উল্লেখ করেন যে ইবন তাইমিয়া তাঁর نقد مراتب الإجماع-এ এই বর্ণনা নিয়ে আপত্তি তোলেননি।)</li>
+            <li><b>মু‘তামাদ শাফি‘ঈ মত কারাহা:</b> রাফি‘ঈ-নববীর বরাতে কারযাভী ও দারুল ইফতা — দুই পক্ষই এটি স্বীকার করে। অর্থাৎ ধ্রুপদি যুগেও “হারামে সর্বসম্মতি” ছিল না; ঐক্য ছিল “ই‘ফা মাতলূব (কাম্য)” — এই নীতিতে, কিন্তু হুকুমের মাত্রায় মতভেদ ছিল। আল-মাওসূ‘আ আল-ফিকহিয়্যার <span class="ar" lang="ar">«إِعْفَاءُ اللِّحْيَةِ مَطْلُوبٌ شَرْعًا اتِّفَاقًا»</span> বাক্যটিও ঠিক এই সীমিত অর্থেই পড়তে হবে।</li>
+            <li><b>উসূলী পরিণতি:</b> পরবর্তী যুগের মুজতাহিদ-পর্যায়ের মতভেদ (শালতূত, দারুল ইফতা) পূর্ববর্তী দাবিকৃত ইজমা‘কে হয় ভেঙে দেয়, নয়তো প্রমাণ করে যে দাবিটি ছিল যন্নী/মানকূল (ظني/منقول), ক্বত‘ঈ নয়। দুই ক্ষেত্রেই আজ “ইজমা‘ ক্বত‘ঈ, বিরোধী মতের কোনো অস্তিত্ব নেই” বলা যায় না।</li>
+          </ol>
+          <h3>সঠিক প্রণালী — মাকালায় এভাবে লেখা যায়</h3>
+          <blockquote class="arq small" lang="ar" dir="rtl">نقل ابن حزم وابن القطان الاتفاقَ على أن حلق جميع اللحية مثلة لا تجوز، وخالف في العصر الحديث شلتوت ودار الإفتاء المصرية فعدّوه من العادات، والمعتمد عند الشافعية الكراهة</blockquote>
+          <p>অর্থাৎ: ইজমা‘ <b>বর্ণিত (منقول)</b>, কিন্তু বিতর্কিত এবং আধুনিক যুগে প্রকাশ্যে ভঙ্গ হয়েছে — এই সীমাবদ্ধতাসহই তা উল্লেখ করতে হবে।</p>
+          <button class="copy-btn ui" id="copyIjma" type="button">আরবি প্রণালীটি কপি করুন</button>
+
+          <h3>হলকে কারাহা-পক্ষের আসল ওজন — কতটা সীমিত, কতটা ভারী?</h3>
+          <p>প্রশ্ন ছিল: ক্লিন-শেভকে যারা হারাম না বলে মাকরূহ বলেন, সেই অংশটি কি খুবই সংক্ষিপ্ত ও অল্প কয়েকজন স্কলার মাত্র? মাযহাবভিত্তিক যাচাইয়ের উত্তর: <b>না — কারাহা-পক্ষ একটি পূর্ণ মাযহাবের আনুষ্ঠানিক মু‘তামাদ অবস্থান</b>, তবে জুমহূরের বিপরীতে তা সংখ্যালঘুই; আর পূর্ণ ইবাহা (কোনো দোষই নয়) ধ্রুপদি কোনো মাযহাবেরই মত নয়।</p>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>মাযহাব</th><th>হলকের মু‘তামাদ</th><th>মূল বক্তব্য</th><th>টীকা</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td data-label="মাযহাব"><b>হানাফী</b></td>
+                  <td data-label="মু‘তামাদ"><b>হারাম</b></td>
+                  <td data-label="মূল বক্তব্য"><span class="ar" lang="ar">«يحرم على الرجل قطع لحيته»</span> — রাদ্দুল মুহতার ২/৪১৮</td>
+                  <td data-label="টীকা">ছাঁটা নিয়েও কঠোর (বিভাগ ১১)</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব"><b>মালিকী</b></td>
+                  <td data-label="মু‘তামাদ"><b>হারাম</b> (মু‘তামাদ)</td>
+                  <td data-label="মূল বক্তব্য">আল-হাত্তাব, মাওয়াহিবুল জালীল: <span class="ar" lang="ar">«وحلق اللحية لا يجوز»</span>; আদ-দুসূকী: <span class="ar" lang="ar">«يحرم على الرجل حلق لحيته أو شاربه ويؤدب فاعل ذلك»</span>; নাফরাবী (আল-ফাওয়াকিহ ২/৩০৬): <span class="ar" lang="ar">«لا شك في حرمته عند جميع الأئمة»</span></td>
+                  <td data-label="টীকা">কাযী ‘ইয়াযের <span class="ar" lang="ar">«يكره حلقها»</span> মালিকী কারাহা-পক্ষের নির্ভরযোগ্য প্রমাণ <b>নয়</b> — প্রাচীনদের ব্যবহারে কারাহা প্রায়শই তাহরীম অর্থে আসে; ‘ইয়ায অন্যত্র সর্বসম্মত-হারাম বিষয়েও «يكره» ব্যবহার করেন এবং একই বাক্যে «وقد جاء الحديث بذم فاعل ذلك» যোগ করেন। মু‘তামাদ গ্রন্থগুলো (হাত্তাব/দুসূকী/‘আদাবী) কোনো কারাহা রিওয়ায়াই উল্লেখ করে না</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব"><b>হাম্বলী</b></td>
+                  <td data-label="মু‘তামাদ"><b>হারাম</b></td>
+                  <td data-label="মূল বক্তব্য">ইবন তাইমিয়া: <span class="ar" lang="ar">«يحرم حلق اللحية للأحاديث الصحيحة، ولم يبحه أحد»</span></td>
+                  <td data-label="টীকা">সূক্ষ্মতা: ইবন কুদামা নিজে আল-শারহুল কাবীরে <span class="ar" lang="ar">«يستحب إعفاء اللحية»</span> বলেছেন; তাহরীমের সুস্পষ্ট রূপটি ইবন তাইমিয়া থেকে মাযহাবে স্থির হয়</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব"><b>শাফি‘ঈ</b></td>
+                  <td data-label="মু‘তামাদ"><b>কারাহা</b> (মু‘তামাদ)</td>
+                  <td data-label="মূল বক্তব্য">তুহফাতুল মুহতাজ (আল-হাইতামী): <span class="ar" lang="ar">«قال الشيخان: يكره حلق اللحية»</span> — আশ-শাইখান = <b>আর-রাফি‘ঈ ও আন-নববী</b>, মাযহাবের দুই সর্ববৃহৎ মুহাক্কিক; হাশিয়াতুশ শারওয়ানী: <span class="ar" lang="ar">«المعتمد عند الغزالي وشيخ الإسلام وابن حجر في التحفة والرملي والخطيب وغيرهم: الكراهة»</span></td>
+                  <td data-label="টীকা"><b>মাযহাবের ভেতরেই তাহরীমের প্রাচীন ধারা আছে:</b> আল-হালীমী: <span class="ar" lang="ar">«لا يحل لأحد أن يحلق لحيته ولا حاجبيه»</span> (আল-মিনহাজ ফী শু‘আবিল ঈমান ৩/৭৯); আল-কাফফাল আশ-শাশী (মাহাসিনুশ শারী‘আ); ইবনুর রিফ‘আ শাফি‘ঈর «الأم»-এ তাহরীমের নস দাবি করেন; আল-আযরা‘ঈ: <span class="ar" lang="ar">«الصواب تحريم حلقها جملة لغير علة بها»</span>। অর্থাৎ “শাফি‘ঈ = কারাহা” বলতে বুঝতে হবে <b>মু‘তামাদ কারাহা</b>, সর্বসম্মত কারাহা নয়</td>
+                </tr>
+                <tr>
+                  <td data-label="মাযহাব"><b>যাহিরী / ইবন হাযম</b></td>
+                  <td data-label="মু‘তামাদ">ইজমা‘র দাবি</td>
+                  <td data-label="মূল বক্তব্য"><span class="ar" lang="ar">«واتفقوا أن حلق جميع اللحية مثلة لا تجوز»</span> — মারাতিবুল ইজমা‘, পৃ. ১৫৭; ইবনুল কাত্তান, আল-ইকনা‘ ২/২৯৯-এও একই</td>
+                  <td data-label="টীকা">এই ইজমা‘-দাবি শাফি‘ঈ মু‘তামাদের অস্তিত্বের সঙ্গে আপাত-সাংঘর্ষিক; সাধারণত একে “সম্পূর্ণ মুণ্ডন মুস্‌লা হিসেবে” সীমাবদ্ধ করে পড়া হয়। ইজমা‘কে অকাট্য বলাও অতিদাবি, কারাহা-মতকে শায বলাও যাবে না</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p><b>শাফি‘ঈ মাযহাবের বাইরে ধ্রুপদি কারাহা/ইবাহার নাম আছে কি?</b> এই গবেষণায় পাওয়া যায়নি। কুরতুবী (মালিকী, আল-মুফহিম) তাহরীম পক্ষেই: <span class="ar" lang="ar">«لا يجوز حلقها ولا نتفها ولا قص الكثير منها»</span>; ইবন বাত্তাল ‘আতার আসার নকল করেছেন, নিজে কারাহা বলেননি; “ইবন হাজার নিজে হলককে মাকরূহ বলেছেন” — এমন কওল IslamWeb ফতোয়া ২১৫৮৫১ সুস্পষ্টভাবে অস্বীকার করেছে: <span class="ar" lang="ar">«لم نقف له… على قول له بكراهة حلق اللحية»</span> (index)। ইবন তাইমিয়ার «ولم يبحه أحد» ও ইবন বাযের «لا أعلم أحدا من أهل العلم قال بجوازه» এই শূন্যতারই প্রতিধ্বনি।</p>
+          <div class="note-box"><b>পরিমাণগত সারসংক্ষেপ — যাচাইকৃত:</b> ৪ মাযহাবের মু‘তামাদের মধ্যে <b>৩ = হারাম, ১ (শাফি‘ঈ) = কারাহা</b>। কারাহা-পক্ষ তাই কয়েকজন ব্যক্তি নয় — একটি প্রধান মাযহাবের আনুষ্ঠানিক অবস্থান, যা তার দুই সর্বশ্রেষ্ঠ মুহাক্কিক (রাফি‘ঈ/নববী) ধারণ করেন; তবু তা জুমহূরের বিপরীতে সংখ্যালঘু। আর <b>পূর্ণ ইবাহার</b> পেছনে ধ্রুপদি কোনো মাযহাব নেই — তা একান্ত আধুনিক ধারা (শালতূত/দারুল ইফতা মিসর; ফতোয়া ২৩১০, ২০১২: ই‘ফা ‘আদত, <span class="ar" lang="ar">«لا إثم في تركها»</span>)। কারযাভী এই ধারারও বাইরে — তাঁর অবস্থান সুন্নাহ মুআক্কাদাহ, হলক মাকরূহ: <span class="ar" lang="ar">«وأنا أخالف هؤلاء، كما أخالف الأولين»</span> (index)।</div>
+          <h4>আ-ফোর্টিওরি যুক্তি: “হলকেই যখন ইখতিলাফ, পরিমাণে তো আরও আগেই থাকবে”</h4>
+          <p>এই সূত্রটি (<span class="ar" lang="ar">إذا اختلف في الحلق ففي المقدار أولى</span>) কোনো আলিম এই মাসআলায় ব্যবহার করেছেন বলে এই গবেষণায় পাওয়া যায়নি — কারযাভীর যুক্তিও এটি নয় (তাঁর যুক্তি আমরের দালালা/ফিতরাহ/‘ইল্লত-ভিত্তিক)। এটি তাই <b>প্রশ্নকর্তার নিজস্ব যুক্তি</b> হিসেবেই চিহ্নিত করা সৎ হবে; “আলিমদের যুক্তি” বলে চালানো যাবে না। <b>পক্ষে:</b> বড় বিষয়ে (সম্পূর্ণ অপসারণ) শাফি‘ঈ মু‘তামাদের মতো ওজনদার মতভেদ থাকলে ছোট বিষয়ে (আংশিক ছাঁটা) মতভেদ অস্বীকার করা কঠিন; বাস্তবেও ছাঁটা নিয়ে মতভেদ হলকের চেয়ে <i>বেশি</i> বিস্তৃত — চার মাযহাবেই কোনো-না-কোনো ছাড় আছে। <b>বিপক্ষে (প্রতিপক্ষের জবাব):</b> ই‘ফা ওয়াজিব হলে তার “পরিমাণ” সেই ওয়াজিবেরই অংশ; হলকের মতভেদটি আসলে আমরের দালালা (ওয়াজুব নাকি নদব) নিয়ে — যে আমরকে ওয়াজিব মানেন, তাঁর কাছে পরিমাণের প্রশ্নটি সেই ওয়াজুবের ভেতরেই মীমাংসিত (কমপক্ষে কবযা পর্যন্ত)। আ-ফোর্টিওরি তখনই চলে যখন দুই প্রশ্নের ভিত্তি এক — প্রতিপক্ষ সেই একত্বই অস্বীকার করে। মাকালায় যুক্তিটি “লেখকের যুক্তি” হিসেবে ব্যবহারযোগ্য, নকলি দলিল হিসেবে নয়।</p>
+          <span class="ui" id="copyMsg" style="font-size:.85rem;color:var(--green);margin-left:8px" aria-live="polite"></span>
+        </section>
+
+        <hr class="sep" />
+
+        <hr class="sep" />
+
+        <!-- ================= HANAFI ================= -->
+        <section id="hanafi">
+          <h2><span class="num">৯</span> হানাফী মাযহাবে কবযা — স্তরে স্তরে পূর্ণাঙ্গ চিত্র</h2>
+          <p class="sec-lede">কবযা-পরিমাণটি মূলত হানাফী মাযহাবের ইস্তিনবাত, তাই এই মাযহাবের অভ্যন্তরীণ স্তরগুলো আলাদা করে দেখা জরুরি। চিত্রটি একরৈখিক নয়: প্রাচীন পাঠে বিষয়টি সুন্নাহর ভাষায় এসেছে, মুতাআখখিরদের ইস্তিনবাতে তা ওয়াজিবের দিকে গেছে, দেওবন্দী ফতোয়ায় তা সবচেয়ে কঠোর রূপ পেয়েছে, আর আধুনিক হানাফী গবেষণায় আবার প্রাচীন পাঠের দিকে ফিরে যাওয়ার দাবি উঠেছে।</p>
+
+          <h3>৯.১ &nbsp;মুতাকাদ্দিমীন — কিতাবুল আসার ও আবূ ইউসূফ</h3>
+          <p>প্রাচীনতম হানাফী পাঠটি ইমাম মুহাম্মদের «كتاب الآثار»-এ আবূ হানীফা থেকে বর্ণিত:</p>
+          <blockquote class="arq" lang="ar" dir="rtl">الإعفاء تركها حتى تكث وتكثر، والقص سنة فيها، وهو أن يقبض الرجل لحيته فما زاد منها على قبضة قطعها… وبه نأخذ</blockquote>
+          <p>বাক্যটির গঠন মনোযোগ দিয়ে পড়তে হবে: “সুন্নাহ” শব্দটি বসেছে <b>আল-কাসস</b>-এর ওপর — অর্থাৎ কবযা ধরে তার ঊর্ধ্বাংশ <i>কাটা</i> সুন্নাহ। এখানে কবযা এসেছে <b>সুন্নাহ-কাটার মাপকাঠি</b> হিসেবে — কতটুকু কাটা সুন্নাহ, তার সীমা টানতে। “এক মুষ্টি রাখা ওয়াজিব”, “কবযার কম কাটা হারাম”, “কবযা সর্বনিম্ন আবশ্যক সীমা” — এর কোনো বক্তব্যই আসারে <b>নেই</b>; কবযার নিচের অংশ নিয়ে বাক্যটি সম্পূর্ণ নীরব, তার বিষয় শুধু ঊর্ধ্বাংশ। শেষে মুহাম্মদের «وبه نأخذ» (আমরা এটাই গ্রহণ করি) পুরো ব্যবস্থাটিকে উপস্থাপন করে সুন্নাহর কাঠামোতেই, ওয়াজিবের ভাষায় নয়।</p>
+          <p><b>আবূ ইউসূফ:</b> দাড়ি লম্বা হলে তার প্রান্ত থেকে নেওয়ায় বাধা নেই — রদ্দুল মুহতারে তাঁর বরাতে: <span class="ar" lang="ar">«لا بأس بأخذ أطراف اللحية إذا طالت… وعن أبي يوسف لا بأس به»</span>। এখানেও শর্তটি «إذا طالت» — অতিরিক্ত দৈর্ঘ্যের প্রসঙ্গ।</p>
+
+          <h3>৯.২ &nbsp;মুতাআখখিরীন — দুররের সংক্ষেপ ও ইবনুল হুমামের ইস্তিনবাত</h3>
+          <p>দুররুল মুখতারের বিখ্যাত বাক্য <span class="ar" lang="ar">«السنة فيها القبضة»</span> আসারের বাক্যটিরই পরবর্তী সংক্ষিপ্ত রূপ — রদ্দুল মুহতার নিজেই তার সাক্ষ্য দেয়: <span class="ar" lang="ar">«قوله (والسنة فيها القبضة) وهو أن يقبض الرجل لحيته فما زاد منها على قبضة قطعه، كذا ذكره محمد في كتاب الآثار عن الإمام»</span>। অর্থাৎ দুরর নতুন কিছু বলেনি; শব্দটি সেখানেও <b>সুন্নাহ</b>, ওয়াজিব নয়।</p>
+          <p>“কবযা পর্যন্ত রাখা আবশ্যক” — এই ধারণাটি এসেছে ইবনুল হুমামের (মৃ. ৮৬১হি) ইস্তিনবাত থেকে। ফাতহুল কাদীরে তিনি কবযার নিচে কাটা প্রসঙ্গে লেখেন: <span class="ar" lang="ar">«وأما الأخذ منها وهي دون ذلك كما يفعله بعض المغاربة ومخنثة الرجال فلم يبحه أحد»</span> — কেউই অনুমতি দেননি। যুক্তির কাঠামোটি হলো: সুন্নাহ-মাপের নিচে কাটার অনুমতি যেহেতু কারো থেকে পাওয়া যায়নি, সেহেতু সেই মাপ পর্যন্ত রাখা আবশ্যক। খেয়াল করার বিষয়: এই সিদ্ধান্তের ভিত্তি <b>অনুমতির অনুপস্থিতি</b>, কোনো স্পষ্ট নিষেধাজ্ঞা নয় — এবং এটি আসারের বক্তব্য নয়, আসারের ওপর দাঁড়িয়ে তৈরি পরবর্তী স্তরের যুক্তি। একই ধারায় হাসকাফীর একটি বক্তব্যে অতিরিক্ত অংশ <i>কাটা</i> ওয়াজিব পর্যন্ত বলা হয়েছে (<span class="ar" lang="ar">«ومقتضاه الإثم بتركه»</span> — না কাটলে গুনাহ) — লক্ষণীয়, সেটিও কাটার ওয়াজুব, রাখার নয়। হানাফী পাঠগুলোতে র‍্যাংকের এই বিস্তার (সুন্নাহ → অতিরিক্ত কাটা ওয়াজিব → ওয়াজিবে যন্নী) <a href="#usul">বিভাগ ১২</a>-তে ছক আকারে দেওয়া হয়েছে।</p>
+
+          <h3>৯.৩ &nbsp;দেওবন্দী স্তর — ওয়াজিব / মাকরূহে তাহরীমী</h3>
+          <p>দারুল উলূম দেওবন্দের ফতোয়া-ধারায় সিদ্ধান্তটি সবচেয়ে কঠোর ও সুস্পষ্ট আকার পায়: এক মুষ্টি পর্যন্ত রাখা <b>ওয়াজিব</b>, তার কম ছাঁটা <b>মাকরূহে তাহরীমী</b> (কোথাও সরাসরি হারাম/অননুমোদিত বলা হয়েছে)। ফতাওয়া দারুল উলূম দেওবন্দ, ফতাওয়া মাহমূদিয়্যা ও ইমদাদুল ফতোয়ার এই লাইনটিই দক্ষিণ এশিয়ায় কবযা-ওয়াজিবের প্রচলিত রূপ (<a href="#modern">বিভাগ ১৩</a>)।</p>
+
+          <h3>৯.৪ &nbsp;আধুনিক স্তর — সালাহ আবুল হাজ্জ ও «رفع المرية»</h3>
+          <article class="card">
+            <div class="card-head">
+              <h3>ড. সালাহ মুহাম্মদ আবুল হাজ্জ — «رفع المرية في قص اللحية وحلقها عند الحنفية»</h3>
+              <div class="badges"><span class="badge pos-mid">কবযা সুন্নাহ, ওয়াজিব নয়</span><span class="badge verified">✓ পূর্ণ পাঠ verified live</span></div>
+            </div>
+            <p class="src-line">লেখক: الأستاذ الدكتور صلاح محمد أبو الحاج — হানাফী ফিকহ অনুষদের ডিন, جامعة العلوم الإسلامية العالمية, আম্মান, জর্ডান · প্রকাশক: مركز أنوار العلماء للدراسات (আম্মান), لرابطة علماء الحنفية العالمية-এর জন্য · الطبعة الرقمية الأولى (ডিজিটাল প্রথম সংস্করণ) · <b>সংস্করণের সাল: অযাচাইকৃত</b> — ছাপা-তথ্যের পৃষ্ঠায় সালের লাইনটি OCR-এ অস্পষ্ট («...هـ – ..٢م» আকারে পড়া যায়); archive.org-এ কপিটি আপলোড হয়েছে ১৫ ডিসেম্বর ২০২০, তাই ডিজিটাল সংস্করণটি ২০২০-এর পরের নয়</p>
+            <p>বইটি হানাফী মাযহাবের ভেতর থেকে লেখা একটি একক-মাযহাব তাহরীর (সম্পাদকীয় নিরীক্ষা) — এর কেন্দ্রীয় প্রশ্নটি লেখক নিজে এভাবে বেঁধেছেন:</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">وتكمن مشكلة البحث في الإجابة عن سؤال رئيس، وهو: هل حلق اللحية أو تقصيرها أقل من قبضة محرم عند الحنفية؟</blockquote>
+            <p>তামহীদে তিনি তাঁর উদ্দেশ্যের মধ্যে স্পষ্টভাবে রেখেছেন: যাকারিয়া কান্ধলভীর «وجوب إعفاء اللحية»-র যুক্তিগুলোর জবাব দেওয়া, এবং ভারত-পাকিস্তান-বাংলাদেশ-দক্ষিণ আফ্রিকায় প্রচলিত কঠোরতা থেকে বেরিয়ে আসা — তাঁর ভাষায়, প্রচলিত গ্রন্থগুলোতে «القبضة المسنونة»-র সুস্পষ্ট বক্তব্য থাকা সত্ত্বেও সেই কঠোরতা টিকে আছে।</p>
+            <h4>বইয়ের কাঠামো</h4>
+            <ul class="tight">
+              <li><b>তামহীদ:</b> হানাফী মাযহাবকে কেন্দ্র করে গবেষণার কারণ</li>
+              <li><b>মাবহাস ১ — উসূলুল ইস্তিনবাতের দিক থেকে</b> (৭ মাতলাব): দাড়ি সুনানুয যাওয়াইদের অন্তর্ভুক্ত; আমরের মহল্ল (বিষয়বস্তু) নিজেই কারীনা; আমরে ওয়াঈদ (শাস্তির হুমকি) নেই; ‘উমূমের তাখসীস; রাবীর আমল তাঁর রিওয়ায়াতের বিপরীতে; কিছু সাহাবীর হাদীসের বিপরীত আমল; ফিতরাহ অর্থ সুন্নাহ</li>
+              <li><b>মাবহাস ২ — অমুসলিমদের বিরোধিতার দিক থেকে:</b> তাশাব্বুহের প্রকার, শর্ত ও হুকুম; দাড়িতে তাশাব্বুহ</li>
+              <li><b>মাবহাস ৩ — মুরূআ (ভদ্রতা/সামাজিক মর্যাদা) লঙ্ঘনের দিক থেকে:</b> হানাফী মাযহাবে মুরূআর প্রভাব ও দাড়ির সঙ্গে তার সম্পর্ক</li>
+              <li><b>মাবহাস ৪ — হলকে নারীদের সাদৃশ্য (তাশাব্বুহ বিন-নিসা)</b></li>
+              <li><b>মাবহাস ৫ — ‘উমূমুল বালওয়ার দিক থেকে:</b> শাফিঈ ও মালিকী মতে হলকের হুকুম; <b>হানাফী কিতাবসমূহে হলক ও কাসস</b> (সিদ্ধান্তমূলক মাতলাব)</li>
+              <li><b>খাতিমা:</b> প্রধান ফলাফলসমূহ, তারপর দীর্ঘ গ্রন্থপঞ্জি</li>
+            </ul>
+            <h4>তাঁর সিদ্ধান্ত — নিজের পাঠ থেকে যাচাইকৃত</h4>
+            <p>প্রথম মাবহাসের শেষে:</p>
+            <blockquote class="arq" lang="ar" dir="rtl">مدار اللحية على السنية والاستحباب لا الوجوب… لا نجد شيئاً في أصول الاستنباط للحنفية [يدل على الوجوب]</blockquote>
+            <p>খাতিমার ফলাফলগুলোতে: দাড়ি «في دائرة السنية والاستحباب» (সুন্নিয়্যাহ ও ইস্তিহবাবের বৃত্তে); হানাফীদের কাছে তা <span class="ar" lang="ar">سنن الزوائد</span>-এর অন্তর্ভুক্ত; এবং ফিতরাহ-প্রসঙ্গে:</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">الفطرة معناها السنة في عبارة عامة الحنفية، فالأحاديث التي ذكرت اللحية من الفطرة تفيد على قولهم: أنها سنة لا واجبة</blockquote>
+            <p>একটি সূক্ষ্মতা তিনি নিজেই রাখেন: তাঁর কাঠামোতে ই‘ফার স্তরে সুন্নাহ মুআক্কাদার সম্ভাবনা উড়িয়ে দেওয়া হয় না («لا يمتنع أن تكون اللحية سنة مؤكدة»); কিন্তু <b>কবযা-পরিমাণটি</b> তাঁর মতে মাসনূন/মুস্তাহাব, কখনোই ওয়াজিব নয়। তাঁর মূল পাঠ: দাড়ির মতো হাইআতের পরিমাণের ভার মানুষের ‘আদতের ওপর — «فعلم أنَّ هذه الهيئات كمقدار اللحية مرجعها لعادات الناس» — শরীয়ত শুধু পরিপাটি (তাহযীব) ও তাশাব্বুহ-বর্জনে উৎসাহ দেয়।</p>
+            <h4>«فلم يبحه أحد»-এর জবাব — তাঁর মূল যুক্তি</h4>
+            <p>আবুল হাজ্জ প্রথমে বাক্যটির নিজের শর্তটি ফিরিয়ে আনেন: ইবনুল হুমামের বক্তব্যটি কবযার নিচে কাটা <i>মুখান্নাসদের (নারী-সাদৃশ্য গ্রহণকারীদের) কাজ হিসেবে</i> করার প্রসঙ্গে — <span class="ar" lang="ar">«وأما الأخذ منها وهي دون ذلك كما يفعله بعض المغاربة ومخنثة الرجال فلم يبحه أحد»</span>। তারপর তাঁর প্রধান যুক্তি:</p>
+            <blockquote class="arq" lang="ar" dir="rtl">ويؤيد هذا أن ابن الهمام قال قبلها بأسطر في شرح كلام صاحب «الهداية» لضمير: «وهو القبضة»: «أي القدر المسنون من اللحية»، فهذا صريح من ابن الهمام أن قدر القبضة مسنون وليس واجباً، فلا يعارض نفسه بعدها بأسطر ويقول بوجوب القبضة</blockquote>
+            <p>অর্থাৎ ইবনুল হুমাম নিজেই কয়েক লাইন আগে «وهو القبضة»-এর ব্যাখ্যায় বলেছেন «أي القدر المسنون من اللحية» — কবযার পরিমাণটি মাসনূন, ওয়াজিব নয়; কয়েক লাইন পরেই তিনি নিজের বিরোধিতা করে কবযা ওয়াজিব বলতে পারেন না। তাঁর আরও যুক্তি: «فلم يبحه أحد» থেকে ইজমা‘ পড়া “খুবই দূরবর্তী” ভুল-বোঝা, কারণ শাফিঈ মু‘তামাদে কবযা ওয়াজিব নয়, মালিকীদের এক কওলেও নয়, আর হানাফী কিতাবগুলোর প্রসিদ্ধ বাক্যই হলো «القبضة المسنونة وليس القبضة الواجبة»। শালাবীও ঠিক একই কাঠামো অনুসরণ করেছেন (আগে القدر المسنون, পরে নিচে-কাটার কথা শুধু মুখান্নাস/তাশাব্বুহ প্রসঙ্গে)।</p>
+            <h4>কিতাবুল আসার নিয়ে তাঁর পাঠ</h4>
+            <p>তিনি আসারের পাঠে পৌঁছান তার হানাফী সঞ্চার-ধারা ধরে — রাযীউদ্দীন আস-সারাখসীর «المحيط» থেকে:</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">والسنة فيها القبضة: وهو أن يقبض الرجل لحيته فما زاد منها على [قبضة] قطعه، كذا ذكره محمد في «كتاب الآثار» عن الإمام، قال: وبه أخذ</blockquote>
+            <p>এবং তুহফা-স্তরের বাক্যে: <span class="ar" lang="ar">«قال محمد عن أبي حنيفة: تركها حتى تكث وتكثر، والتقصير منها سنة فيما زاد على القبضة؛ لأنها زينة وكثرتها من كمال الزينة وطولها الفاحش خلاف الزينة»</span>। তাঁর পাঠে: প্রাচীনতম হানাফী স্তরে কবযা হলো ঊর্ধ্বাংশের সুন্নাহ-ছাঁটাইয়ের মাপ, পুরোপুরি সুন্নাহর ভাষায়; ফকীহদের কবযার ওপর জোরটি <b>তারগীব</b> (মাসনূন আকারের বাইরে না যেতে উৎসাহ), সর্বনিম্ন ওয়াজিব সীমা নয়। তিনি সবচেয়ে কঠিন প্রতিপক্ষ-পাঠটিও গোপন করেন না: আন-নিহায়ায় অতিরিক্ত অংশ কাটা ওয়াজিব বলা হয়েছে — তবে সেটি <i>কাটার</i> ওয়াজুব, কবযা <i>রাখার</i> নয়।</p>
+            <h4>হলক নিয়ে তাঁর অবস্থান</h4>
+            <p>পঞ্চম মাবহাসের তৃতীয় মাতলাব («حلق اللحية وقصها في كتب الحنفية») তাঁর সিদ্ধান্তমূলক অংশ। প্রথমে তিনি দেখান মাসআলাটি যাহিরুর রিওয়ায়া, মুতূন ও প্রসিদ্ধ শুরূহে <b>অনুপস্থিত</b> — «فلم تذكر في كتب ظاهر الرواية التي هي أساس المذهب ولا في المتون ولا في الشروح المشهورة» — কারণ মাযহাব একে ‘আদত (পোশাকের মতো) হিসেবে দেখেছে। তাহরীমের ভাষা এসেছে পরবর্তী ফতোয়া-সংকলনগুলো (আন-নাওয়াযিল, আল-বাযযাযিয়্যা, আল-মুজতাবা) থেকে — যেমন আল-মুজতাবার «ولذا يحرم على الرجل قطع لحيته», যা নিজের প্রসঙ্গে নারীদের চুল কাটার নিষেধ থেকে নেওয়া কিয়াস, যার কার্যকর ‘ইল্লত তাশাব্বুহ। ইবন আবিদীনের নিজের নীতি (মুতূন/শুরূহের বিরোধী ফতোয়া গ্রহণযোগ্য নয়) ও লখনভীর রায় (আল-কুনিয়া/আল-মুজতাবা অসম্পাদিত সংকলন) দিয়ে তিনি এই স্তরটিকে দুর্বল প্রমাণ করেন; দুররুল মুখতার সম্পর্কেও ইবন আবিদীনের নিজের সতর্কবাণী (অতি-সংক্ষেপ ও নকলে স্খলন) উদ্ধৃত করেন এবং বলেন, এই মাসআলায় ইবন আবিদীন মাযহাবের কিতাবগুলো থেকে তাহরীর না করে দুররের যাহিরের ওপর নির্ভর করেছেন। তাঁর রায়:</p>
+            <blockquote class="arq" lang="ar" dir="rtl">كيف وقد عرف أن ما حصل في كتب الحنفية أشبه بخطأ في الفهم، وليس قولاً في المذهب، ولو سُلّم بأنه قول في المذهب فيكون قولاً ضعيفاً لا عبرة به</blockquote>
+            <p>অর্থাৎ হানাফী কিতাবগুলোতে হলকের তাহরীম তাঁর মতে <b>ভুল-বোঝার কাছাকাছি একটি স্তর</b> — মাযহাবের কওলই নয়; মেনে নিলেও তা দুর্বল কওল, যার কোনো ওজন নেই। একই মাতলাবের সিদ্ধান্তে তিনি বলেন, তাহরীমের বক্তব্য কিছু ফতোয়া-গ্রন্থের বিচ্ছিন্ন বাক্যে সীমাবদ্ধ («القول بالتحريم في حلق اللحية شذت به بعض العبارات في كتب الفتاوى»), এবং ‘উমূমুল বালওয়ার কায়েদায় এই মাসআলায় মুসলিমদের হারাম/গুনাহের ফতোয়া দেওয়া যায় না — করণীয় শুধু নববী হাইআতের দিকে তারগীব। ‘ইল্লতগুলোও (তাশাব্বুহ, মুসলা, মুরূআ) তাঁর পাঠে ‘উরফ-নির্ভর: ইবনুল হুমাম নিজে বলেছেন «فهذه الجملة واقعة موقع التعليل» (মুখালাফার বাক্যটি ‘ইল্লতের স্থানে), আর বর্তমান সমাজে হলক অমুসলিমদের শি‘আর (পরিচয়-চিহ্ন) না থাকায় সেই ‘ইল্লতের প্রয়োগ থাকে না।</p>
+            <h4>তাঁর উসূলী স্তর — কেন আমর থেকে ওয়াজুব আসে না</h4>
+            <ul class="tight">
+              <li><b>সুনানুয যাওয়াইদ:</b> দাড়ি জিবিল্লী/‘আদী বিষয়; যাওয়াইদ-সুন্নাহ ছাড়লে গুনাহ নেই (লখনভীর বরাতে)। «القدر المسنون» বাক্যটিকে তিনি অস্বীকার করেন না — পড়েন ইস্তিহবাব-মর্যাদার “মাসনূন” হিসেবে।</li>
+              <li><b>আমরের মহল্ল কারীনা:</b> আদেশের বিষয়বস্তু নিজেই ওয়াজুব থেকে সরানোর কারীনা হতে পারে; দাড়ি দীনের আসলী মাকসূদ নয় — «محل الأمر في البحث وهو اللحية لا يحتمل الوجوب؛ لعدم كونها مقصوداً أصلياً في الدين»।</li>
+              <li><b>ওয়াঈদ নেই:</b> হানাফী সংজ্ঞায় ওয়াজিবের লক্ষণ তরক নিষেধ/শাস্তির হুমকি; দাড়ির হাদীসগুলোতে শুধু তারগীব আছে।</li>
+              <li><b>তাখসীসে ‘উমূম:</b> আমর-শব্দগুলো নবী ﷺ-এর নিজের বক্তব্য/আমলে (আবূ কুহাফার ঘটনা প্রভৃতি) তাখসীস পেয়েছে; হানাফী উসূলে তাখসীসের পর নস কাত‘ঈ থেকে যন্নীতে নামে, হুকুমের মর্যাদাও এক ধাপ নামে — «فلو كان في قطعيته يفيد الوجوب ففي ظنيته يفيد السنية مثلاً»।</li>
+              <li><b>রাবীর আমল উল্টো দিকে:</b> কবযা-পক্ষের সবচেয়ে শক্তিশালী কার্ড (‘আমালুর রাবী) তিনি উল্টে দেন: হানাফী কায়েদায় রাবীর বিপরীত আমল নসখ/তাখসীসের ইঙ্গিত («العبرة بما رأى لا بما روى»), এবং ই‘ফা-হাদীসের দুই প্রধান রাবী — ইবন উমর ও আবূ হুরায়রা — দুজনেই কবযায় ছাঁটতেন। ইবনুল হুমাম নিজে এই কাঠামো স্বীকার করেছেন (ফাতহুল কাদীর ২/৩৪৮, তাঁর উদ্ধৃতিতে)।</li>
+              <li><b>সাহাবা-তাবিঈনের আমল:</b> ‘আলী (মুখের দিকের অংশ থেকে নিতেন), হাসান বসরী («كانوا يرخصون فيما زاد على القبضة من اللحية أن يؤخذ منها»), ইবরাহীম নাখা‘ঈ (পাশ থেকে নিতেন), হাসান ও ইবন সীরীন («لا بأس به أن تأخذ من طول لحيتك») — তাঁর সিদ্ধান্ত: «فهذه كلها تدلنا على جواز التقصير للحية، وأنه هو المأثور عن الصحابة والتابعين»।</li>
+              <li><b>ফিতরাহ = সুন্নাহ:</b> মারগীনানী, বাবারতী, ইবনুল হুমাম, ‘আইনী — হানাফী কর্তৃপক্ষদের সাধারণ পাঠে ফিতরাহ অর্থ সুন্নাহ; ‘আইনী তা ই‘ফা-হাদীসের ওপরেই স্পষ্ট বলেছেন (ইবন নুজাইমের ভিন্ন পছন্দটিও তিনি সততার সঙ্গে নথিভুক্ত করেন)।</li>
+            </ul>
+            <p>খাতিমার শেষ আবেদন: «وما نرجوه من القارئين لهذا البحث أن يتسع صدرهم لغيرهم فلا ينكرون عليهم في مسألة فقهية خلافية» — এবং শেষে মুস্তাফা আয-যারকার ফতোয়ার উদ্ধৃতি। বইটির যাচাই-সীমা: পূর্ণ পাঠ archive.org-এর DjVu OCR থেকে পড়া হয়েছে; কয়েকটি জায়গায় OCR গোলমেলে — সালের লাইন ছাড়াও খাতিমার প্রথম ফলাফলের শুরু ও ইবন নুজাইমের একটি বাক্যের শেষাংশ অস্পষ্ট (<a href="#unverified">বিভাগ ১৬</a>)। একই গবেষণার পূর্ববর্তী রূপ «حكم قص اللحية وحلقها عند الحنفية» (২০১৫) archive.org-এ আছে (index); ইংরেজি অনুবাদ <i>Removing the Confusion…</i>, Sunni Publications, Rotterdam, 2024, ISBN 9789079294350 (index)।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://archive.org/stream/101-pdf/101%20pdf%20%D8%B1%D9%81%D8%B9%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D9%82%D8%B5%20%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9%20%D9%88%D8%AD%D9%84%D9%82%D9%87%D8%A7%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%AD%D9%86%D9%81%D9%8A%D8%A9_djvu.txt" target="_blank" rel="noopener">পূর্ণ পাঠ্য (DjVu OCR) — archive.org (verified live) ↗</a>
+              <a class="ext-link" href="https://dn721900.ca.archive.org/0/items/101-pdf/101%20pdf%20%D8%B1%D9%81%D8%B9%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D9%82%D8%B5%20%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9%20%D9%88%D8%AD%D9%84%D9%82%D9%87%D8%A7%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%AD%D9%86%D9%81%D9%8A%D8%A9.pdf" target="_blank" rel="noopener">PDF — archive.org (verified live) ↗</a>
+            </div>
+          </article>
+
+          <div class="note-box"><b>হানাফী স্তরগুলোর সারসংক্ষেপ:</b> মুতাকাদ্দিমীন — কবযা সুন্নাহ-ছাঁটাইয়ের মাপ (আসার), ওয়াজিবের বক্তব্য নেই; মুতাআখখিরীন — দুররে সংক্ষেপ «السنة فيها القبضة», ইবনুল হুমামের «فلم يبحه أحد» থেকে অনুমতির-অনুপস্থিতি-ভিত্তিক ওয়াজিব-ইস্তিনবাত; দেওবন্দী স্তর — ওয়াজিব/মাকরূহে তাহরীমী; আধুনিক গবেষণা (আবুল হাজ্জ) — মূল পাঠে ফিরে কবযা সুন্নাহ, হলকের তাহরীম দুর্বল/ভুল-বোঝা স্তর। একই মাযহাবের ভেতরে র‍্যাংকটি তাই সুন্নাহ থেকে ওয়াজিব পর্যন্ত বিস্তৃত — “হানাফী মতে কবযা ওয়াজিব” মাযহাবের একমাত্র বক্তব্য নয়।</div>
+        </section>
+
+
+        <!-- ================= QABDA IKHTILAF ================= -->
+        <section id="qabda-ikhtilaf">
+          <h2><span class="num">১০</span> এক মুষ্টি (قبضة) রাখা কি ওয়াজিব? — সালাফ, মুতাকাদ্দিমীন ও চার মাযহাব</h2>
+          <p class="sec-lede">কেন্দ্রীয় প্রশ্নটি ছিল: এক মুষ্টি পরিমাণ দাড়ি রাখা ওয়াজিব — এই দাবিতে সালাফ থেকে মুতাকাদ্দিমীন পর্যন্ত প্রাচীন ওলামাদের ঐকমত্য আছে, নাকি প্রসিদ্ধ মাযহাব ও বর্ণনাগুলোতে ইখতিলাফ আছে? উত্তরটি ধ্রুপদি সূত্র ধরে, মাযহাব অনুযায়ী সাজানো হলো। (ছাঁটার দলিলগুলোর তাখরীজ-ভিত্তিক আলোচনা <a href="#qabda">বিভাগ ৭</a>-তে আছে; এখানে ফোকাস কবযা-সীমার উৎস ও মাযহাবি অবস্থানে।)</p>
+
+          <h3>কবযার উৎস: নস নয়, আসার — কোনো মারফূ‘ হাদীসে দৈর্ঘ্যের সীমা নেই</h3>
+          <p>IslamWeb নিজেই স্বীকার করে (ফতোয়া ৭১২১৫, verified live):</p>
+          <blockquote class="arq small" lang="ar" dir="rtl">ولا نعلم حديثاً يحدد طولها وعرضها</blockquote>
+          <p>কবযা এসেছে সহীহ বুখারী ৫৮৯২-এ বর্ণিত ইবন ‘উমারের <b>আসার</b> থেকে:</p>
+          <blockquote class="arq small" lang="ar" dir="rtl">وكان ابن عمر إذا حج أو اعتمر قبض على لحيته فما فضل أخذه</blockquote>
+          <p>লক্ষ্য করুন: আসারটি <b>হজ্জ/‘উমরার (নুসুক) প্রসঙ্গে</b> এসেছে। ইবন হাজার নিজে মন্তব্য করেন, ইবন ‘উমার একে নুসুকে সীমাবদ্ধ রাখতেন না বলেই প্রতীয়মান হয় («الذي يظهر أن ابن عمر كان لا يخص هذا التخصيص بالنسك») — এটি ইবন হাজারের ইজতিহাদি পাঠ, আসারের শব্দ নয়। আবূ হুরায়রার অনুরূপ আসার ইবন আবী শাইবার «المصنف»-এ বর্ণিত (IslamWeb-এর উদ্ধৃতিতে); জাবিরের আসার (আবূ দাউদ; ইবন হাজারের মতে সনদ হাসান): <span class="ar" lang="ar">«كنا نعفي السبال إلا في حج أو عمرة»</span>।</p>
+          <div class="link-row">
+            <a class="ext-link" href="https://bukhari-pedia.net/book/scr_fth/7777" target="_blank" rel="noopener">فتح الباري, হাদীস ৫৮৯২-এর শরহ — bukhari-pedia (verified live) ↗</a>
+          </div>
+
+          <h3>তাবারী → ইবন হাজার: সালাফের ইখতিলাফের প্রাচীনতম পূর্ণ তালিকা</h3>
+          <p>«فتح الباري», কিতাবুল লিবাস, হাদীস ৫৮৯২-এর শরহে (verified live):</p>
+          <blockquote class="arq" lang="ar" dir="rtl">قال الطبري: ذهب قوم إلى ظاهر الحديث فكرهوا تناول شيء من اللحية من طولها ومن عرضها. وقال قوم: إذا زاد على القبضة يؤخذ الزائد… ثم حكى الطبري اختلافاً فيما يؤخذ من اللحية هل له حد أم لا؟ فأسند عن جماعة الاقتصار على أخذ الذي يزيد منها على قدر الكف، وعن الحسن البصري أنه يؤخذ من طولها وعرضها ما لم يفحش، وعن عطاء نحوه… واختار قول عطاء</blockquote>
+          <p>অর্থাৎ তাবারী (মৃ. ৩১০হি) নিজে <b>‘আতার মত বেছে নিয়েছেন</b> — দৈর্ঘ্য-প্রস্থ থেকে নেওয়া যায়, বিকট না হওয়া পর্যন্ত; কোনো কবযা-সীমা নেই। একই শরহে ‘ইয়াযের বক্তব্য: <span class="ar" lang="ar">«يكره حلق اللحية وقصها وتحذيفها، وأما الأخذ من طولها وعرضها إذا عظمت فحسن»</span> — যার ওপর নববীর আপত্তি: <span class="ar" lang="ar">«المختار ترك اللحية على حالها وأن لا يتعرض لها بتقصير ولا غيره»</span>।</p>
+
+          <h3>কাযী ‘ইয়াযের সারসংক্ষেপ — “সীমা আছে কিনা” নিয়ে সালাফের মতভেদের সবচেয়ে শক্তিশালী ধ্রুপদি সাক্ষ্য</h3>
+          <article class="card">
+            <div class="card-head">
+              <h3>আল-কাযী ‘ইয়ায — «إكمال المعلم» ২/৬৪</h3>
+              <div class="badges"><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <blockquote class="arq" lang="ar" dir="rtl">وقد اختلف السلف هل لذلك حدٌّ؟ فمنهم: من لم يُحدِّد إلا أنه لم يتركها لحد الشهرة ويأخذ منها، وكره مالك طولها جدًا، ومنهم: من حدد، فما زاد على القبضة فيزال، ومنهم من كره الأخذ منها إلا في حج أو عمرة</blockquote>
+            <p>স্বয়ং মালিকী কাযী ‘ইয়ায (মৃ. ৫৪৪হি) সাক্ষ্য দিচ্ছেন: সালাফের একদল <b>কোনো সীমাই নির্ধারণ করেননি</b> — দাড়ি শুহরার (অস্বাভাবিক দৃষ্টিকটু) পর্যায়ে না পৌঁছালেই তারা তা থেকে নিতেন। <b>তবে সতর্কতা:</b> এই সাক্ষ্য প্রমাণ করে “সীমা নিয়ে মতভেদ ছিল” — এটি কবযার <i>কম</i> থাকা অবস্থায় ছাঁটার অনুমতির সরীহ প্রমাণ <b>নয়</b>; ‘ইয়াযের আলোচনার প্রসঙ্গ বেড়ে-যাওয়া দাড়ি, এবং ফাতহুল বারীর সংস্করণে তাঁর বক্তব্যে শর্তটি সুস্পষ্ট: <span class="ar" lang="ar">«إذا عظمت»</span> (বড়/বেড়ে গেলে)। গ্রেডিং: <a href="#sarih">বিভাগ ১১</a>।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://shamela.ws/book/769/310" target="_blank" rel="noopener">إكمال المعلم-উদ্ধৃতি — shamela.ws (verified live) ↗</a>
+            </div>
+          </article>
+
+          <h3>মাযহাবভিত্তিক ছক</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>স্তর / মাযহাব</th><th>حلق (সম্পূর্ণ শেভ)</th><th>কবযার বেশি অংশ নেওয়া</th><th>কবযার নিচে নেওয়া</th><th>মূল উদ্ধৃতি / সূত্র</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td data-label="স্তর / মাযহাব"><b>সালাফ (তাবারীর বর্ণনা)</b></td>
+                  <td data-label="حلق">—</td>
+                  <td data-label="কবযার বেশি">একদল: শুধু কবযার বেশি অংশ নেওয়া যায়</td>
+                  <td data-label="কবযার নিচে">হাসান বসরী ও ‘আতা: দৈর্ঘ্য-প্রস্থ থেকে নেওয়া যায় «ما لم يفحش» (বিকট না হলে); তাবারী ‘আতার মত বেছে নেন — <b>তবে শর্তগুলোই («ما لم يفحش», ‘আতার ক্ষেত্রে «إذا كثرت») প্রমাণ করে আলোচনা অতিরিক্ত বৃদ্ধি নিয়ে</b>; কবযার নিচের সরীহ অনুমতি নয় (গ্রেড: غير دال, <a href="#sarih">১১</a>)</td>
+                  <td data-label="সূত্র">فتح الباري, হাদীস ৫৮৯২-এর শরহ</td>
+                </tr>
+                <tr>
+                  <td data-label="স্তর / মাযহাব"><b>হানাফী (মুতাআখখির মু‘তামাদ)</b></td>
+                  <td data-label="حلق">হারাম</td>
+                  <td data-label="কবযার বেশি">সুন্নাহ — মুহাম্মদ, «الأثر»-এ আবূ হানীফা থেকে: <span class="ar" lang="ar">«الإعفاء تركها حتى تكث وتكثر والقص سنة فيها وهو أن يقبض الرجل لحيته فما زاد منها على قبضة قطعها… وبه نأخذ»</span></td>
+                  <td data-label="কবযার নিচে">ইবনুল হুমাম: <span class="ar" lang="ar">«وأما الأخذ منها وهي دون ذلك… فلم يبحه أحد»</span>; তবে ইবন ‘আবিদীন একই পৃষ্ঠায়: <span class="ar" lang="ar">«لا بأس بأخذ أطراف اللحية إذا طالت… وعن أبي يوسف لا بأس به»</span></td>
+                  <td data-label="সূত্র">فتح القدير ২/৩৪৭–৩৪৮ · رد المحتار ২/৪১৮ — <a href="https://shamela.ws/book/21613/1074" target="_blank" rel="noopener">shamela (verified live) ↗</a></td>
+                </tr>
+                <tr>
+                  <td data-label="স্তর / মাযহাব"><b>মালিকী</b></td>
+                  <td data-label="حلق">মুতাআখখিরীনে হারাম (হাত্তাব, দাসূকী); ‘ইয়াযের ভাষায় মাকরূহ</td>
+                  <td data-label="কবযার বেশি">মালিক (ইবনুল কাসিমের রিওয়ায়াতে, বাজী, «المنتقى»): <span class="ar" lang="ar">«لا بأس أن يؤخذ ما تطاير من اللحية وشذ»</span>; অতিলম্বা হলে: <span class="ar" lang="ar">«أرى أن يؤخذ منها وتقص»</span></td>
+                  <td data-label="কবযার নিচে">নাফরাবী, «الفواكه الدواني» ২/৩০৭: <span class="ar" lang="ar">«والمعروف لا حد للمأخوذ، وينبغي الاقتصار على ما تحسن به الهيئة»</span> — <b>তবে প্রসঙ্গটি হলো «إذا طالت طولا كثيرا»</b> (অতিরিক্ত লম্বা হলে): “কতটা <i>কাটা</i> যাবে তার সীমা নেই”, “কতটা <i>রাখতে</i> হবে তার সীমা নেই” — এমন নয়। প্রসঙ্গ ছাড়া উদ্ধৃত করলে বাক্যটি বিভ্রান্তিকর হয়; গ্রেড: غير دال (<a href="#sarih">১১</a>)</td>
+                  <td data-label="সূত্র">المنتقى (বাজী) · الفواكه الدواني · IslamWeb 185583, 326665</td>
+                </tr>
+                <tr>
+                  <td data-label="স্তর / মাযহাব"><b>শাফি‘ঈ (মু‘তামাদ)</b></td>
+                  <td data-label="حلق"><b>মাকরূহ</b> (রাফি‘ঈ ও নববী); পাল্টা রিওয়ায়াত: ইবনুর রিফ‘আ বলেন শাফি‘ঈ «الأم»-এ তাহরীমের নস দিয়েছেন (৬/৮৮: «وهو وإن كان في اللحية لا يجوز»); হালীমী/কাফফাল আশ-শাশীও তাহরীমপন্থী — মাযহাবের ভেতরেই বিতর্কিত</td>
+                  <td data-label="কবযার বেশি">নববী, «المجموع» ১/৩৪৩ (কোনো কোনো ছাপায় ১/২৯০): <span class="ar" lang="ar">«والصحيح كراهة الأخذ منها مطلقاً، بل يتركها على حالها كيف كانت»</span>; গাযালী, «إحياء»: কবযার বেশি অংশ কাটা «لا بأس» — শা‘বী ও ইবন সীরীন তা পছন্দ করতেন, হাসান ও কাতাদা অপছন্দ করতেন</td>
+                  <td data-label="কবযার নিচে">মু‘তামাদে মাকরূহ — নববীর “মুখতার” অনুযায়ী কোনো ছাঁটাই নয়</td>
+                  <td data-label="সূত্র">المجموع ১/৩৪৩ · إحياء علوم الدين · IslamWeb লাইব্রেরি</td>
+                </tr>
+                <tr>
+                  <td data-label="স্তর / মাযহাব"><b>হাম্বলী</b></td>
+                  <td data-label="حلق">হারাম (ইবন তাইমিয়া, «الفتاوى الكبرى» ৫/৩০২ — index)</td>
+                  <td data-label="কবযার বেশি">ইবন মুফলিহ, «الآداب الشرعية»: <span class="ar" lang="ar">«يسن أن يعفي لحيته. وقيل: قدر قبضة، وله أخذ ما زاد عنها وتركه. نص عليه، وقيل: تركه أولى»</span> — আহমদের নস অনুযায়ী বেশি অংশ নেওয়া/রাখা উভয়ই বৈধ</td>
+                  <td data-label="কবযার নিচে">লাবদী (হাম্বলী): কবযার নিচে নেওয়া নিয়ে «فلم أجد أحدًا تعرض له؛ إلا أني رأيت بعض الحنفية صرح بالإجماع على عدم إباحته» — হাম্বলী উৎসে সরাসরি নস নেই, হানাফী দাবির ওপর নির্ভর</td>
+                  <td data-label="সূত্র">الآداب الشرعية · IslamQA 391702 (verified live)</td>
+                </tr>
+                <tr>
+                  <td data-label="স্তর / মাযহাব"><b>ইবন হাযম / যাহিরী</b></td>
+                  <td data-label="حلق"><span class="ar" lang="ar">«واتفقوا أن حلق جميع اللحية مثلة لا تجوز»</span></td>
+                  <td data-label="কবযার বেশি">—</td>
+                  <td data-label="কবযার নিচে">—</td>
+                  <td data-label="সূত্র">مراتب الإجماع, পৃ. ১৫৭</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>তিরমিযী ২৭৬২ — ছাঁটার হাদীসটির তাহকীক</h3>
+          <p>‘আমর ইবন শু‘আইব সূত্রে বর্ণিত <span class="ar" lang="ar">«أن النبي صلى الله عليه وسلم كان يأخذ من لحيته من عرضها وطولها»</span> হাদীসটি সম্পর্কে: তিরমিযী নিজে বলেছেন «حديث غريب» এবং বুখারীর মন্তব্য নকল করেছেন যে রাবী ‘উমর ইবন হারূনের এমন আর কোনো ভিত্তিসম্পন্ন হাদীস জানা নেই; নববী («المجموع»): <span class="ar" lang="ar">«رواه الترمذي بإسناد ضعيف لا يحتج به»</span>; ইবনুল জাওযী: «لا يثبت»; আলবানী: <b>موضوع</b>। সুতরাং এই হাদীস দিয়ে ছাঁটার পক্ষে দলিল দেওয়া যায় না — ছাঁট-পন্থীদের আসল ভিত্তি আসার ও মালিকী/তাবারী স্তর, এই হাদীস নয়।</p>
+          <div class="link-row">
+            <a class="ext-link" href="https://dorar.net/h/tfIzhvFN" target="_blank" rel="noopener">তিরমিযী ২৭৬২-এর তাহকীক — dorar.net (index) ↗</a>
+          </div>
+
+          <div class="note-box">
+            <b>সিদ্ধান্ত:</b> <b>(ক) হলক (সম্পূর্ণ শেভ):</b> “জুমহূরের মতে হারাম, শাফি‘ঈ মু‘তামাদে মাকরূহ” — এই সারসংক্ষেপটি <b>শুদ্ধ ও যথেষ্ট নির্ভুল</b> (কুয়েতি বিশ্বকোষও ঠিক এভাবেই বলে, <a href="#modern">বিভাগ ১৩</a>; কারাহা-পক্ষের ওজনের পূর্ণ বিশ্লেষণ <a href="#ijma">বিভাগ ৮</a>-এ)। তবে দুটি সতর্কতা: শাফি‘ঈ মাযহাবের ভেতরে «الأم»-এর নস নিয়ে তাহরীম-পাঠও আছে; আর মিসরীয় আজহারী/দার-ইফতা ধারা হলককে মাকরূহ/গুনাহহীন পর্যন্ত নেয় — সেটি ক্লাসিক্যাল চার মাযহাবের বাইরের আধুনিক প্রাতিষ্ঠানিক অবস্থান। <b>(খ) কবযা ওয়াজিব-সীমা হিসেবে: মুতাকাদ্দিমীনদের ইজমা‘ নেই</b> — সীমা আছে কিনা তা নিয়েই সালাফদের মধ্যে মতভেদ ছিল (‘ইয়াযের সাক্ষ্য)। <b>কিন্তু এর উল্টো দাবিটাও সরীহ নসে প্রমাণিত নয়:</b> «فلم يبحه أحد» উক্তিটি ইবনুল হুমামের (মৃ. ৮৬১হি) — হানাফী <i>মুতাআখখির</i> দাবি, সালাফের বর্ণনা নয়; আবার ‘ইয়াযের সাক্ষ্য, মালিকের «ما تطاير وشذ» রিওয়ায়াত, হাসান/‘আতার «ما لم يفحش» মানদণ্ড ও তাবারীর সেই মত গ্রহণ — এগুলো প্রমাণ করে <i>অতিরিক্ত লম্বা/বিকৃত দাড়ি ছাঁটায় মতভেদ ছিল ও একদল সীমা বাঁধেননি</i>, কিন্তু কবযার কম থাকা অবস্থায় ছাঁটার <b>সরীহ অনুমতি এগুলোর কোনোটিতেই নেই</b>। কবযা তাই সবচেয়ে সৎ বর্ণনায়: <b>ইবন ‘উমারের আসার-ভিত্তিক একটি প্রভাবশালী ইজতিহাদি মানদণ্ড (হানাফী মুতাআখখিরীন + হাম্বলী + আধুনিক সালাফী ধারা), সর্বসম্মত ওয়াজিব সীমা নয় — এবং তার নিচে যাওয়ার অনুমতিও ধ্রুপদি সরীহ নসে নেই; সেই মতটির ভিত্তি ইস্তিনবাত ও আধুনিক ইজতিহাদ</b> (<a href="#sarih">বিভাগ ১১</a>)।
+          </div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= SARIH TEST ================= -->
+        <section id="sarih">
+          <h2><span class="num">১১</span> সরীহ প্রমাণের পরীক্ষা — কবযার নিচে ছাঁটার সুস্পষ্ট বক্তব্য আছে কি?</h2>
+          <p class="sec-lede">এখানে প্রশ্নটি কঠোরভাবে সীমাবদ্ধ: চার মাযহাবের ধ্রুপদি বই, সালাফের আসার ও প্রধান শরহগুলোতে এমন কোনো <b>সরীহ (صريح — সুস্পষ্ট, দ্ব্যর্থহীন)</b> বক্তব্য আছে কি, যেখানে বলা হয়েছে — দাড়ি কবযার কম থাকা অবস্থায় তা আরও ছাঁটা জায়েয, অথবা অন্তত এক মুষ্টি রাখা ওয়াজিব নয়, অথবা কবযার কম রাখলে ওয়াজিব লঙ্ঘন হয় না? প্রতিটি প্রার্থী-প্রমাণকে তিনটি গ্রেডে ভাগ করা হয়েছে: <b>صريح</b> (সুস্পষ্টভাবে এই প্রশ্নেরই উত্তর), <b>محتمل</b> (সম্ভাব্য ইঙ্গিত — মাফহূম/মুতলাক, কিন্তু সরীহ নয়), <b>غير دال</b> (এই প্রশ্নে প্রমাণই নয় — প্রসঙ্গ অতিরিক্ত লম্বা/বিকৃত দাড়ি)।</p>
+
+          <div class="danger-box">
+            <h3>রায়: মুতাকাদ্দিমীনদের কোনো সরীহ বক্তব্য পাওয়া যায়নি — আপত্তিটি টিকে গেছে</h3>
+            <p lang="ar" dir="rtl" style="text-align:right;font-family:'Amiri',serif;font-size:1.15rem">لم يوجد نص صريح عند المتقدمين يجيز الأخذ من اللحية وهي دون القبضة، أو ينفي وجوب القبضة.</p>
+            <p>বরং ধ্রুপদি সাহিত্যের সবচেয়ে স্পষ্ট বাক্যটি এই প্রশ্নে <b>বিপরীত দিকে</b>: হানাফী ধারায় বারবার পুনরাবৃত্ত <span class="ar" lang="ar">«وأما الأخذ منها وهي دون ذلك [أي دون القبضة]… فلم يبحه أحد»</span> (আদ-দুররুল মুখতার/ফাতহুল কাদীর/আল-বাহরুর রাইক/রাদ্দুল মুহতার ২/৪১৮)। এমনকি এই মাসআলায় কঠোর পক্ষের দুটি আধুনিক ফতোয়া-প্রতিষ্ঠান সরাসরি প্রশ্নের উত্তরে তা স্বীকার করেছে — IslamWeb ফতোয়া ১৯২৯৮৫: <span class="ar" lang="ar">«فلم نقف على من نسب إليهم ذلك»</span> (চার ইমামের কারো দিকে কবযার নিচের অনুমতি আরোপিত পাইনি); ফতোয়া ১৮৫৫৮৩ কবযার নিচে ছাঁটার মতের নামকরা প্রবক্তা হিসেবে দেয় <b>শুধু আধুনিক কারযাভীর</b> নাম। অতএব কবযার নিচের অনুমতির আধুনিক মতটি টিকে আছে <b>ইস্তিনবাত (عدم الحد-এর মতভেদ থেকে) + আধুনিক ইজতিহাদ</b>-এর ওপর, ধ্রুপদি সরীহ নসের ওপর নয়।</p>
+          </div>
+
+          <h3>মুসান্নাফ ইবন আবী শাইবার পুরো বাবটি — ১১টি আসারের গ্রেড</h3>
+          <p>«ما قالوا في الأخذ من اللحية» বাবের (খণ্ড ৬, মুদ্রিত পৃ. ১০৯; IslamWeb লাইব্রেরিতে সরাসরি পড়া — verified live) সব ১১টি আসার পরীক্ষা করা হয়েছে। <b>কোনো আসারই “দাড়ি ইতিমধ্যে কবযার চেয়ে ছোট, তারপরও ছাঁটা হলো” — এই দৃশ্য বর্ণনা করে না।</b> যা আছে: (ক) কবযার ঊর্ধ্বাংশ নেওয়া (সংখ্যাগরিষ্ঠ — আবূ হুরায়রা: <span class="ar" lang="ar">«يقبض على لحيته ثم يأخذ ما فضل عن القبضة»</span>; হাসান: <span class="ar" lang="ar">«كانوا يرخصون فيما زاد على القبضة»</span>; ইবন ‘উমার) — غير دال; (খ) পাশ/প্রস্থ (<span class="ar" lang="ar">عارض</span>) থেকে শর্তহীন নেওয়ার কয়েকটি মুতলাক বর্ণনা (‘আলী, ইব্রাহীম, তাউস: <span class="ar" lang="ar">«كان يأخذ من لحيته ولا يوجبه»</span>; হাসান ও ইবন সীরীন: <span class="ar" lang="ar">«لا بأس به أن تأخذ من طول لحيتك»</span>) — محتمل মাত্র, কারণ একই হাসান থেকেই কবযা-সীমা বর্ণিত, ফলে মুতলাকটি মুকায়্যাদের ওপর হামল হয়; (গ) জাবিরের আসার বরং সীমাবদ্ধতামুখী: <span class="ar" lang="ar">«لا نأخذ من طولها إلا في حج أو عمرة»</span>। প্রস্থ থেকে নেওয়ার সবচেয়ে শক্তিশালী আসার-ভিত্তি হলো ইব্রাহীমের বর্ণনা (<span class="ar" lang="ar">«كانوا يطيبون لحاهم ويأخذون من عوارضها»</span>) — কিন্তু সেখানেও “কবযার কম থাকা অবস্থায়” — এই অবস্থার কোনো বর্ণনা নেই।</p>
+          <div class="link-row">
+            <a class="ext-link" href="https://www.islamweb.net/ar/library/content/10/3504/%D9%85%D8%A7-%D9%82%D8%A7%D9%84%D9%88%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9" target="_blank" rel="noopener">مصنف ابن أبي شيبة — বাবটির পূর্ণ পাঠ্য, IslamWeb (verified live) ↗</a>
+          </div>
+
+          <h3>গ্রেডেড প্রমাণ-সারণি — সব প্রার্থী-উৎস</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>প্রমাণ</th><th>মূল অংশ (verbatim)</th><th>গ্রেড</th><th>কেন</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td data-label="প্রমাণ"><b>আল-কুরতুবী, আল-মুফহিম ১/৫১২</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«فلا يجوز حلقها، ولا نتفها، ولا قص الكثير منها، فأما أخذ ما تطاير منها وما يشوه ويدعو إلى الشهرة طولا وعرضا فحسن عند مالك وغيره من السلف»</span></td>
+                  <td data-label="গ্রেড"><b>محتمل — সবচেয়ে শক্তিশালী</b></td>
+                  <td data-label="কেন">নিষেধ «الكثير» (বেশি পরিমাণ)-এর ওপর সীমাবদ্ধ — মাফহূমে “অল্প ছাঁটা নিষিদ্ধ নয়” বোঝায়, এবং তিনি কোনো কবযা-সীমা বাঁধেননি। কিন্তু (ক) এটি মাফহূম, মনতূক নয়; (খ) অনুমোদিত অংশ আবার «ما تطاير… وما يشوه» (এলোমেলো/বিকৃতিকারী) দিয়েই বাঁধা; (গ) “অল্প” বলতে দাড়িকে কবযার নিচে নামিয়ে আনা বোঝায় কিনা — বলেননি</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>আল-‘আদাবী (মালিকী, হাশিয়া)</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«والظاهر أن محل الحرمة… إذا كان يحصل بالقص مثلة… وأما إذا طالت قليلا وكان القص لا يحصل به مثلة فالظاهر أنه خلاف الأولى»</span></td>
+                  <td data-label="গ্রেড"><b>محتمل — শক্তিশালী</b></td>
+                  <td data-label="কেন">দাড়ি “অল্প বেড়েছে” এমন অবস্থায় মুস্‌লা ছাড়া ছাঁটলে তা হারাম নয়, খিলাফুল আওলা মাত্র — এতে অন্তত “ছোট-দাড়ি ছাঁটা = হারাম” ধারণাটি মালিকী ধারার ভেতরেই ভাঙে। কিন্তু বক্তব্যটি মুস্‌লা-কেন্দ্রিক, কবযা-কেন্দ্রিক নয়; “কবযার নিচে রাখা জায়েয” — এ কথা তিনি বলেননি</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>কাযী ‘ইয়ায — শাওকানীর উদ্ধৃতিতে (নাইলুল আওতার ১/১৪৩)</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«وأما الأخذ من طولها وعرضها فحسن، وتكره الشهرة في تعظيمها كما تكره في قصها وجزها»</span></td>
+                  <td data-label="গ্রেড"><b>محتمل</b></td>
+                  <td data-label="কেন">শাওকানীর উদ্ধৃতিতে «إذا عظمت» শর্তটি নেই — মুতলাক “দৈর্ঘ্য-প্রস্থ থেকে নেওয়া হাসান”। কিন্তু ফাতহুল বারীর সংস্করণে শর্তটি আছে, ‘ইয়াযের পরের বাক্য («اختلف السلف هل لذلك حد؟») প্রসঙ্গটিকে বেড়ে-যাওয়া দাড়ির দিকেই নেয়, এবং قَصّ-কে তিনি কারাহার তালিকাতেই রেখেছেন। দুই সংস্করণের পার্থক্য লক্ষণীয় ও রিপোর্টযোগ্য, কিন্তু সরীহ নয়</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>ইবনুল মালিক, শারহুল মাসাবীহ; আস-সিনদী</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«وأما الأخذ من طولها أو عرضها ليناسب فحسن، لكن المختار ألا يتعرض لها بقص شيء منها»</span> · <span class="ar" lang="ar">«فلا ينافيه ما جاء من أخذها طولا وعرضا للإصلاح»</span></td>
+                  <td data-label="গ্রেড"><b>محتمل</b></td>
+                  <td data-label="কেন">“সামঞ্জস্যের জন্য”/“সংস্কারের জন্য” নেওয়া হাসান — শর্তহীন শোনায়; কিন্তু ইবনুল মালিকের “মুখতার” হলো কিছুই না কাটা, আর ইসলাহ ধারণাটি বিকৃতি/অসামঞ্জস্যের প্রসঙ্গেই ব্যবহৃত</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>আল-গাযালী, আল-ইহইয়া ১/১৪৩</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«وقد اختلفوا فيما طال منها؛ فقيل: إن قبض الرجل على لحيته، وأخذ ما فضل عن القبضة فلا بأس… والأمر في هذا قريب إن لم ينته إلى تقصيص اللحية وتدويرها من الجوانب؛ لأن الطول المفرط قد يشوه الخلقة»</span></td>
+                  <td data-label="গ্রেড"><b>غير دال</b> (বরং বিপরীত-ইঙ্গিতবাহী)</td>
+                  <td data-label="কেন">পুরো আলোচনা «فيما طال منها» (যা লম্বা হয়েছে) নিয়ে; গাযালীর ছাড়ের সীমা হলো যেন তা تقصيص (খাটো করে ফেলা)-এ না পৌঁছায় — কবযার নিচে যাওয়ার অনুমতি তো নয়ই, “খাটো করা”-কেই তিনি সীমারেখা টেনেছেন। নববী আল-মাজমূ‘তে এর পরেই নিজের মত দেন: <span class="ar" lang="ar">«والصحيح: كراهة الأخذ منها مطلقا، بل يتركها على حالها كيف كانت»</span> — বিপরীত দিকে</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>কাযী ‘ইয়ায — ফাতহুল বারীর সংস্করণে; তাবারী/হাসান/‘আতা</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«وأما الأخذ من طولها وعرضها إذا عظمت فحسن»</span> · <span class="ar" lang="ar">«يؤخذ من طولها وعرضها ما لم يفحش»</span> · ‘আতা (ইবন বাত্তালে): <span class="ar" lang="ar">«لا بأس أن يأخذ من لحيته الشيء القليل من طولها وعرضها إذا كثرت»</span></td>
+                  <td data-label="গ্রেড"><b>غير دال</b></td>
+                  <td data-label="কেন">তিনটি শর্তই — «إذا عظمت», «ما لم يفحش», «إذا كثرت» — প্রমাণ করে আলোচনা অতিরিক্ত বৃদ্ধি নিয়ে। তাবারী ‘আতার মত বেছে নিয়েছেন এই যুক্তিতে: ছেড়ে দিলে অতিরিক্ত দৈর্ঘ্য-প্রস্থ মানুষকে হাসির পাত্র করে</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>আল-বাজী, আল-মুনতাকা (মালিক থেকে)</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«لا بأس أن يؤخذ ما تطاير من اللحية وشذ. قيل لمالك: فإذا طالت جدا؟ قال: أرى أن يؤخذ منها وتقص»</span></td>
+                  <td data-label="গ্রেড"><b>غير دال</b></td>
+                  <td data-label="কেন">দুটোই — تطاير/شذ (ছড়িয়ে থাকা) ও «طالت جدا» (খুব লম্বা হলে) — অতিরিক্ত অবস্থার বর্ণনা</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>আন-নাফরাবী, আল-ফাওয়াকিহ আদ-দাওয়ানী ২/৩০৭</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«ولا بأس بالأخذ من طولها إذا طالت طولا كثيرا بحيث خرجت عن المعتاد… والمعروف لا حد للمأخوذ، وينبغي الاقتصار على ما تحسن به الهيئة»</span></td>
+                  <td data-label="গ্রেড"><b>غير دال</b></td>
+                  <td data-label="কেন">«لا حد للمأخوذ»-এর প্রসঙ্গ «إذا طالت طولا كثيرا» — অর্থাৎ কতটা <i>কাটা যাবে</i> তার সীমা নেই, কতটা <i>রাখতে হবে</i> তার সীমা নেই — এমন নয়। প্রসঙ্গ ছাড়া উদ্ধৃত করলে বাক্যটি বিভ্রান্তিকর হয়</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>হানাফী ধ্রুপদি ধারা; আবূ ইউসূফের বর্ণনা; আল-ফাতাওয়া আল-হিনদিয়্যা ৫/৩৫৮</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«وأما الأخذ منها وهي دون ذلك [أي دون القبضة] كما يفعله بعض المغاربة ومخنثة الرجال فلم يبحه أحد»</span> · <span class="ar" lang="ar">«لا بأس بأخذ أطراف اللحية إذا طالت… وعن أبي يوسف لا بأس به»</span> · <span class="ar" lang="ar">«ولا بأس إذا طالت لحيته أن يأخذ من أطرافها، ولا بأس أن يقبض على لحيته فإن زاد على قبضته منها شيء جزه»</span></td>
+                  <td data-label="গ্রেড"><b>বিপরীত দিকে صريح</b></td>
+                  <td data-label="কেন">ধ্রুপদি সাহিত্যের সবচেয়ে স্পষ্ট বাক্য এই প্রশ্নে — এবং তা নিচের অনুমতির <i>বিরুদ্ধে</i>। আবূ ইউসূফের বর্ণনাতেও «إذا طالت» শর্তটি সুস্পষ্টভাবে অতিরিক্ত দৈর্ঘ্যের। IslamQA.org-এর হানাফী ফতোয়ার স্বীকৃতি (index): প্রাচীন হানাফীরা কবযার নিচের বিষয়ে সরীহ ছিলেন না, পরবর্তীরাই এই “কেউ অনুমতি দেয়নি” সিদ্ধান্ত স্পষ্ট করেছেন। পরবর্তী সূক্ষ্মতা: কাবুল বিশ্ববিদ্যালয়ের জার্নাল (JIS ১/৪, ১৪৪৬হি, index) অনুযায়ী হানাফীদের কাছে কবযার নিচে কাটা <b>মাকরূহ কারাহা তাহরীমিয়্যা</b> — পরিভাষাটি তাহরীমেরই প্রায়-সমার্থক, শিথিলতা নয়; আর “কবযা সুন্নাহ, ওয়াজিব শুধু ই‘ফা” — এই বিভাজন (সালাহ আবুল হাজ, আধুনিক হানাফী মুহাক্কিক) <b>আধুনিক</b> পাঠ, ধ্রুপদি রিওয়ায়া নয়</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>IslamWeb ফতোয়া ৩১৬৩৪২ (আধুনিক)</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«فأخذ ما دون القبضة من اللحية أجازه بعض أهل العلم، حتى ذهب بعضهم إلى أنه لا حد للمأخوذ منها ما لم يصل إلى حلقها بالكلية»</span></td>
+                  <td data-label="গ্রেড">নামহীন দাবি — গ্রেডযোগ্য প্রমাণ নয়</td>
+                  <td data-label="কেন">“بعضهم” কারা — নাম, বই, যুগ কিছুই নেই; একই প্রতিষ্ঠানের ফতোয়া ১৮৫৫৮৩ সেই “بعض”-এর প্রধান নাম হিসেবে শুধু কারযাভীকে দেয়। ধ্রুপদি আরোপ হিসেবে ব্যবহার অযোগ্য</td>
+                </tr>
+                <tr>
+                  <td data-label="প্রমাণ"><b>আল-কারযাভী (আধুনিক)</b></td>
+                  <td data-label="মূল অংশ"><span class="ar" lang="ar">«وليس المراد بإعفائها ألا يأخذ منها شيئا أصلا… بل يأخذ من طولها وعرضها، كما روي ذلك في حديث عند الترمذي، وكما كان يفعل بعض السلف»</span></td>
+                  <td data-label="গ্রেড"><b>আধুনিকদের মধ্যে সরীহের সবচেয়ে কাছাকাছি — কিন্তু ধ্রুপদি নয়</b></td>
+                  <td data-label="কেন">তিনি “কিছুই না কাটা” অর্থটি সুস্পষ্টভাবে প্রত্যাখ্যান করেন — আধুনিক ইজতিহাদ হিসেবে এটি স্পষ্ট মত। কিন্তু তাঁর দলিল: তিরমিযীর দুর্বল (কারো মতে অতি-দুর্বল/মাওদূ‘) হাদীস + “কিছু সালাফের আমল” — যা ওপরে গ্রেড করে দেখানো হয়েছে محتمل মাত্র। «ليس للقبضة أصل» জাতীয় কোনো বাক্য তাঁর থেকে এই গবেষণায় পাওয়া যায়নি — এমন উক্তি তাঁর নামে চালানো যাবে না</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note-box">
+            <b>সৎ রায় — কবযার নিচের মতটির ভিত্তি আসলে কী:</b> (১) “নির্দিষ্ট সীমা নেই” — এই মতভেদের অস্তিত্ব (‘ইয়ায/শাওকানী); (২) প্রস্থ/পাশ থেকে নেওয়ার মুতলাক আসার; (৩) আধুনিক ইজতিহাদ (কারযাভী প্রমুখ, যাঁরা ই‘ফাকেই ওয়াজিব মনে করেন না)। <b>ধ্রুপদি অনুমতি-নস নয়।</b> ভারসাম্যের জন্য লক্ষ্য করুন: আধুনিক যুগেও সরীহ বক্তব্য দুই দিকেই আছে — ইবন বায হলক সম্পর্কে বলেন <span class="ar" lang="ar">«لا أعلم أحدا من أهل العلم قال بجوازه»</span>, লাজনা/ইবন ‘উসাইমীনের মতে কোনো অংশই কাটা যাবে না (index) — আধুনিক “স্পষ্টতা” ধ্রুপদি প্রমাণের ঘাটতি পূরণ করে না, কোনো দিকেই নয়।
+          </div>
+          <div class="link-row">
+            <a class="ext-link" href="https://www.islamweb.net/ar/fatwa/192985/حكم-تقصير-اللحية-بما-دون-القبضة" target="_blank" rel="noopener">IslamWeb ফতোয়া ১৯২৯৮৫ — “চার ইমামের কারো দিকে আরোপিত পাইনি” (verified live) ↗</a>
+            <a class="ext-link" href="https://www.islamweb.net/amp/ar/fatwa/316342/" target="_blank" rel="noopener">IslamWeb ফতোয়া ৩১৬৩৪২ — নামহীন “بعضهم” দাবি (verified live) ↗</a>
+            <a class="ext-link" href="https://dorar.net/feqhia/3254/%D8%A7%D9%84%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9" target="_blank" rel="noopener">আদ-দুরার আস-সানিয়্যা — حكم الأخذ من اللحية (verified live) ↗</a>
+            <a class="ext-link" href="https://dorar.net/feqhia/3252" target="_blank" rel="noopener">আদ-দুরার আস-সানিয়্যা — حكم حلق اللحية (verified live) ↗</a>
+          </div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= USUL AUDIT ================= -->
+        <section id="usul">
+          <h2><span class="num">১২</span> উসূল অডিট — কবযা-ওয়াজিবের ইস্তিনবাত: নস্ নাকি ইস্তিনবাত?</h2>
+          <p class="sec-lede">এখানে প্রশ্নগুলো হলো: কোনো হাদীসে পরিমাণ নির্দিষ্ট না থাকলে এক মুষ্টির পরিমাণটি ফিকহের দৃষ্টিকোণ থেকে কীভাবে প্রমাণিত হয় — ইস্তিনবাতের উসূল (নীতিমালা) কী? প্রমাণ কি ইবন ‘উমারের আসার? একটি হুকুম ওয়াজিব হওয়ার শর্তগুলো এখানে পূরণ হয় কি? এবং দুই পক্ষের যুক্তি ও পাল্টা-যুক্তি মুখোমুখি রাখলে কোন পক্ষের মত কীভাবে প্রাধান্য পায়? প্রতিটি ধাপের উসূলি শক্তি আলাদাভাবে গ্রেড করা হয়েছে; কোনো পক্ষের পক্ষ নেওয়া হয়নি।</p>
+
+          <h3>০ · শুরুর তথ্য — মারফূ‘ নসে কোনো مقدار (পরিমাণ) নেই: দুই পক্ষেরই স্বীকৃতি</h3>
+          <p>কবযা-পক্ষের অন্যতম প্রধান ফতোয়া-কেন্দ্র হয়েও IslamWeb (ফতোয়া ৭১২১৫, verified live) নিজেই স্বীকার করে:</p>
+          <blockquote class="arq small" lang="ar" dir="rtl">ولا نعلم حديثاً يحدد طولها وعرضها، وقد رخص بعض أهل العلم في أخذ ما زاد على القبضة منها لفعل ابن عمر وأبي هريرة رضي الله عنهما</blockquote>
+          <p>অর্থাৎ পরিমাণ-নির্ধারক কোনো হাদীস জানা নেই বলেই তাঁরা فعل ابن عمر-এর দিকে যান। আর বিন বায — যিনি ছাঁটাই সম্পূর্ণ নিষিদ্ধ মনে করেন — একই কথা বলেন (verified live):</p>
+          <blockquote class="arq small" lang="ar" dir="rtl">اللحية يجب إعفاؤها وتوفيرها، وليس لذلك حد في أصح قولي العلماء... ولم يحدد حدًّا عليه الصلاة والسلام؛ فدل ذلك على أن الواجب إرخاؤها وتوفيرها وعدم قصها</blockquote>
+          <p>লক্ষণীয়: একই “কোনো حدّ নেই” প্রিমিস থেকে বিন বায টানেন <i>কিছুই কাটা যাবে না</i>, কবযা-পক্ষ টানে <i>কবযাই সীমা</i> — প্রিমিস এক, ইস্তিনবাত দুই রকম। এটাই প্রমাণ করে সীমাটি নসে নেই। IslamQA-র পুরনো ফতোয়াও (index) একই: <span class="ar" lang="ar">«لا يوجد هناك طول مستحب أو محدد للحية لعدم ورود ذلك عن النبي صلى الله عليه وسلم»</span>।</p>
+          <h4>إعفاء শব্দের ভাষাগত অর্থেও কোনো পরিমাণ নেই</h4>
+          <ul class="tight">
+            <li>আন-নববী (IslamWeb-উদ্ধৃত, index): <span class="ar" lang="ar">«أما إعفاء اللحية فمعناه توفيرها، وهو معنى: أوفوا اللحى»</span></li>
+            <li>ইবন হাজার, ফাতহুল বারী ১০/৩৫০ (দুরারের পাদটীকায় দেখা, index): <span class="ar" lang="ar">«أما قوله وفروا فهو بتشديد الفاء، من التوفير، وهو الإبقاء؛ أي اتركوها وافرة»</span></li>
+            <li>লিসানুল ‘আরব (index): <span class="ar" lang="ar">«عفا النبت والشعر وغيره يعفو فهو عاف: كثُر وطال، وفي الحديث: أنه أمر بإعفاء اللحى، هو أن يوفَّر شعرها ويُكَثَّر، ولا يقص كالشوارب، من عفا الشيء إذا كثر وزاد»</span></li>
+            <li>লাজনা দায়িমা (IslamWeb-উদ্ধৃত, index): <span class="ar" lang="ar">«معنى إعفاء اللحية تركها لا تقص حتى تعفو أي تكثر»</span></li>
+          </ul>
+          <p><b>বিশ্লেষণ:</b> عفا / وفّر / أرخى — সবগুলোই <i>বৃদ্ধি / ছেড়ে-দেওয়া / ঝুলিয়ে-দেওয়া</i> অর্থের ক্রিয়া; কোনোটিতেই <i>কতটুকু</i> নেই। ভাষা দেয় একটি দিক (direction: বাড়তে দাও), পরিমাণ (quantity) দেয় না। পরিমাণ আসতেই হবে বাইরে থেকে — প্রশ্ন হলো সেই বাইরের উৎস (সাহাবীর ফে‘ল) ওয়াজিব বানানোর যোগ্য কিনা। তিরমিযীর <span class="ar" lang="ar">«كان يأخذ من لحيته من عرضها وطولها»</span> হাদীসটি এই ফাঁক পূরণ করতে পারে না: রাবী ‘উমর ইবন হারূন সম্পর্কে IslamWeb ৭১২১৫ ইবনুল জাওযী/ইয়াহইয়া/আন-নাসায়ী/বুখারীর কঠোর জারহ উদ্ধৃত করে — <span class="ar" lang="ar">«هذا حديث لا يثبت... قال يحيى: هو كذاب»</span> (তাহকীকের বিস্তারিত: <a href="#qabda-ikhtilaf">বিভাগ ১০</a>)।</p>
+
+          <h3>একটি গুরুত্বপূর্ণ পার্থক্য — “কবযা-ক্যাম্প” আসলে দুটি ভিন্ন ক্যাম্প</h3>
+          <div class="two-col">
+            <div class="mini-card">
+              <h4>ক্যাম্প (ক): হানাফী-দেওবন্দী ও আলবানী</h4>
+              <p>কবযার নিচে কাটা হারাম/নিষিদ্ধ; কবযার ওপরে কাটা জায়েয, সুন্নাহ — আলবানীর মতে ওয়াজিব। কবযা এখানে <b>সর্বনিম্ন সীমা</b>।</p>
+            </div>
+            <div class="mini-card">
+              <h4>ক্যাম্প (খ): বিন বায ও লাজনা দায়িমা</h4>
+              <p><b>কোনো সীমাই নেই — কিছুই কাটা যাবে না।</b> ইবন ‘উমরের আমলকে তাঁরা সুস্পষ্টভাবে ভুল ইজতিহাদ বলেন।</p>
+            </div>
+          </div>
+          <div class="warn"><b>সতর্কতা:</b> বিন বাযকে কবযা-ওয়াজিবের দলিল হিসেবে উদ্ধৃত করা <b>ভুল</b> হবে — তিনি কবযা-সীমাই মানেন না। লাজনা দায়িমার অবস্থানকেও কখনো “কবযা-পক্ষের চেয়েও কঠোর” বলা হয় (<a href="#modern">বিভাগ ১৩</a>); প্রকৃতপক্ষে তাঁরা কবযা-সীমাটিই স্বীকার করেন না — এই পার্থক্যটি মাকালায় স্পষ্ট রাখতে হবে।</div>
+
+          <h3>কবযা-ক্যাম্পের ইস্তিনবাত-শৃঙ্খলা — তিন ধাপে</h3>
+          <div class="flow" aria-label="ইস্তিনবাত শৃঙ্খলা">
+            <div class="step"><b>নস্ (মুতলাক আমর):</b> <span class="ar" lang="ar">أعفوا / وفروا / أرخوا اللحى</span> — পরিমাণের কোনো উল্লেখ নেই</div>
+            <div class="arr">↓</div>
+            <div class="step"><b>ধাপ A:</b> <span class="ar" lang="ar">الأمر يفيد الوجوب ما لم تصرفه قرينة</span> → ই‘ফা ওয়াজিব, হলক হারাম</div>
+            <div class="arr">↓</div>
+            <div class="step"><b>ধাপ B:</b> সেই ওয়াজিবের مقدار নির্ধারণ হাদীসের রাবী ইবন ‘উমরের ফে‘ল দিয়ে (বুখারী ৫৮৯২) + আবূ হুরায়রার অনুরূপ আসার → <span class="ar" lang="ar">الحد = القبضة</span>; এর নিচে নেওয়া যাবে না</div>
+            <div class="arr">↓</div>
+            <div class="step"><b>ধাপ C (শক্তিবর্ধক):</b> (i) عمل الراوي / تفسير الراوي, (ii) <span class="ar" lang="ar">«فلم يبحه أحد»</span>, (iii) <span class="ar" lang="ar">التشبه بالمخنثين والمغاربة</span> তা‘লীল, (iv) عمل السلف بلا مخالف (আলবানী)</div>
+            <div class="arr">↓</div>
+            <div class="step"><b>সিদ্ধান্ত (দেওবন্দী রূপ):</b> কবযা পর্যন্ত রাখা ওয়াজিব; নিচে কাটা মাকরূহে তাহরীমী/নিষিদ্ধ &nbsp;·&nbsp; <b>সিদ্ধান্ত (আলবানী রূপ):</b> নিচে কাটা হারাম + ওপরে কাটা ওয়াজিব</div>
+          </div>
+
+          <h4>ধাপ A — আমর থেকে ওয়াজুব</h4>
+          <p>কবযা-পক্ষের ভাষায় (কুয়েতি ফতোয়া-সংকলন, শামেলা — index): <span class="ar" lang="ar">«ظاهر الأحاديث يدل على الوجوب، وهو ما يدل عليه الأمر المطلق... ولا يصرف الأمر المطلق عن الوجوب إلا بقرينة، وتأكد الوجوب بأمره بمخالفة المشركين»</span>। দারুল ইফতা মিসর (youm7-তে উদ্ধৃত তাদের নিজের পাঠ, index) এই ধাপের দুই পক্ষই পরিষ্কার করে: একদল (আল-কাসানী, ইবনুল হুমাম, আল-হাসকাফী প্রমুখ) <span class="ar" lang="ar">«حمل الأمر على الوجوب؛ بناءً على أن الأصل في الأمر الوجوب»</span>, অন্যদল করীনা হিসেবে দেখে খিসালুল ফিতরার সিয়াক ও ‘আদত-সম্পৃক্ততাকে। অর্থাৎ ধাপ A নিজেই বিতর্কিত — ই‘ফা ওয়াজিব কিনা তা নিয়েই শালতূত/দারুল ইফতা ভিন্নমত (<a href="#iqtiran">বিভাগ ৪</a>)।</p>
+
+          <h4>ধাপ B — পরিমাণ নির্ধারণে রাবীর ফে‘ল: মূল হানাফী পাঠগুলো</h4>
+          <p>নিচের পাঠগুলো Darul Iftaa Chicago-র ফতোয়ার পাদটীকায় উদ্ধৃত আকারে যাচাই করা হয়েছে (verified live):</p>
+          <ul class="tight">
+            <li><b>আল-ইখতিয়ার ৪/১৭৮</b> (আল-‘আলিমিয়্যা সংস্করণ): <span class="ar" lang="ar">«قال محمد عن أبي حنيفة: تركها حتى تكث وتكثر والتقصير فيها سنة، وهو أن يقبض الرجل لحيته فما زاد على قبضته قطعه؛ لأن اللحية زينة، وكثرتها من كمال الزينة، وطولها الفاحش خلاف السنة»</span> — এখানে কবযা-ছাঁটাই <b>সুন্নাহ</b>; কবযার নিচে নিষেধের কথা এই বাক্যে নেই।</li>
+            <li><b>ফাতহুল কাদীর ২/৩৫১–৩৫২</b> — শৃঙ্খলার সবচেয়ে স্বচ্ছ স্বীকারোক্তি: <span class="ar" lang="ar">«[وهو] أي القدر المسنون في اللحية [القبضة]... وما وراء ذلك يجب قطعه... فأقل ما في الباب إن لم يحمل على النسخ كما هو أصلنا في عمل الراوي على خلاف مرويه... يحمل الإعفاء على إعفائها من أن يأخذ غالبها أو كلها كما هو فعل مجوس الأعاجم... وأما الأخذ منها وهي دون ذلك كما يفعله بعض المغاربة ومخنثة الرجال فلم يبحه أحد منهم»</span>। ইবনুল হুমাম নিজে বলছেন, ইবন ‘উমরের আমলকে হয় <b>নসখ</b> ধরতে হবে (হানাফীদের ‘আমালুর রাবী নীতি অনুযায়ী), নয়তো ই‘ফাকে “অধিকাংশ/সবটা না-কাটা” অর্থে নিতে হবে — দুটোই উসূলি সিদ্ধান্ত, নসের শব্দ নয়।</li>
+            <li><b>আল-বাহরুর রাইক ২/৪৯০:</b> একই <span class="ar" lang="ar">«فلم يبحه أحد»</span> বাক্য, সঙ্গে <span class="ar" lang="ar">«وكان ابن عمر يقبض على لحيته فيقطع ما زاد على الكف»</span>।</li>
+            <li><b>আদ-দুররুল মুখতার / রাদ্দুল মুহতার:</b> <span class="ar" lang="ar">«والسنة فيها القبضة... ولذا يحرم على الرجل قطع لحيته»</span> (আদ-দুরর ৬/৪০৬, MuftiOnline ফতোয়ায় উদ্ধৃত — verified live) এবং <span class="ar" lang="ar">«وأما الأخذ منها وهي دون ذلك كما يفعله بعض المغاربة ومخنثة الرجال فلم يبحه أحد وأخذ كلها فعل يهود الهند ومجوس الأعاجم»</span> (আদ-দুরর ২/৪১৭–৪১৮)। রাদ্দুল মুহতারের সরাসরি পাঠে (তাকরীব লাইব্রেরি, index): <span class="ar" lang="ar">«قوله (والسنة فيها القبضة) وهو أن يقبض الرجل لحيته فما زاد منها على قبضة قطعه. كذا ذكره محمد في كتاب الآثار عن الإمام»</span>। <b>লক্ষ্য করুন: শব্দটি سنة — واجب নয়।</b></li>
+          </ul>
+          <h4>সুন্নাহ → ওয়াজিব: সেতুটি কোথায়?</h4>
+          <p>IslamWeb ৩২৬৬৬৫ (verified live) হানাফী-অভ্যন্তরীণ সিঁড়িটি নথিভুক্ত করে: <span class="ar" lang="ar">«قال الحنفية: إن أخذ ما زاد عن القبضة سنة، جاء في الفتاوى الهندية: القص سنة فيها... وفي قول للحنفية: يجب قطع ما زاد عن القبضة، ومقتضاه ـ كما نقله الحصكفي ـ الإثم بتركه»</span>। অর্থাৎ মাযহাবের ভেতরেই (১) অতিরিক্ত কাটা সুন্নাহ, (২) অতিরিক্ত কাটা ওয়াজিব (না কাটলে গুনাহ) — দুই বক্তব্য পাশাপাশি। দেওবন্দী ফতোয়া তৃতীয় ধাপ যোগ করে: কবযা হলো <i>সর্বনিম্ন</i> সীমা, তাই এর নিচে যাওয়া = সুন্নাহ-নির্ধারিত পরিমাণ লঙ্ঘন = নিষিদ্ধ।</p>
+          <p>MuftiOnline (দেওবন্দী ধারা; মুফতী যাকারিয়া মাকাদা, অনুমোদন: মুফতী ইবরাহীম সালেজী — verified live): <i>“According to the Ulama it is waajib to grow the beard to the extent of one fist from all sides. Cutting or trimming it less than a fist is impermissible... Ibn Umar used to trim his beard after it reached a fist length. The Sahaabah are the criteria in understanding Deen and the Sunnah of Rasulullah, hence, we understand that trimming or cutting the beard before one fist is impermissible.”</i> যুক্তির গঠনটি লক্ষণীয়: <i>সাহাবা = বোঝার মানদণ্ড → তাঁদের আমলের নিচে যাওয়া নিষিদ্ধ</i>। (প্রশ্নে উল্লেখ ছিল অধিকাংশ দেওবন্দী ওলামা একে মাকরূহে তাহরীমী বলেন — এই ফতোয়াটি সেই পরিভাষা ব্যবহার না করে সরাসরি waajib/impermissible বলে; একই সিদ্ধান্তের দুই পরিভাষিক রূপ পাশাপাশি বিদ্যমান।)</p>
+          <p>Darul Iftaa Chicago (হানাফী, ২০২৫ — verified live): <i>“it is wājib to let one's beard grow, and it is sunnah to trim anything beyond a fistful... although the earlier jurists were not explicit in mentioning the ruling for anything less than a fistful, the latter jurists clarify that ‘no jurist allowed for one to trim anything less than a fistful’”</i> — এবং দেওবন্দী সূত্রের তালিকা: ফতাওয়া দারুল ‘উলূম দেওবন্দ ১৬/২৫০–২৫৩, ফতাওয়া মাহমূদিয়্যা ১৯/৩৯২–৩৯৪, ইমদাদুল ফতাওয়া ৪/২২০ প্রভৃতি (পাদটীকায় দেখা; মূল গ্রন্থগুলো এই গবেষণায় খোলা হয়নি)।</p>
+
+          <h4>ধাপ C — শক্তিবর্ধক উপাদান</h4>
+          <p><b>আলবানীর নিজস্ব উসূলি সূত্র</b> (al-fatawa.com-এ তাঁর অডিও-প্রতিলিপি, verified live): প্রশ্ন “কবযার পরে কাটার হুকুম?” — উত্তর: <span class="ar" lang="ar">«واجب»</span>। তাঁর যুক্তি: <span class="ar" lang="ar">«هذا الأمر بتوفيرها وبإعفائها أمر مطلق لا شك، هل جرى عمل السلف عليه أم لا؟»</span> এবং তাঁর ঘোষিত কায়দা: <span class="ar" lang="ar">«كل نص عام لم يجر العمل بجزء من أجزائه من السلف الصالح فالعمل بهذا الجزء هو بدعة في الدين»</span> + <span class="ar" lang="ar">«عندنا ابن عمر... عن أبي هريرة بالسند الصحيح أنه كان يأخذ ما زاد عن القبضة... ولا يوجد نص واحد عن صحابي واحد... أنه كان لا يأخذ»</span>। অর্থাৎ আলবানীর কাছে কবযা শুধু ছাদ (ceiling) নয়, অতিরিক্ত রাখাও নিষিদ্ধ-প্রায় — এটি হানাফী আন-নিহায়ার “يجب قطعه” বক্তব্যেরই আধুনিক রূপ। এর বিরুদ্ধে আল-হুওয়াইনী (শামেলা, index) এটিকেই শায্ বলেন: <span class="ar" lang="ar">«القول بوجوب الأخذ وتأثيم الذي لا يأخذ من اللحية هذه الفتوى لا أعلم أحداً قد أفتى بها... إنما الاقتصار على القول بأن ابن عمر كان يأخذ وهذا فعل لا قول. وأيضاً لو افترضنا أن ابن عمر قال: خذوا من اللحية، هل قول الصحابي يفيد الوجوب؟ لا يفيد الوجوب»</span>।</p>
+          <p><b>«فلم يبحه أحد»-এর পরিধি:</b> বাক্যটি ফাতহুল কাদীর/আদ-দুরর/রাদ্দে আছে, কিন্তু এর বিষয় হলো <i>হানাফী ফকীহদের কেউ অনুমতি দেননি</i> — সালাফের সর্বসম্মতি নয়। ‘ইয়ায (<a href="#qabda-ikhtilaf">বিভাগ ১০</a>) সালাফের ভেতরেই অনির্ধারকদের অস্তিত্ব লিপিবদ্ধ করেছেন। ইবন হাযমের ইজমা‘-দাবি শুধু <i>সম্পূর্ণ মুণ্ডন</i> নিয়ে (<span class="ar" lang="ar">«اتفقوا أن حلق جميع اللحية مثلة لا تجوز»</span> — IslamWeb-উদ্ধৃত, index), কবযা নিয়ে নয়। এই পার্থক্যটি মাকালায় অবশ্যই রাখতে হবে।</p>
+          <h3>উসূল অডিট (ক) — ওয়াজিব হতে হলে কী লাগে; হানাফী ফরয/ওয়াজিব পার্থক্যে কবযা কোথায় দাঁড়ায়?</h3>
+          <p>জুমহূরের কাছে ফরয = ওয়াজিব (সমার্থক)। হানাফীদের কাছে ফরয ক্বত‘ঈ দলীলে, ওয়াজিব যন্নী দলীলে প্রতিষ্ঠিত হয় — IslamWeb-এর নিজের ব্যাখ্যা (index): <span class="ar" lang="ar">«ذهب أبو حنيفة إلى التفريق... حيث اعتبر الفرض ما ثبت بدليل قطعي، والواجب ما ثبت بدليل ظني»</span>। আস-সারখাসীর মাপকাঠি (ফিকহওয়েব, index): ওয়াজিব <span class="ar" lang="ar">«ما ثبت بخبر الواحد»</span>, এবং তিনি এই মাপকাঠিতেই বিতর/সদকাতুল ফিতরকে ওয়াজিব বলেছেন (উসূলুস সারখাসী ১/১১৩-এর উদ্ধৃতি হিসেবে)।</p>
+          <p><b>প্রয়োগ:</b> সাহাবীর আসার সর্বোচ্চ খবরে ওয়াহিদের চেয়ে দুর্বল স্তরের যন্নী দলীল — আসারটি বুখারীতে থাকলেও তা <i>ফে‘লের</i> বর্ণনা, মারফূ‘ <i>কওল</i> নয়। সুতরাং হানাফী কাঠামোর ভেতরে কবযা সর্বোচ্চ <b>ওয়াজিব (যন্নী)</b> হতে পারে, ফরয কখনোই নয় — এবং সেটাও তখনই, যখন ফে‘লুস সাহাবীকে মুকায়্যিদ হিসেবে গ্রহণ করা হয়। বাস্তবে হানাফী পাঠগুলোতে র‍্যাংক ছড়িয়ে আছে:</p>
+          <ul class="tight">
+            <li><b>সুন্নাহ</b> — আদ-দুরর/রাদ্দ/আল-ফতাওয়া আল-হিনদিয়্যা/আল-ইখতিয়ার</li>
+            <li><b>ওয়াজিব: অতিরিক্ত অংশ কাটা</b> — আন-নিহায়া/আল-হাসকাফী (تركه إثم)</li>
+            <li><b>মাকরূহে তাহরীমী: কবযা ছেড়ে দেওয়া/নিচে কাটা</b> — দেওবন্দী ফতোয়া-ধারা (MuftiOnline-এ impermissible/waajib রূপে)</li>
+            <li><b>সুন্নাহ, ওয়াজিব নয়</b> — ড. সালাহ আবুল-হাজ্জের মতে পুরো কবযাটাই</li>
+          </ul>
+          <p>এই ছড়িয়ে-থাকা (spread) নিজেই প্রমাণ করে বিষয়টি মাযহাবের ভেতরে <b>ইজতিহাদী, ক্বত‘ঈ নয়</b>। অর্থাৎ “হানাফী মতে কবযা ওয়াজিব” বাক্যটি মাযহাবের একমাত্র বক্তব্য নয় — এটি মুতাআখখিরীন-দেওবন্দী ধারার তারজীহ।</p>
+
+          <h3>উসূল অডিট (খ) — হুজ্জিয়্যাতু ফে‘লিস সাহাবী: কওল নয়, ফে‘ল</h3>
+          <p>উসূলীদের বিভাজন (আলুকাহ/আস-সুলামীর সারাংশ, index): যা <span class="ar" lang="ar">لا مجال للرأي فيه</span> — তা সর্বসম্মতভাবে হুজ্জত (তাওক্বীফী বলে); যা <span class="ar" lang="ar">اشتهر ولم يخالف</span> — ইজমা‘য়ে সুকূতীর বিতর্ক; যা <b>ইজতিহাদী ও অপ্রসিদ্ধ</b> — এখানেই মতভেদ: আবূ হানীফা/মালিক/আহমদ ও শাফি‘ঈর ক্বদীম মতে হুজ্জত, শাফি‘ঈর জাদীদ ও অনেকের মতে হুজ্জত নয়। আর যেখানে অন্য সাহাবী ভিন্ন করেছেন, সেখানে কারো মতেই এককভাবে হুজ্জত নয়।</p>
+          <p>কবযা-আসার কোন ঘরে পড়ে? এটি (i) <i>কওল নয়, ফে‘ল</i>; (ii) ইজতিহাদ-যোগ্য ক্ষেত্র (পরিমাণ-নির্ধারণ); (iii) সালাফের মধ্যে ভিন্ন আমল বিদ্যমান (হাসান/‘আতা: <span class="ar" lang="ar">ما لم يفحش</span>; জাবির: শুধু হজ-‘উমরায়)। অর্থাৎ তিন দিক থেকেই এটি <b>সবচেয়ে দুর্বল ঘরে</b> পড়ে। ফে‘ল আরও দুর্বল, কারণ ফে‘ল থেকে ওয়াজুব নয়, সর্বোচ্চ জাওয়ায বের হয় — আল-হুওয়াইনীর বাক্যটি (index) এই নীতিরই প্রয়োগ: <span class="ar" lang="ar">«وهذا فعل لا قول... قول الصحابي [لو كان] لا يفيد الوجوب»</span>।</p>
+          <h4>‘আমালুর রাবী / তাফসীরুর রাবী — কবযা-পক্ষের সবচেয়ে শক্তিশালী উসূলি কার্ড, এবং তার সীমা</h4>
+          <p>ইবন ‘উমর শুধু সাহাবী নন, তিনি <span class="ar" lang="ar">«خالفوا المشركين وفروا اللحى»</span> হাদীসের <b>রাবী স্বয়ং</b> (বুখারী/মুসলিমে হাদীসটি তাঁর সূত্রে)। রাবিতা মুহাম্মাদিয়্যা পোর্টালে ড. ‘আব্দুল হক্ব ইয়াদীরের গবেষণা (verified live): হানাফীরা রাবীর বিপরীত আমলকে নসখের মর্যাদা দেন — <span class="ar" lang="ar">«ذهب الحنفية إلى اعتبار عمل الراوي ومذهبه دون روايته، وأنزلوا عمله منزلة الناسخ»</span>; পক্ষান্তরে <span class="ar" lang="ar">«عند الشافعية وغيرهم أن الحجة في كلام الرسول صلى الله عليه وسلم لا في مذهب الراوي أو عمله وفتياه»</span>, এবং শাফি‘ঈদের যুক্তি: <span class="ar" lang="ar">«قول النبي حجة، وقول الراوي ليس بحجة، فلا تعارض الحجة بما ليس بحجة»</span>। আল-আমিদীর মধ্যপথও সেখানে উদ্ধৃত: রাবীর মাযহাব জানা থাকলে সেই <i>দলীল</i> অনুসরণ করা যায়, রাবীর আমল নিজে হুজ্জত বলে নয়। ফাতহুল কাদীরের উপরের উদ্ধৃতি দেখায় হানাফী প্রয়োগটি বাস্তবে ঘটেছে ঠিক এই মাসআলাতেই (<span class="ar" lang="ar">«كما هو أصلنا في عمل الراوي على خلاف مرويه»</span>)।</p>
+          <p><i>ন্যায্যতা-নোট:</i> এখানে আমলটি হাদীসের <i>বিপরীত</i> নয়, হাদীসের <i>ব্যাখ্যা/পরিসর-নির্ধারণ</i> — তাই তাফসীরুর রাবী হিসেবে এর ওজন ‘আমলে মুখালিফের চেয়ে বেশি, এ কথা কবযা-পক্ষের পক্ষে বলা যায়; আশ-শানক্বীতী (IslamWeb ৩২৬৬৬৫-তে উদ্ধৃত, verified live হিসেবে সেই ফতোয়ার পাঠে): <span class="ar" lang="ar">«أقل ما يصدق عليه اللحية يكون ما فعله ابن عمر، فيكون تفسيرًا... لأن ابن عمر فسر اللحية بالقبضة فما فوق»</span>। কিন্তু তাফসীরুর রাবীও উসূলীদের কাছে <i>একটি সম্ভাব্য অর্থকে অগ্রাধিকার</i> দেয়, ক্বত‘ঈ তাহদীদ দেয় না — বিশেষত যখন রাবীর আমলটি নুসুক-বদ্ধ রূপে বর্ণিত।</p>
+          <h4>নুসুক-প্রশ্ন: হজ-‘উমরা-বদ্ধ আমল থেকে সাধারণ হুকুম?</h4>
+          <p>বুখারীর পাঠের যাহির হলো হজ/‘উমরা-বদ্ধ: <span class="ar" lang="ar">«وكان ابن عمر إذا حج أو اعتمر قبض على لحيته فما فضل أخذه»</span>। আল-কারমানীর ব্যাখ্যা (ফাতহ-উদ্ধৃতি, index): ইবন ‘উমর নুসুকের হলক্ব ও তাক্বসীর একত্র করতে চেয়েছিলেন, এবং আমরটিকে নুসুক-বহির্ভূত অবস্থার জন্য রেখেছিলেন। ইবন হাজারের সম্প্রসারণ — যা কবযা-পক্ষের জন্য অপরিহার্য সেতু — তাঁর নিজের ইজতিহাদ, IslamWeb ৩২৬৬৬৫-এ আল-মাওসূ‘আর ভাষ্যে (verified live): <span class="ar" lang="ar">«قال ابن حجر: الذي يظهر أن ابن عمر كان لا يخص هذا بالنسك، بل كان يحمل الأمر بالإعفاء على غير الحالة التي تتشوه فيها الصورة بإفراط طول شعر اللحية أو عرضه»</span>। খেয়াল করুন: ইবন হাজার সম্প্রসারণ করলেও তার <i>ভিত্তি</i> দেন তাশাওউহ/ইফরাত — অর্থাৎ ‘উরফ-ভিত্তিক ব্যতিক্রম, নির্দিষ্ট কবযা-সীমা নয়; এবং একই ফতোয়ায় তাঁর নিজের পছন্দ হিসেবে বর্ণিত: হাসান/‘আতার মত (ইফহাশ পর্যন্ত ছাড়) তিনি বেছে নিয়েছেন বলে তাবারী-বর্ণনা শেষ হয়।</p>
+          <p><b>ইবন ‘উমরের তাশাদ্দুদ — প্রসঙ্গ-তথ্য, উদ্ধৃত যুক্তি নয়:</b> ইবন হাজার নিজে (IslamWeb লাইব্রেরি, index): <span class="ar" lang="ar">«ومحصل ذلك أن ابن عمر كان يتبرك بتلك الأماكن، وتشدده في الاتباع مشهور»</span> — গাছে পানি দেওয়া, নবীজীর বসার জায়গায় বসা জাতীয় আমলগুলো অন্য সাহাবীরা মাক্বসূদ মনে করতেন না। বিপক্ষ এই প্রসঙ্গটি তোলে এই অর্থে: ইবন ‘উমরের ব্যক্তিগত আমলকে সর্বজনীন حدّ বানানো ঝুঁকিপূর্ণ। তবে সতর্কতা: এই গবেষণায় এমন কোনো খোলা উৎস পাওয়া যায়নি যেখানে কোনো নির্দিষ্ট লেখক <i>এই কবযা-আসারের আলোচনাতেই</i> তাঁর তাশাদ্দুদকে যুক্তি হিসেবে ব্যবহার করেছেন — তাই মাকালায় এটি “প্রসঙ্গ-তথ্য” হিসেবে রাখা যাবে, “বিপক্ষের উদ্ধৃত যুক্তি” হিসেবে নয়।</p>
+
+          <h3>উসূল অডিট (গ) — আল-মুতলাক্ব ইয়াজরী ‘আলা ইতলাক্বিহী এবং ‘উরফ</h3>
+          <p>কায়দা (আল-মাজাল্লা, মাদ্দা ৬৪; আয-যাহাবী/শামেলা পাঠে, index): <span class="ar" lang="ar">«المطلق يجري على إطلاقه ما لم يقم دليل التقييد نصًا أو دلالة»</span>। বিতর্কের কেন্দ্র ঠিক এখানে: ফে‘লুস সাহাবী কি “দলীলুত তাক্বয়ীদ” হওয়ার যোগ্য? হানাফী-দেওবন্দী উত্তর: হ্যাঁ, বিশেষত রাবীর আমল হলে। জুমহূর উত্তর: ফে‘ল দিয়ে মুতলাক্বের <i>ওয়াজিব-পরিসর</i> সংকুচিত করে নতুন ওয়াজিব (কবযা) তৈরি করা যায় না; ফে‘ল সর্বোচ্চ <i>নিজের জন্য</i> জায়েযের প্রমাণ।</p>
+          <p><b>‘উরফের দ্বিমুখী ব্যবহার:</b> (i) মওদূদী/কারযাভী-ধারা: শার‘ঈ কোনো مقدار দেয়নি, তাই ই‘ফা সত্য হয় কিনা তা নির্ধারণ করবে ‘উরফ — ‘উরফে যাকে “দাড়িওয়ালা” বলা হয়, তার ওপরই হুকুম প্রযোজ্য (মওদূদী, রাসায়িল ও মাসায়িল, ছাপা পৃ. ১১৩–১১৯ — <a href="#qabda">বিভাগ ৭.ক</a>-তে মূল স্ক্যান থেকে যাচাইকৃত)। (ii) কবযা-পক্ষের জবাব: মু‘তাবার ‘উরফ হলো সালাফের যুগের ‘উরফ/আমল, পরবর্তী যুগের পরিবর্তিত ‘উরফ নয় — আলবানীর উপরের বক্তব্য (<span class="ar" lang="ar">«هل جرى عمل السلف عليه أم لا؟»</span>) এই জবাবেরই রূপ। (iii) তৃতীয় অবস্থান: ইবনুল হুমামের জম‘ — ই‘ফা মানে “অধিকাংশ/সবটা না কাটা” (মাজূসদের মতো না করা); এতে কবযা নির্দিষ্ট সীমা না হয়ে <i>বর্ণনামূলক</i> (descriptive) মানে দাঁড়ায়।</p>
+
+          <h3>উসূল অডিট (ঘ) — প্রতিসাম্য: অতিরিক্ত-ছাঁটাইয়ের অনুমতির مقدار-ও ‘উরফ-ভিত্তিক</h3>
+          <p>বিপক্ষের مقدار-ও নস্-ভিত্তিক নয় — এ কথা দুই পক্ষের ন্যায্যতার জন্য জরুরি:</p>
+          <ul class="tight">
+            <li><b>ক্বাযী ‘ইয়ায</b> (দীব্যানের মাওসূ‘আতু আহকামিত তাহারায় উদ্ধৃত, শামেলা — index; একই পাঠ IslamWeb ৩২৬৬৬৫-তেও আংশিক verified live): <span class="ar" lang="ar">«وقد اختلف السلف هل لذلك حد، فمنهم من لم يحدد شيئا في ذلك إلا أنه لا يتركها لحد الشهرة ويأخذ منها، وكره مالك طولها جدا، ومنهم من حدد بما زاد على القبضة فيزال، ومنهم من كره الأخذ منها إلا في حج أو عمرة»</span> এবং <span class="ar" lang="ar">«تكره الشهرة في تعظيمها كما تكره في قصها وجزها»</span></li>
+            <li><b>আন-নাফরাবী, আল-ফাওয়াকিহুদ দাওয়ানী</b> (IslamWeb ৩২৬৬৬৫, verified live): <span class="ar" lang="ar">«(ولا بأس بالأخذ من طولها إذا طالت) طولًا (كثيرًا) بحيث خرجت عن المعتاد لغالب الناس، فيقص الزائد؛ لأن بقاءه يقبح به المنظر، وحكم الأخذ الندب... والمعروف لا حد للمأخوذ، وينبغي الاقتصار على ما تحسن به الهيئة»</span> — «لا حد» এবং «ما تحسن به الهيئة» — খাঁটি ‘উরফ-মাপকাঠি</li>
+            <li><b>আল-বাজী/মালিক</b> (একই ফতোয়ায়): <span class="ar" lang="ar">«لا بأس أن يؤخذ ما تطاير من اللحية وشذ، قيل لمالك: فإذا طالت جدا؟ قال: أرى أن يؤخذ منها وتقص»</span></li>
+          </ul>
+          <p><b>সিদ্ধান্ত:</b> কবযা-পক্ষের مقدار আসার-ভিত্তিক, মালিকী-‘ইয়ায ধারার مقدار ‘উরফ-ভিত্তিক — <i>কোনোটিই মারফূ‘ নস্-ভিত্তিক নয়</i>। পার্থক্য হলো কোন বহিঃউৎসকে (আসার বনাম ‘উরফ) অগ্রাধিকার দেওয়া হচ্ছে।</p>
+
+          <h3>উসূল অডিট টেবিল — ধাপভিত্তিক শক্তি</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>ধাপ</th><th>নির্ভরশীল উসূলি নীতি</th><th>জুমহূর উসূলে শক্তি</th><th>হানাফী উসূলে শক্তি</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td data-label="ধাপ"><b>A:</b> আমর (أعفوا) → ই‘ফা ওয়াজিব</td>
+                  <td data-label="নীতি"><span class="ar" lang="ar">الأصل في الأمر الوجوب ما لم تصرفه قرينة</span></td>
+                  <td data-label="জুমহূর উসূলে"><b>শক্তিশালী</b> (তবে শাফি‘ঈ মু‘তামাদ ও শালতূত-ধারা করীনা দাবি করে)</td>
+                  <td data-label="হানাফী উসূলে"><b>শক্তিশালী</b> (আল-কাসানী/ইবনুল হুমাম/আল-হাসকাফী এই পক্ষে — দারুল ইফতার সারাংশ অনুযায়ী)</td>
+                </tr>
+                <tr>
+                  <td data-label="ধাপ"><b>B1:</b> مقدار নির্ধারণে ফে‘লে ইবন ‘উমর গ্রহণ</td>
+                  <td data-label="নীতি"><span class="ar" lang="ar">حجية فعل الصحابي</span></td>
+                  <td data-label="জুমহূর উসূলে"><b>দুর্বল</b> — ফে‘ল হুজ্জত নয়, ওয়াজুব দেয় না; অন্য সাহাবীর ভিন্ন আমল থাকলে আরও দুর্বল</td>
+                  <td data-label="হানাফী উসূলে"><b>মাঝারি</b> — কওলুস সাহাবীকে ক্বিয়াসের ওপর অগ্রাধিকার দেওয়া হয়, কিন্তু এটি ফে‘ল এবং নুসুক-বদ্ধ</td>
+                </tr>
+                <tr>
+                  <td data-label="ধাপ"><b>B2:</b> রাবী নিজে বলে বাড়তি ওজন</td>
+                  <td data-label="নীতি"><span class="ar" lang="ar">تفسير الراوي / عمل الراوي</span></td>
+                  <td data-label="জুমহূর উসূলে"><b>দুর্বল-মাঝারি</b> — তাফসীর এক অর্থকে রুজহান দেয়, তাহদীদ/ওয়াজুব তৈরি করে না (আল-আমিদী)</td>
+                  <td data-label="হানাফী উসূলে"><b>শক্তিশালী</b> — ‘আমালুর রাবীকে নসখের মর্যাদা দেওয়া মাযহাবের আসল; ফাতহুল কাদীর নিজে এই মাসআলায় প্রয়োগ করেছে</td>
+                </tr>
+                <tr>
+                  <td data-label="ধাপ"><b>B3:</b> নুসুক → সাধারণ অবস্থায় সম্প্রসারণ</td>
+                  <td data-label="নীতি"><span class="ar" lang="ar">تعميم الفعل المقيد بحال</span> (ইবন হাজারের ইজতিহাদ)</td>
+                  <td data-label="জুমহূর উসূলে"><b>দুর্বল</b> — সম্প্রসারণটি ইবন হাজারের নিজের, তাঁর ভিত্তিও কবযা নয়, তাশাওউহ</td>
+                  <td data-label="হানাফী উসূলে"><b>মাঝারি</b> — মুতলাক্ব রিওয়ায়াতের অস্তিত্ব (আলবানীর যুক্তি) দিয়ে সমর্থনযোগ্য, বিতর্কিত</td>
+                </tr>
+                <tr>
+                  <td data-label="ধাপ"><b>C1:</b> «فلم يبحه أحد» → ইজমা‘</td>
+                  <td data-label="নীতি"><span class="ar" lang="ar">دعوى الإجماع / الإجماع السكوتي</span></td>
+                  <td data-label="জুমহূর উসূলে"><b>দুর্বল</b> — বাক্যটি হানাফী ফকীহদের পরিধির; ‘ইয়ায সালাফের বহুত্ব লিখেছেন; ইবন হাযমের ইজমা‘ শুধু হলক্বে</td>
+                  <td data-label="হানাফী উসূলে"><b>মাঝারি</b> — মাযহাব-অভ্যন্তরীণ ইত্তিফাক্ব হিসেবে গ্রহণযোগ্য, ‘আম ইজমা‘ হিসেবে নয়</td>
+                </tr>
+                <tr>
+                  <td data-label="ধাপ"><b>C2:</b> মুখান্নাসীন/মাগারিবার সাথে তাশাব্বুহ</td>
+                  <td data-label="নীতি"><span class="ar" lang="ar">التعليل بالتشبه + سد الذريعة</span></td>
+                  <td data-label="জুমহূর উসূলে"><b>মাঝারি-দুর্বল</b> — ঐতিহাসিক-‘উরফ-নির্ভর ‘ইল্লত; যুগ বদলালে ‘ইল্লতের প্রয়োগ বদলায় (শালতূতের পাল্টা যুক্তি)</td>
+                  <td data-label="হানাফী উসূলে"><b>মাঝারি</b> — আদ-দুরর/রাদ্দের নিজস্ব বাক্যের অংশ, তাই মাযহাবের ভেতরে কার্যকর</td>
+                </tr>
+                <tr>
+                  <td data-label="ধাপ"><b>C3 (আলবানী):</b> ‘আমালুস সালাফ বিলা মুখালিফ → অতিরিক্ত কাটা ওয়াজিব</td>
+                  <td data-label="নীতি"><span class="ar" lang="ar">سبيل المؤمنين / النص العام يقيد بعمل السلف</span></td>
+                  <td data-label="জুমহূর উসূলে"><b>দুর্বল-বিতর্কিত</b> — আল-হুওয়াইনী এটিকে শায্ বলেছেন; “কোনো মুখালিফ নেই” দাবিটি হাসান/‘আতার অনির্ধারক অবস্থানের মুখে টেকে না</td>
+                  <td data-label="হানাফী উসূলে">প্রযোজ্য নয় (তিনি হানাফী কাঠামো ব্যবহার করেন না)</td>
+                </tr>
+                <tr>
+                  <td data-label="ধাপ"><b>বিপক্ষ-ধাপ ১:</b> <span class="ar" lang="ar">لا واجب إلا بدليل؛ الأصل براءة الذمة</span></td>
+                  <td data-label="নীতি"><span class="ar" lang="ar">أصل عدم التكليف</span></td>
+                  <td data-label="জুমহূর উসূলে"><b>শক্তিশালী</b> পদ্ধতিগতভাবে — দায়িত্ব প্রমাণের ভার ওয়াজিব-দাবিদারের ওপর</td>
+                  <td data-label="হানাফী উসূলে">একইভাবে প্রযোজ্য; তাই হানাফী কাঠামোতেও কবযা ফরয হতে পারে না, সর্বোচ্চ ওয়াজিবে যন্নী</td>
+                </tr>
+                <tr>
+                  <td data-label="ধাপ"><b>বিপক্ষ-ধাপ ২:</b> ‘উরফ দিয়ে সিদক্বুল ই‘ফা নির্ধারণ</td>
+                  <td data-label="নীতি"><span class="ar" lang="ar">العادة محكمة / التعيين بالعرف كالتعيين بالنص</span></td>
+                  <td data-label="জুমহূর উসূলে"><b>মাঝারি</b> — মালিকী ধারায় শক্তিশালী (আন-নাফরাবী/‘ইয়ায), তবে ‘উরফ কোন যুগের — এই প্রশ্নে কবযা-পক্ষের পাল্টা যুক্তি আছে</td>
+                  <td data-label="হানাফী উসূলে"><b>দুর্বল-মাঝারি</b> — হানাফীরা এখানে ‘উরফের বদলে আসারকে অগ্রাধিকার দেন</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>মুনাযারা — পয়েন্ট-পাল্টা পয়েন্ট</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>#</th><th>কবযা-ওয়াজিব-বিরোধী যুক্তি</th><th>কবযা-পক্ষের জবাব (তাদের উৎসে)</th><th>অডিট-মন্তব্য</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td data-label="#"><b>১</b></td>
+                  <td data-label="বিরোধী যুক্তি">নসে কোনো তাহদীদ নেই; তাহদীদের জন্য পৃথক দলীল লাগে</td>
+                  <td data-label="জবাব">তাহদীদ এসেছে রাবীর আমল থেকে; IslamWeb নিজেই: পরিমাণের হাদীস নেই, কিন্তু <span class="ar" lang="ar">«رخص بعض أهل العلم في أخذ ما زاد على القبضة لفعل ابن عمر وأبي هريرة»</span> (৭১২১৫, verified live)</td>
+                  <td data-label="মন্তব্য">প্রিমিসে দুই পক্ষ একমত; বিতর্ক শুধু আসারের যোগ্যতায়</td>
+                </tr>
+                <tr>
+                  <td data-label="#"><b>২</b></td>
+                  <td data-label="বিরোধী যুক্তি">আসারে ইবন ‘উমর নুসুকের ফে‘ল; ফে‘ল ওয়াজুব দেয় না, মুতলাক্বকে ক্বায়িদ করে না (জুমহূর)</td>
+                  <td data-label="জবাব">(হানাফী) ‘আমালুর রাবী আসলে নসখ/তাফসীরের মর্যাদা পায় — ফাতহুল কাদীরের নিজের বাক্য; (আলবানী) মুতলাক্ব রিওয়ায়াতও আছে, নুসুক-তা’বীল “বুরহান ছাড়া”</td>
+                  <td data-label="মন্তব্য">জুমহূর-কাঠামোয় জবাবটি দুর্বল, হানাফী-কাঠামোয় শক্তিশালী — কাঠামো-নির্ভর সিদ্ধান্ত</td>
+                </tr>
+                <tr>
+                  <td data-label="#"><b>৩</b></td>
+                  <td data-label="বিরোধী যুক্তি">সালাফের বহুত্ব ইজমা‘ ভাঙে (‘ইয়ায: <span class="ar" lang="ar">منهم من لم يحدد</span>)</td>
+                  <td data-label="জবাব"><span class="ar" lang="ar">«فلم يبحه أحد»</span> — অন্তত <i>নিচে কাটার অনুমতি</i> কেউ দেননি; ইজমা‘-দাবি শুধু এই নেতিবাচক বিন্দুতে</td>
+                  <td data-label="মন্তব্য">আংশিক সত্য: নেতিবাচক দাবিটি হানাফী-পরিধিতে ঠিক, কিন্তু সালাফ-পরিধিতে হাসান/‘আতার “ما لم يفحش” অবস্থান সীমাটিকে অনির্দিষ্ট রাখে</td>
+                </tr>
+                <tr>
+                  <td data-label="#"><b>৪</b></td>
+                  <td data-label="বিরোধী যুক্তি">‘উরফে কবযার নিচেও “দাড়ি/ই‘ফা” সত্য হয় (মওদূদী/কারযাভী ধারা)</td>
+                  <td data-label="জবাব">মু‘তাবার ‘উরফ সালাফের; পরবর্তী ‘উরফ দিয়ে নসের অর্থ বদলানো যায় না (আলবানীর ‘আমালুস সালাফ যুক্তি)</td>
+                  <td data-label="মন্তব্য">দুই পক্ষই ‘উরফ ব্যবহার করে — যুগ-নির্বাচনেই মতভেদ। কারযাভীকে IslamWeb (index, ১৮৫৫৮৩) <span class="ar" lang="ar">«أبرز من قال بذلك من المعاصرين»</span> (কবযার নিচে কাটার অনুমতিদাতাদের মধ্যে প্রধান) হিসেবে নাম করেছে</td>
+                </tr>
+                <tr>
+                  <td data-label="#"><b>৫</b></td>
+                  <td data-label="বিরোধী যুক্তি"><span class="ar" lang="ar">الأصل براءة الذمة</span> — ওয়াজিবের প্রমাণ দাবিদারের দায়</td>
+                  <td data-label="জবাব">আমর নিজেই প্রমাণ; বারাআ তখনই যখন কোনো খিতাব নেই</td>
+                  <td data-label="মন্তব্য">ধাপ A মেনে নিলে এই যুক্তি কবযা পর্যন্ত পৌঁছায় না; ধাপ A-ই অস্বীকার করলে (শালতূত) পুরো শৃঙ্খল অপ্রাসঙ্গিক হয়ে যায়</td>
+                </tr>
+                <tr>
+                  <td data-label="#"><b>৬</b></td>
+                  <td data-label="বিরোধী যুক্তি">তিরমিযীর হাদীস (طولها وعرضها) দুর্বল হলেও সালাফের আমলে মুআইয়্যিদ</td>
+                  <td data-label="জবাব">IslamWeb (৭১২১৫) ও বিন বায উভয়েই: ‘উমর ইবন হারূন মিথ্যাবাদিত্বে অভিযুক্ত, হাদীসটি <span class="ar" lang="ar">«لا يثبت/باطل»</span>; দুর্বল হাদীস দিয়ে حدّ তৈরি হয় না</td>
+                  <td data-label="মন্তব্য">এই বিন্দুতে কবযা-পক্ষের জবাব শক্তিশালী — বিপক্ষের গুরুতর লেখকেরা নিজেরাও এটির ওপর ভিত্তি করেন না, শুধু মুআইয়্যিদ হিসেবে উল্লেখ করেন</td>
+                </tr>
+                <tr>
+                  <td data-label="#"><b>৭</b></td>
+                  <td data-label="বিরোধী যুক্তি">(শালতূত/দারুল ইফতা) আমরটি আসলতেই লিল-ইস্তিহবাব/লিল-ইরশাদ — খিসালুল ফিতরার সিয়াক্ব ও ‘আদত-সম্পৃক্ততা করীনা; তাশাব্বুহ শুধু দীনী খুসূসিয়্যাতে হারাম</td>
+                  <td data-label="জবাব">(কুয়েতি/জুমহূর-ধারা) <span class="ar" lang="ar">«لا يصرف الأمر عن الوجوب إلا بقرينة»</span> এবং মুখালাফার তা‘লীল ওয়াজিবত্বকে শক্ত করে</td>
+                  <td data-label="মন্তব্য">এটি আসলে কবযা-বিতর্কের <i>আগের</i> বিতর্ক; এই ধাপে হারলে কবযা-প্রশ্নই ওঠে না, জিতলে কবযা-প্রশ্ন আলাদাভাবে লড়তে হয়</td>
+                </tr>
+                <tr>
+                  <td data-label="#"><b>৮</b></td>
+                  <td data-label="বিরোধী যুক্তি">(আবুল-হাজ্জ, হানাফী-অভ্যন্তরীণ) মাযহাবের পাঠে কবযা সুন্নাহ; ওয়াজিব বলা মুতাআখখিরীনের অতিরঞ্জন</td>
+                  <td data-label="জবাব">Chicago ফতোয়া (verified live): তাঁর মত স্বীকার করেও <i>“it does not appear to be the stronger understanding of the madhhab”</i> — কারণ মুতাআখখিরীনের <span class="ar" lang="ar">«فلم يبحه أحد»</span></td>
+                  <td data-label="মন্তব্য">মাযহাব-অভ্যন্তরীণ তারজীহ-বিতর্ক; দুই পক্ষই একই পাঠ (আদ-দুরর/রাদ্দ) থেকে পড়ে — একজন سنة শব্দটিকে, অন্যজন فلم يبحه أحد বাক্যটিকে কেন্দ্র করে</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>শালতূতের অবস্থান (মনমস-এ উদ্ধৃত তাঁর ফতোয়া, index): <span class="ar" lang="ar">«الحق أن أمر اللباس والهيئات الشخصية ومنها حلق اللحية من العادات التي ينبغي أن ينزل المرء فيها على استحسان البيئة»</span> এবং <span class="ar" lang="ar">«الأمر كما يكون للوجوب يكون لمجرد الإرشاد إلى ما هو الأفضل، وأن مشابهة المخالفين في الدين إنما تحرم فيما يقصد فيه التشبه من خصائصهم الدينية»</span>। দারুল ইফতা মিসরের বর্তমান ফতোয়াও (youm7-তে উদ্ধৃত, index) একই ধারায়: <span class="ar" lang="ar">«اللحية سنة وليست واجبة وهذا ما نفتى به في دار الإفتاء المصرية»</span>।</p>
+
+          <h3>তুলনামূলক গ্রন্থগুলোর খুলাসা/তারজীহ</h3>
+          <ol class="tight">
+            <li><b>আল-মাওসূ‘আ আল-ফিক্বহিয়্যা (কুয়েতি)</b> — IslamWeb ৩২৬৬৬৫-তে «الأخذ من اللحية» এন্ট্রি থেকে উদ্ধৃত (ঐ ফতোয়ার পাঠে verified live; মূল মাওসূ‘আ সরাসরি খোলা হয়নি): এটি কোনো একক তারজীহ দেয় না, বরং তিনটি অবস্থান সাজায় — আন-নববী-ধারা: কিছুই নেওয়া যাবে না; হানাফী-হাম্বলী: কবযার ওপরে নেওয়া জায়েয; হাসান-‘আতা-ইবন হাজার ধারা: শুধু তাশাওউহ হলে। এবং হানাফী-অভ্যন্তরে: <span class="ar" lang="ar">«إن أخذ ما زاد عن القبضة سنة... وفي قول للحنفية: يجب قطع ما زاد عن القبضة، ومقتضاه الإثم بتركه»</span>। অর্থাৎ মাওসূ‘আর উপস্থাপনায় কবযা হলো <b>খিলাফী মাসআলা</b> — “কবযা ওয়াজিব” তার চূড়ান্ত রায় নয়।</li>
+            <li><b>খুলাসা-জাতীয় আধুনিক সংকলন</b> (খুলাসাহ প্রজেক্টে উদ্ধৃত মাওসূ‘আত পাঠ, index): অতিরিক্ত অংশ নেওয়ার হুকুমে <i>পাঁচটি</i> মত লিপিবদ্ধ — يجب (হানাফী কওল, তাবারীর পছন্দ), سنة (হানাফী কওল), تخيير/إباحة (আহমদের নস), الترك أولى (হাম্বলী কওল), كراهة إلا في نسك। পাঁচ-মতের এই তালিকাই দেখায় পরিমাণ-প্রশ্নে কোনো যুগেই একমত ছিল না।</li>
+            <li><b>আলবানী বনাম আল-হুওয়াইনী বিতর্ক</b> (উভয়ই উপরে উদ্ধৃত): একই আসার-সমষ্টি থেকে একজন টানেন “অতিরিক্ত কাটা ওয়াজিব”, অন্যজন বলেন এই ওয়াজিব-দাবি শায্ এবং “আগে কেউ বলেনি” — তুলনামূলক পাঠে কবযাকে উপস্থাপনের সবচেয়ে সৎ রূপ হলো এটিকে <b>রাজিহ-দাবিসহ খিলাফী</b> হিসেবে দেখানো, মুসাল্লাম হিসেবে নয়।</li>
+          </ol>
+          <div class="warn"><b>যাচাই করা যায়নি:</b> আয-যুহাইলীর «الفقه الإسلامي وأدلته»-এর শব্দে-শব্দে তারজীহ এই গবেষণায় খোলা উৎসে পাওয়া যায়নি — তাই তাঁর নামে কোনো বাক্য মাকালায় বসানো যাবে না (<a href="#unverified">বিভাগ ১৬</a>)।</div>
+
+          <h3>মাকালার জন্য চূড়ান্ত অনুচ্ছেদ (উসূল)</h3>
+          <div class="card">
+            <p>দাড়ির পরিমাণ সম্পর্কে কোনো মারফূ‘ হাদীসে কোনো حدّ নেই — এ কথা কবযা-পক্ষের প্রধান কেন্দ্র IslamWeb-ও স্বীকার করে: <span class="ar" lang="ar">«ولا نعلم حديثاً يحدد طولها وعرضها»</span>। “এক মুষ্টি (قبضة) পর্যন্ত রাখা ওয়াজিব” — এই হুকুমটি তাই সরাসরি নস্ নয়, একটি <b>ইস্তিনবাত</b>: প্রথমে أمر (أعفوا/وفروا) থেকে ই‘ফার ওয়াজিবত্ব নেওয়া হয়, তারপর সেই ওয়াজিবের পরিমাণ নির্ধারণ করা হয় হাদীসের রাবী ইবনে উমর (রাঃ)-এর আমল দিয়ে (বুখারী ৫৮৯২), যিনি হজ-ওমরায় কবযার অতিরিক্ত অংশ কাটতেন। হানাফী মাযহাবের মূল পাঠে এই পরিমাণটিকে বলা হয়েছে <span class="ar" lang="ar">«السنة فيها القبضة»</span> (দুররুল মুখতার/রদ্দুল মুহতার), এবং “কবযার নিচে কাটা কেউ বৈধ বলেননি” (<span class="ar" lang="ar">فلم يبحه أحد</span> — ফাতহুল কাদীর) — এই নেতিবাচক বাক্য থেকেই মুতাআখখির হানাফী ও দেওবন্দী ফতোয়াগুলো কবযা-পর্যন্ত রাখাকে ওয়াজিব (বা এর নিচে কাটাকে মাকরূহে তাহরীমী) বলে। উসূলি দিক থেকে এর দুর্বল বিন্দুগুলো হলো: (১) দলীলটি সাহাবীর <i>ফে‘ল</i>, কওল নয় — জুমহূর উসূলীদের মতে ফে‘লুস-সাহাবী হুজ্জত নয় এবং তা দিয়ে ওয়াজিব তৈরি হয় না; হানাফীদের কাছে এর শক্তি আসে ‘আমালুর-রাবী’ নীতি থেকে, যা মাযহাব-বহির্ভূত উসূলে স্বীকৃত নয়; (২) আসারটি যাহিরত হজ-ওমরা-বদ্ধ, সাধারণ অবস্থায় এর সম্প্রসারণ ইবনে হাজারের ইজতিহাদ, নস্ নয়; (৩) সালাফের মধ্যে অনির্ধারক অবস্থানও ছিল (ইয়ায: <span class="ar" lang="ar">منهم من لم يحدد شيئاً إلا الشهرة</span>), তাই কবযার ওপর ইজমা‘র দাবি টেকে না। অন্যদিকে মালেকী ধারায় অতিরিক্ত অংশ ছাঁটার মাপকাঠিও নস্-ভিত্তিক নয়, ‘urf-ভিত্তিক (নাফরাবী: <span class="ar" lang="ar">لا حد للمأخوذ، وينبغي الاقتصار على ما تحسن به الهيئة</span>)। সুতরাং সঠিক বর্ণনা হলো: <b>কবযা-ওয়াজিব একটি যন্নী, ইজতিহাদী ও মাযহাব-ভেদে বিতর্কিত সিদ্ধান্ত, যার ভিত্তি নসের পরিমাণ-বর্ণনা নয়, রাবী-সাহাবীর আমলের ব্যাখ্যামূলক প্রয়োগ।</b></p>
+          </div>
+          <div class="link-row">
+            <a class="ext-link" href="https://www.islamweb.org/ar/fatwa/print.php?id=71215" target="_blank" rel="noopener">IslamWeb ফতোয়া ৭১২১৫ — «لا نعلم حديثا يحدد طولها وعرضها» (verified live) ↗</a>
+            <a class="ext-link" href="https://binbaz.org.sa/fatwas/12686/%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9-%D9%88%D9%87%D9%84-%D8%AD%D9%84%D9%82%D9%87%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D9%89%D8%B1" target="_blank" rel="noopener">বিন বায — «ما السنة في اللحية؟» (verified live) ↗</a>
+            <a class="ext-link" href="https://islamqa.org/hanafi/muftionline/90456/is-trimming-your-beard-shorter-than-a-fist-a-major-sin/" target="_blank" rel="noopener">MuftiOnline — কবযা waajib (verified live) ↗</a>
+            <a class="ext-link" href="https://islamqa.org/hanafi/darul-iftaa-chicago/271167/what-is-the-obligatory-beard-length-in-the-hanafi-madhhab/" target="_blank" rel="noopener">Darul Iftaa Chicago — হানাফী ফতোয়া (verified live) ↗</a>
+            <a class="ext-link" href="https://www.islamweb.net/ar/fatwa/326665/%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D8%A8-%D9%85%D9%86-%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9" target="_blank" rel="noopener">IslamWeb ফতোয়া ৩২৬৬৬৫ (verified live) ↗</a>
+            <a class="ext-link" href="https://al-fatawa.com/fatwa/18080/ما-حكم-الاخذ-من-اللحية-بعد-القبضة-الالباني" target="_blank" rel="noopener">আলবানী — অতিরিক্ত কাটা «واجب» (verified live) ↗</a>
+            <a class="ext-link" href="https://www.arrabita.ma/%d8%ad%d9%83%d9%85-%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d8%b1%d8%a7%d9%88%d9%8a-%d9%88%d9%81%d8%aa%d9%8a%d8%a7%d9%87-%d8%a8%d8%ae%d9%84%d8%a7%d9%81-%d9%85%d8%a7-%d8%b1%d9%88%d9%89-%d9%88%d8%a3%d8%ab%d8%b1/?s=180&r=g&d=mm" target="_blank" rel="noopener">রাবিতা মুহাম্মাদিয়্যা — ‘আমালুর রাবী গবেষণা (verified live) ↗</a>
+          </div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= MODERN ================= -->
+        <section id="modern">
+          <h2><span class="num">১৩</span> আধুনিক ফতোয়া কেন্দ্রসমূহ — “এই মত শুধু জামা‘আতে ইসলামীর” দাবির পরীক্ষা</h2>
+          <p class="sec-lede">দাবি ছিল: এক মুষ্টির কম দাড়ি রাখা বা ছাঁটার বৈধতা শুধু জামা‘আতে ইসলামী/মওদূদীর মত, বড় কোনো ফতোয়া-কেন্দ্র বা প্রসিদ্ধ মাযহাবে এর অস্তিত্ব নেই। প্রধান ফতোয়া-প্রতিষ্ঠানগুলোর প্রকাশিত অবস্থান যাচাই করে দেখা হলো:</p>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>الموسوعة الفقهية الكويتية — কুয়েতের ওয়াযারাতুল আওকাফ</h3>
+              <div class="badges"><span class="badge index">index</span></div>
+            </div>
+            <p class="src-line">খণ্ড ৩৫, পৃ. ২২৫–২২৬ · IslamQA 219947-এ উদ্ধৃত</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">ذهب جمهور الفقهاء: الحنفية والمالكية والحنابلة، وهو قول عند الشافعية، إلى أنه يحرم حلق اللحية… وتقدم قول ابن عابدين في الأخذ منها وهي دون القبضة: لم يبحه أحد، فالحلق أشد من ذلك… والأصح عند الشافعية: أن حلق اللحية مكروه</blockquote>
+            <p>লক্ষ্য করুন: বিশ্বকোষটি হলক-প্রশ্নে জমহূর-সারসংক্ষেপ দেয়, কিন্তু কবযার নিচে ছাঁটা নিয়ে ইবন ‘আবিদীনের উক্তি <i>নকল</i> করে মাত্র — নিজে “কবযা ওয়াজিব” ফতোয়া দেয় না।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://islamqa.info/ar/answers/219947" target="_blank" rel="noopener">IslamQA 219947 — কুয়েতি বিশ্বকোষের উদ্ধৃতিসহ (index) ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>فتاوى اللجنة الدائمة — সৌদি আরব</h3>
+              <div class="badges"><span class="badge pos-prohibit">ই‘ফা ওয়াজিব · হলক হারাম</span><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p class="src-line">ফতোয়া ২১৩৯ · «المجموعة الأولى» খণ্ড ৫, পৃ. ১৫৯ · শামেলা</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">إعفاء الرجل لحيته واجب لأمر النبي صلى الله عليه وسلم بذلك، وحلقها حرام</blockquote>
+            <p>লাজনার অপর ফতোয়ায় (al-fatawa.com-এ পুনর্মুদ্রিত, index) ছাঁটা/সাজানোও হারাম বলা হয়েছে এবং ইবন ‘উমারের কবযা-আসারকে “রিওয়ায়াতের বিপরীতে ফে‘ল” বলে খারিজ করা হয়েছে — অর্থাৎ লাজনা কবযার <i>বেশি</i> অংশ নেওয়ারও সাধারণ অনুমতি দেয় না; এটি কবযা-ওয়াজিব পক্ষের চেয়েও কঠোর।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://shamela.ws/book/8381/3359" target="_blank" rel="noopener">فتاوى اللجنة الدائمة ج5 ص159 — shamela.ws (verified live) ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>IslamQA ও IslamWeb — দুটোই কবযা-পক্ষে, কিন্তু নিজেদের উপস্থাপনাতেই ইখতিলাফ ফুটে ওঠে</h3>
+              <div class="badges"><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p>IslamQA 391702-এর সিদ্ধান্ত:</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">يحرم الأخذ من اللحية مما دون القبضة، وحكي الاتفاق على ذلك</blockquote>
+            <p>— তবে তাদেরই উদ্ধৃত হাম্বলী আলিম লাবদী বলেন, হানাফী দাবি ছাড়া তিনি কারো আলোচনাই পাননি (<a href="#qabda-ikhtilaf">বিভাগ ১০</a>-এর ছক দ্রষ্টব্য)। আর IslamWeb ফতোয়া ১৮৫৫৮৩ নিজেই লেখে:</p>
+            <blockquote class="arq small" lang="ar" dir="rtl">وأما القول بالأخذ منها فيما دون القبضة فقد قال به جمع من العلماء، ومن أبرز من قال بذلك من المعاصرين فضيلة الشيخ د. يوسف القرضاوي</blockquote>
+            <div class="link-row">
+              <a class="ext-link" href="https://islamqa.info/ar/answers/391702" target="_blank" rel="noopener">IslamQA 391702 (verified live) ↗</a>
+              <a class="ext-link" href="https://www.islamweb.net/ar/fatwa/185583/%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%84%D9%88%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D8%B2-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9-%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87%D9%85" target="_blank" rel="noopener">IslamWeb ফতোয়া ১৮৫৫৮৩ (verified live) ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>ইউসূফ আল-কারযাভী — «الحلال والحرام»: কবযা-শর্ত ছাড়াই ছাঁটার অনুমতি</h3>
+              <div class="badges"><span class="badge pos-mid">সুন্নাহ মুআক্কাদাহ · ছাঁটা জায়েয</span><span class="badge verified">✓ verified live</span></div>
+            </div>
+            <p>কারযাভীর মতে ই‘ফা <b>সুন্নাতে মুআক্কাদা</b>, হলক মাকরূহ; এবং:</p>
+            <blockquote class="arq" lang="ar" dir="rtl">وليس المراد بإعفائها ألا يأخذ منها شيئا أصلا، فذلك قد يؤدي إلى طولها طولا فاحشا يتأذى به صاحبها، بل يأخذ من طولها وعرضها، كما روي ذلك في حديث عن الترمذي، وكما كان يفعل السلف، قال عياض: يكره حلق اللحية وقصها وتحذيفها، وأما الأخذ من طولها وعرضها إذا عظمت فحسن</blockquote>
+            <p>কোনো কবযা-শর্ত নেই — মানদণ্ড হলো অতিরিক্ত লম্বা/বিকৃত না হওয়া। এটিই আধুনিক “কবযা ওয়াজিব নয়” মতের সবচেয়ে প্রভাবশালী উৎস, এবং তা জামা‘আতে ইসলামীর বাইরের: কারযাভী মিশরীয় আজহারী (তাঁর পূর্ণ অবস্থান <a href="#egypt">বিভাগ ২</a>-তে)।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://fiqh.islamonline.net/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%B4%D8%B9%D8%B1-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9/" target="_blank" rel="noopener">কারযাভী — IslamOnline (verified live) ↗</a>
+            </div>
+          </article>
+
+          <div class="two-col">
+            <div class="mini-card">
+              <h4>ওয়াহবা আয-যুহাইলী <span class="badge index">index</span></h4>
+              <p>এই গবেষণায় «الفقه الإسلامي وأدلته»-এর দাড়ি-পৃষ্ঠা সরাসরি খোলা যায়নি; তবে ফিলিস্তিনের মাজলিসুল ইফতার ফতোয়ায় তাঁকে কারযাভী ও জাদুল হকের সঙ্গে <b>মাকরূহ-পক্ষে</b> গণনা করা হয়েছে — বরাত: «فتاوى معاصرة» للزحيلي ص311।</p>
+              <div class="link-row">
+                <a class="ext-link" href="https://www.Fatawah.net/topic-details/fatwa/93/__" target="_blank" rel="noopener">মাজলিসুল ইফতার ফতোয়া (index) ↗</a>
+              </div>
+            </div>
+            <div class="mini-card">
+              <h4>বিপরীত আধুনিক শিবির: ইবন বায ও ইবন ‘উসাইমীন <span class="badge index">index</span></h4>
+              <p>ছাঁটা সর্বতোভাবে হারাম — ইবন বায: <span class="ar" lang="ar">«فالواجب: ترك الشعر النابت على الخدين والذقن، وعدم حلقه أو قصه»</span> (IslamQA 137251-এ উদ্ধৃত)। আলবানী আবার কবযার বেশি অংশ নেওয়া ওয়াজিব মনে করতেন — অর্থাৎ সালাফী শিবিরের ভেতরেও কবযা নিয়ে মতভেদ আছে।</p>
+            </div>
+          </div>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>দারুল ইফতা, দারুল ‘উলূম দেওবন্দ — কবযা-ওয়াজিবের সবচেয়ে স্পষ্ট আধুনিক কণ্ঠ</h3>
+              <div class="badges"><span class="badge pos-prohibit">কবযা ওয়াজিব</span><span class="badge index">index</span></div>
+            </div>
+            <p>ফতোয়া 626/626=J: <i>“It is wajib to grow one fist beard. It is haram to shave it or trim it at less than a fist.”</i> ফতোয়া 816/679/B=1432: <i>“It is wajib to grow beard to one fist length”</i> — <span class="ar" lang="ar">«السنة فيها القبضة»</span> (رد المحتار)। মুফতি তাকী ‘উসমানীর পৃথক ফতোয়া এই গবেষণায় সরাসরি যাচাই করা যায়নি (<a href="#unverified">বিভাগ ১৬</a>)।</p>
+            <div class="link-row">
+              <a class="ext-link" href="https://islamqa.org/hanafi/darulifta-deoband/24367/what-should-i-do-now-according-to-islamic-shariya-law-for-trimming-my-beard-shorter-than-one-fist/" target="_blank" rel="noopener">Darulifta Deoband সংগ্রহ — islamqa.org (index) ↗</a>
+            </div>
+          </article>
+
+          <div class="note-box"><b>মওদূদী — মূল উৎস থেকে যাচাইকৃত:</b> archive.org-তে «رسائل ومسائل» খণ্ড ১–৫-এর উর্দু স্ক্যান (<a href="https://archive.org/details/1-5_20260609_202606" target="_blank" rel="noopener">archive.org/details/1-5_20260609_202606 ↗</a>) থেকে দাড়ি-অনুচ্ছেদটি <b>সরাসরি পড়ে যাচাই করা হয়েছে</b> — এই সংস্করণে ছাপা পৃ. ১১৩–১১৯: শরীয়ত কোনো পরিমাণ নির্ধারণ করেনি, ‘উরফে দাড়ি বলা হলেই যথেষ্ট, এক মুষ্টির সীমা ফকীহদের ইস্তিনবাত মাত্র (বিস্তারিত উদ্ধৃতিসহ: <a href="#qabda">বিভাগ ৭.ক</a>)। পৃষ্ঠা নম্বর সংস্করণভেদে বদলায় — অন্য সংস্করণে পৃ. ১১৪ / ১৮১ / ২৪৭–২৪৮ বলে উদ্ধৃত হয়।</div>
+
+          <div class="note-box"><b>সিদ্ধান্ত — দাবিটি এই আকারে টেকে না:</b> “কবযা ওয়াজিব সীমা নয়” — এই অবস্থানের উপাদানগুলো জামা‘আতে ইসলামীর বাইরেও আছে: (i) সীমা নিয়ে সালাফের মতভেদের সাক্ষ্য (‘ইয়ায) ও মালিকী ধারার শিথিলতা (কুরতুবীর মাফহূম, ‘আদাবীর মুস্‌লা-ভিত্তিক মত — <a href="#sarih">বিভাগ ১১</a>-এর গ্রেডিং দেখুন), (ii) হাসান বসরী–‘আতা–তাবারীর স্তরে অতিরিক্ত দাড়ি ছাঁটার প্রশস্ততা, (iii) আধুনিক কালে কারযাভীর সুস্পষ্ট ইজতিহাদ এবং জাদুল হক, শালতূত, দারুল ইফতা মিসরের ই‘ফা-ওয়াজিব-নয় অবস্থান। জামা‘আতে ইসলামী/মওদূদী এই ধারার একটি মাত্র অংশ। <b>কিন্তু সৎ সীমারেখা:</b> ধ্রুপদি উৎসগুলোতে যা আছে তা “সীমা নিয়ে মতভেদ + অতিরিক্ত ছাঁটার প্রশস্ততা” — কবযার নিচে রাখার <i>সরীহ অনুমতি</i> নয়; সেই ধাপটি আধুনিক ইজতিহাদের।</div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= READY ANSWER ================= -->
+        <section id="ready">
+          <h2><span class="num">১৪</span> তৈরি উত্তর — প্রশ্নকর্তাকে যেভাবে পাঠানো যায়</h2>
+          <p class="sec-lede">নিচের দুটি অনুচ্ছেদ মাকালায় বা উত্তরে সরাসরি ব্যবহারযোগ্য চূড়ান্ত রূপে দেওয়া হলো — প্রথমটি সরীহ প্রমাণের সৎ স্বীকারোক্তি ও হলকের ওজনসহ, দ্বিতীয়টি উসূলী সারসংক্ষেপ:</p>
+          <div class="card">
+            <p id="readyText">দাড়ির পরিমাণ নিয়ে যা সত্যভাবে বলা যায় তা হলো এই: অতিরিক্ত লম্বা বা বিকৃত হয়ে যাওয়া দাড়ি থেকে কিছু নেওয়ার অনুমতি সালাফদের একটি বড় অংশের কাছে ছিল — ইবন উমর ও আবূ হুরায়রা (রাঃ) কবযার ঊর্ধ্বাংশ নিতেন, আর হাসান বসরী ও আতার মতে ফাহিশ (বিকট) না হওয়া পর্যন্ত দৈর্ঘ্য-প্রস্থ থেকে নেওয়া যায়; এই ছাঁটার কোনো নির্দিষ্ট সীমা আছে কিনা তা নিয়েই সালাফদের মধ্যে মতভেদ ছিল, যেমনটি কাযী ইয়ায বর্ণনা করেছেন — একদল কোনো সীমা বাঁধেননি, একদল কবযাতে সীমা বেঁধেছেন, একদল হজ-ওমরা ছাড়া ছাঁটাই অপছন্দ করেছেন। কিন্তু এখানে একটি সৎ স্বীকারোক্তি জরুরি: <b>মুতাকাদ্দিমীন আলিমদের কারো কাছ থেকে এমন সুস্পষ্ট বক্তব্য পাওয়া যায় না যে দাড়ি কবযার চেয়ে ছোট থাকা অবস্থায় তা আরও ছাঁটা জায়েয, কিংবা কবযা রাখা ওয়াজিব নয়</b>; বরং হানাফি ধ্রুপদি গ্রন্থগুলোতে এর বিপরীত কথাটি স্পষ্ট ভাষায় এসেছে — «وأما الأخذ منها وهي دون ذلك فلم يبحه أحد»। সুতরাং কবযার কম দাড়িকে বৈধ বলা মতটি ধ্রুপদি কোনো নসের ওপর নয়, বরং “সীমাহীনতা”-র মতভেদ থেকে নেওয়া ইস্তিনবাত এবং কারযাভীসহ আধুনিক আলিমদের ইজতিহাদের ওপর দাঁড়িয়ে — যাঁদের মূল ভিত্তি হলো ই‘ফার আদেশটিকে ওয়াজিব নয়, সুন্নাহ মুআক্কাদা মনে করা। পক্ষান্তরে হালক (সম্পূর্ণ কামানো) সম্পর্কে চিত্রটি ভিন্ন: চার মাযহাবের তিনটির মু‘তামাদ মত হলো তা হারাম, আর শাফিঈ মাযহাবের মু‘তামাদ (রাফি‘ঈ ও নববীর) মতে তা মাকরূহ — অর্থাৎ হালক নিয়েও মতভেদ বাস্তব ও ওজনদার, যদিও জুমহূরের মত হারামই, এবং হালককে সম্পূর্ণ বৈধ বলার পেছনে ধ্রুপদি কোনো মাযহাব নেই।</p>
+            <button class="copy-btn ui" id="copyReady" type="button">উত্তরটি কপি করুন</button>
+            <span class="ui" id="copyReadyMsg" style="font-size:.85rem;color:var(--green);margin-left:8px" aria-live="polite"></span>
+          </div>
+          <h3>দ্বিতীয় তৈরি অনুচ্ছেদ — উসূলী সারসংক্ষেপ</h3>
+          <p class="sec-lede">উপরের উত্তরের সাথে এই অনুচ্ছেদটি যোগ করলে পরিমাণ-প্রশ্নের উসূলি দিকটিও সম্পূর্ণ হয় (<a href="#usul">বিভাগ ১২</a>-এর চূড়ান্ত অনুচ্ছেদ):</p>
+          <div class="card">
+            <p id="readyText2">দাড়ির পরিমাণ সম্পর্কে কোনো মারফূ‘ হাদীসে কোনো حدّ নেই — এ কথা কবযা-পক্ষের প্রধান কেন্দ্র IslamWeb-ও স্বীকার করে: «ولا نعلم حديثاً يحدد طولها وعرضها»। “এক মুষ্টি (قبضة) পর্যন্ত রাখা ওয়াজিব” — এই হুকুমটি তাই সরাসরি নস্ নয়, একটি ইস্তিনবাত: প্রথমে أمر (أعفوا/وفروا) থেকে ই‘ফার ওয়াজিবত্ব নেওয়া হয়, তারপর সেই ওয়াজিবের পরিমাণ নির্ধারণ করা হয় হাদীসের রাবী ইবনে উমর (রাঃ)-এর আমল দিয়ে (বুখারী ৫৮৯২), যিনি হজ-ওমরায় কবযার অতিরিক্ত অংশ কাটতেন। হানাফী মাযহাবের মূল পাঠে এই পরিমাণটিকে বলা হয়েছে «السنة فيها القبضة» (দুররুল মুখতার/রদ্দুল মুহতার), এবং “কবযার নিচে কাটা কেউ বৈধ বলেননি” (فلم يبحه أحد — ফাতহুল কাদীর) — এই নেতিবাচক বাক্য থেকেই মুতাআখখির হানাফী ও দেওবন্দী ফতোয়াগুলো কবযা-পর্যন্ত রাখাকে ওয়াজিব (বা এর নিচে কাটাকে মাকরূহে তাহরীমী) বলে। উসূলি দিক থেকে এর দুর্বল বিন্দুগুলো হলো: (১) দলীলটি সাহাবীর ফে‘ল, কওল নয় — জুমহূর উসূলীদের মতে ফে‘লুস-সাহাবী হুজ্জত নয় এবং তা দিয়ে ওয়াজিব তৈরি হয় না; হানাফীদের কাছে এর শক্তি আসে ‘আমালুর-রাবী’ নীতি থেকে, যা মাযহাব-বহির্ভূত উসূলে স্বীকৃত নয়; (২) আসারটি যাহিরত হজ-ওমরা-বদ্ধ, সাধারণ অবস্থায় এর সম্প্রসারণ ইবনে হাজারের ইজতিহাদ, নস্ নয়; (৩) সালাফের মধ্যে অনির্ধারক অবস্থানও ছিল (ইয়ায: منهم من لم يحدد شيئاً إلا الشهرة), তাই কবযার ওপর ইজমা‘র দাবি টেকে না। অন্যদিকে মালেকী ধারায় অতিরিক্ত অংশ ছাঁটার মাপকাঠিও নস্-ভিত্তিক নয়, ‘urf-ভিত্তিক (নাফরাবী: لا حد للمأخوذ، وينبغي الاقتصار على ما تحسن به الهيئة)। সুতরাং সঠিক বর্ণনা হলো: কবযা-ওয়াজিব একটি যন্নী, ইজতিহাদী ও মাযহাব-ভেদে বিতর্কিত সিদ্ধান্ত, যার ভিত্তি নসের পরিমাণ-বর্ণনা নয়, রাবী-সাহাবীর আমলের ব্যাখ্যামূলক প্রয়োগ।</p>
+            <button class="copy-btn ui" id="copyReady2" type="button">উসূলী অনুচ্ছেদটি কপি করুন</button>
+            <span class="ui" id="copyReady2Msg" style="font-size:.85rem;color:var(--green);margin-left:8px" aria-live="polite"></span>
+          </div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= BIBLIO ================= -->
+        <section id="biblio">
+          <h2><span class="num">১৫</span> মাকালার অধ্যায়ভিত্তিক গ্রন্থপঞ্জি</h2>
+          <p class="sec-lede">মাকালার পরিকল্পিত অধ্যায় দুটির জন্য — (১) দাড়ি-সংক্রান্ত হাদীসসমূহের তাখরীজ এবং (৪) ফিকহী কিতাবসমূহ থেকে ফতোয়া আহরণ — ব্যবহারযোগ্য মূল উৎস:</p>
+
+          <div class="biblio-group">
+            <h3><span class="ar" lang="ar">تخريج أحاديث اللحية</span> — হাদীসের তাখরীজের উৎস</h3>
+            <ul class="tight">
+              <li><b>সহীহ বুখারী</b> ৫৮৯২–৫৮৯৩ (كتاب اللباس) — ইবন ‘উমারের কব্জা-আসারসহ</li>
+              <li><b>সহীহ মুসলিম</b> ২৫৯–২৬০ (كتاب الطهارة) ও ফিতরাহ-হাদীস</li>
+              <li><b>দুরার আল-মাওসূ‘আ আল-হাদীসিয়্যা</b> (dorar.net) — সনদ-তাহকীকসহ তাখরীজের জন্য</li>
+              <li><b>আন-নববী, শারহ মুসলিম</b> — পাঁচটি আমর-সীগার সংকলনের জন্য</li>
+              <li><b>ইবন হাজার, ফাতহুল বারী</b> খণ্ড ১০ (اللباس)</li>
+              <li><b>আশ-শাওকানী, নাইলুল আওতার</b></li>
+              <li><b>আল-আলবানী, আস-সিলসিলা আদ-দা‘ঈফা</b> ২৮৮ — তিরমিযীর ছাঁটা-হাদীসের তাহকীকের জন্য</li>
+            </ul>
+          </div>
+
+          <div class="biblio-group">
+            <h3><span class="ar" lang="ar">استخراج الفتاوى المتعلقة باللحية من الكتب الفقهية</span> — মাযহাবভিত্তিক ফিকহী উৎস</h3>
+            <ul class="tight">
+              <li><b>হানাফী:</b> আল-হিদায়া + ফাতহুল কাদীর · রাদ্দুল মুহতার / দুররুল মুখতার (ইবন ‘আবিদীন)</li>
+              <li><b>মালিকী:</b> আশ-শারহুল কাবীর লিদ-দারদীর + হাশিয়াতুদ দুসূকী · আল-ফাওয়াকিহ আদ-দাওয়ানী লিন-নাফরাভী (2/306, দুরারে উদ্ধৃত)</li>
+              <li><b>শাফি‘ঈ:</b> আল-মাজমূ‘ লিন-নববী, খণ্ড ১</li>
+              <li><b>হাম্বলী:</b> আল-মুগনী লি-ইবন কুদামা · আল-ফুরূ‘ লি-ইবন মুফলিহ</li>
+              <li><b>তুলনামূলক সংকলন:</b> আল-মুকাদ্দিম, «أدلة تحريم حلق اللحية» (Shamela) — চার মাযহাবের উদ্ধৃতি এক জায়গায় পাওয়া যায়; <a href="https://shamela.ws/book/98119/89" target="_blank" rel="noopener">পৃ. ৮৯ verified live ↗</a></li>
+              <li><b>কবযা-বিতর্কের জন্য:</b> আল-কাযী ‘ইয়ায, «إكمال المعلم» ২/৬৪ (সালাফের সীমা-বিতর্ক) · ইবন হাজার, «فتح الباري» — হাদীস ৫৮৯২-এর শরহে তাবারীর তালিকা · ইবন ‘আবিদীন, «رد المحتار» ২/৪১৮ · «الموسوعة الفقهية الكويتية» খণ্ড ৩৫, পৃ. ২২৫–২২৬</li>
+              <li><b>হানাফী-অভ্যন্তরীণ আধুনিক গবেষণা:</b> সালাহ আবুল হাজ্জ, «رفع المرية في قص اللحية وحلقها عند الحنفية» (مركز أنوار العلماء للدراسات) — কবযা সুন্নাহ-পক্ষের পূর্ণাঙ্গ হানাফী তাহরীর; কান্ধলভীর «وجوب إعفاء اللحية»-র প্রত্যক্ষ জবাব</li>
+              <li><b>আজহার/দারুল ইফতা:</b> «فتاوى دار الإفتاء المصرية» খণ্ড ২ (জাদুল হক, ১৯৮১) · দারুল ইফতা ফতোয়া ২৩১০ (অনলাইন) · আতিয়া সাকর, «أحسن الكلام في الفتاوى والأحكام»</li>
+            </ul>
+          </div>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= UNVERIFIED ================= -->
+        <section id="unverified">
+          <h2><span class="num">১৬</span> যা যাচাই করা যায়নি — খোলা প্রশ্ন</h2>
+          <p class="sec-lede">নিচের বিষয়গুলো এই গবেষণায় নিশ্চিত করা যায়নি। মাকালায় এগুলো ব্যবহার করতে হলে আগে নিজে যাচাই করে নিতে হবে:</p>
+          <ul class="tight">
+            <li>তানতাভী, শাওকী ‘আল্লাম, বাখীত আল-মুতী‘ঈ ও হাসান মা’মূনের <b>স্বতন্ত্র দাড়ি-ফতোয়া</b> — পাঠ্য বা PDF পাওয়া যায়নি।</li>
+            <li>শালতূতের «الفتاوى», আবূ যাহরার «أصول الفقه», আশ-শানকীতীর «مذكرة أصول الفقه», আল-আলবানীর «آداب الزفاف» / «تمام المنة» এবং ইবন কাসিমের «تحريم حلق اللحى»-এর <b>ফ্রি PDF</b> — বইগুলো বাস্তব ও প্রসিদ্ধ, কিন্তু PDF লিংক যাচাই হয়নি।</li>
+            <li>জামা‘আতে ইসলামী বাংলাদেশের <b>স্বতন্ত্র দলিল-গ্রন্থ বা ফতোয়া-সংকলন</b> — যাচাই হয়নি। (মওদূদীর নিজের অবস্থান এখন প্রাথমিক উৎস থেকে যাচাইকৃত — <a href="#qabda">বিভাগ ৭.ক</a> দেখুন; সেটি আর এই তালিকায় নেই।)</li>
+            <li>শালতূতের নামে নির্দিষ্ট <b>খণ্ডন-গ্রন্থের PDF</b> («الرد على شلتوت» জাতীয় শিরোনামে)।</li>
+            <li>আল-আজহারের ফতোয়া কেন্দ্র / হাইআতু কিবারিল উলামা / মাজমা‘ আল-বুহূসের পক্ষ থেকে দাড়ি বা কবযা বিষয়ে <b>প্রকাশিত প্রাতিষ্ঠানিক ফতোয়া</b> — কেন্দ্রের সাইট সরাসরি ঘেঁটে ও ইনডেক্সে খুঁজে পাওয়া যায়নি; “নেই” অর্থ এখানে “প্রকাশিত/সূচিবদ্ধ আকারে পাওয়া যায়নি”।</li>
+            <li>‘আব্দুল হালীম মাহমূদের দাড়ি-বিষয়ক নিজস্ব ফতোয়ার <b>প্রাথমিক পাঠ</b>।</li>
+            <li>আতিয়া সাকরের ফতোয়ার <b>মূল ছাপা পৃষ্ঠা</b> («أحسن الكلام») — ব্লগ-পুনর্মুদ্রণ থেকে উদ্ধৃত; পাঠ একাধিক পুনর্মুদ্রণে মিলেছে।</li>
+            <li>যুহাইলীর «الفقه الإسلامي وأدلته»-এর দাড়ি-অধ্যায়ের <b>সরাসরি পৃষ্ঠা</b> — তাঁর মাকরূহ-অবস্থান দ্বিতীয় সূত্রে («فتاوى معاصرة» ص311-এর বরাতে) পাওয়া।</li>
+            <li>মুফতি তাকী ‘উসমানীর কবযা-বিষয়ক <b>পৃথক ফতোয়ার সরাসরি পাঠ</b> (দেওবন্দের প্রাতিষ্ঠানিক লাইন যাচাই হয়েছে, তাঁর ব্যক্তিগতটি নয়)।</li>
+            <li>আবুল হাজ্জের «رفع المرية»-র <b>ডিজিটাল প্রথম সংস্করণের সুনির্দিষ্ট সাল</b> — ছাপা-তথ্যের পৃষ্ঠায় সালের লাইনটি OCR-এ অস্পষ্ট; বইটির মোট পৃষ্ঠা-সংখ্যাও এই গবেষণায় নিশ্চিত হয়নি। তৃতীয় (মুরূআ) ও চতুর্থ (তাশাব্বুহ বিন-নিসা) মাবহাসের অভ্যন্তরীণ বিবরণ সূচিপত্র, খাতিমা ও পঞ্চম মাবহাসের প্রসঙ্গ-উল্লেখ থেকে নেওয়া — পঙ্‌ক্তি ধরে পড়া হয়নি।</li>
+            <li>নববীর «المجموع»-এর পৃষ্ঠা-সংখ্যা <b>ছাপাভেদে ১/৩৪৩ বনাম ১/২৯০</b> বদলায়; উদ্ধৃত বাক্যটি IslamWeb লাইব্রেরি-পৃষ্ঠায় (index) দেখা গেছে।</li>
+            <li><b>সূত্র-সীমাবদ্ধতা:</b> ফাতহুল বারীর পূর্ণ প্যাসেজটি hadeeth.com ও IslamWeb ফতোয়ার উদ্ধৃতি থেকে <b>index</b> হিসেবে পড়া হয়েছে — শামেলা/মূল ছাপা সংস্করণে সরাসরি খোলা (verified live) হয়নি; নাইলুল আওতার ১/১৪৩ ও আল-ফাওয়াকিহ ২/৩০৬–৩০৭-এর ক্ষেত্রেও একই। আল-মাজমূ‘র গাযালী-উদ্ধৃতি ফোরাম-নকল থেকে (index), তবে আদ-দুরার (verified live) ইহইয়া থেকে একই প্যাসেজ পৃষ্ঠা-সংখ্যাসহ (১/১৪৩) উদ্ধৃত করেছে — মূল বক্তব্যটি দুই স্বাধীন পথে মিলেছে।</li>
+            <li>“হাম্বলী রিওয়ায়ায় আহমদ থেকে কারাহা” — শুধু উইকিপিডিয়া-সংকলনে (index) পাওয়া গেছে, প্রাথমিক হাম্বলী উৎসে যাচাই হয়নি; সিদ্ধান্তে ব্যবহার করা হয়নি। কারযাভীর «الحلال والحرام»-এর নিজ পৃষ্ঠা সরাসরি খোলা হয়নি — তাঁর বক্তব্য তাঁর IslamOnline লেখা (index) ও ফাওযানের খণ্ডনে তাঁর উদ্ধৃতি (index) থেকে নেওয়া, দুটো মিলে যায়।</li>
+            <li>এই অনুসন্ধান ওয়েব-উপলব্ধ সংস্করণগুলোর মধ্যে সীমাবদ্ধ; “পাওয়া যায়নি” অর্থ এই অনুসন্ধান-পরিসরে পাওয়া যায়নি — ছাপা দুর্লভ পাণ্ডুলিপি/সংস্করণে থাকা অসম্ভব, এমন দাবি করা হচ্ছে না।</li>
+            <li>আয-যুহাইলীর «الفقه الإسلامي وأدلته»-এর <b>শব্দে-শব্দে তারজীহ</b> এই গবেষণায় খোলা উৎসে পাওয়া যায়নি — তাঁর নামে কোনো বাক্য মাকালায় বসানো যাবে না।</li>
+            <li>কারযাভীর <b>নিজের পাঠ</b> (আল-হালাল ওয়াল-হারাম/ফিকহুত তাহারা) শব্দে-শব্দে খোলা উৎসে পড়া হয়নি; তাঁর বক্তব্য তাঁর IslamOnline লেখা থেকে নেওয়া (<a href="#egypt">বিভাগ ২</a>)।</li>
+            <li>কান্ধলভীর «وجوب إعفاء اللحية» ও আল-মুকাদ্দিমের «أدلة تحريم حلق اللحية»-এর যুক্তি উসূল-বিভাগে অন্য ফতোয়ায় প্রতিফলিত রূপে উপস্থাপিত; মূল পাঠ্যের লিংক <a href="#rebuttals">বিভাগ ৫</a>-এ আছে।</li>
+            <li>কোনো নির্দিষ্ট লেখক <b>কবযা-আসারের আলোচনাতেই</b> ইবন ‘উমরের তাশাদ্দুদকে যুক্তি হিসেবে ব্যবহার করেছেন কিনা — প্রসঙ্গ-তথ্য (ইবন হাজারের <span class="ar" lang="ar">«تشدده في الاتباع مشهور»</span>) পাওয়া গেছে, কিন্তু এই নির্দিষ্ট প্রয়োগটি পাওয়া যায়নি; তাই <a href="#usul">বিভাগ ১২</a>-তে এটি প্রসঙ্গ-তথ্য হিসেবেই রাখা হয়েছে।</li>
+            <li>কুয়েতি মাওসূ‘আর মূল এন্ট্রি সরাসরি খোলা হয়নি — মাওসূ‘আর অংশ IslamWeb ফতোয়ার ভেতরে উদ্ধৃত আকারে যাচাই হয়েছে, মূল খণ্ডে নয়।</li>
+          </ul>
+        </section>
+
+        <hr class="sep" />
+
+        <!-- ================= SOURCES ================= -->
+        <section id="sources">
+          <h2><span class="num">১৭</span> সূত্র তালিকা</h2>
+          <ol class="src-list">
+            <li><span class="sn">১</span><div>Dar al-Ifta al-Misriyyah, ফতোয়া ২৩১০, আলী জুমআ, ২৬ জুন ২০১২ — <span class="badge verified">✓ verified live, পড়া হয়েছে ২৮-১১-২০২৬</span><br /><a class="url" href="https://www.dar-alifta.org/ar/fatwa/details/12706/%d8%ad%d9%83%d9%85-%d8%ad%d9%84%d9%82-%d8%a7%d9%84%d9%84%d8%ad%d9%8a%d8%a9" target="_blank" rel="noopener">dar-alifta.org/ar/fatwa/details/12706</a></div></li>
+            <li><span class="sn">২</span><div>আয-যারকাশী, البحر المحيط — دلالة الاقتران, Islamweb পাঠ্য — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://www.islamweb.net/ar/library/content/35/1558/%D8%AF%D9%84%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener">islamweb.net/ar/library/content/35/1558</a></div></li>
+            <li><span class="sn">৩</span><div>আল-মুকাদ্দিম, أدلة تحريم حلق اللحية, পৃ. ৮৯, Shamela — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://shamela.ws/book/98119/89" target="_blank" rel="noopener">shamela.ws/book/98119/89</a></div></li>
+            <li><span class="sn">৪</span><div>আল-কান্ধলভী, وجوب إعفاء اللحية, archive.org পূর্ণ পাঠ্য — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://archive.org/stream/Besturdubooks1/%D9%88%D8%AC%D9%88%D8%A8%20%D8%A7%D8%B9%D9%81%D8%A7%D8%A1%20%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9---Wojoob-e-Ihya-ul-Lihyah_djvu.txt" target="_blank" rel="noopener">archive.org — وجوب إعفاء اللحية (full text)</a></div></li>
+            <li><span class="sn">৫</span><div>আশ-শাওকানী, إرشاد الفحول ج2 ص197, Shamela — <span class="badge index">index</span><br /><a class="url" href="https://shamela.ws/book/11437/778" target="_blank" rel="noopener">shamela.ws/book/11437/778</a></div></li>
+            <li><span class="sn">৬</span><div>فتاوى دار الإفتاء المصرية (জাদুল হক, ১৯৮১) ج2 ص166, Shamela — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://shamela.ws/book/432/666" target="_blank" rel="noopener">shamela.ws/book/432/666</a></div></li>
+            <li><span class="sn">৭</span><div>আল-কারযাভী, দাড়ি থেকে নেওয়ার হুকুম, IslamOnline — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://fiqh.islamonline.net/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%B4%D8%B9%D8%B1-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9/" target="_blank" rel="noopener">fiqh.islamonline.net — حكم الأخذ من شعر اللحية</a></div></li>
+            <li><span class="sn">৮</span><div>Islamweb ফতোয়া ১৮৫৫৮৩ (কব্জা, মালিকী বর্ণনা, কারযাভী) — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://www.islamweb.net/ar/fatwa/185583/%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%84%D9%88%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D8%B2-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9-%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87%D9%85" target="_blank" rel="noopener">islamweb.net/ar/fatwa/185583</a></div></li>
+            <li><span class="sn">৯</span><div>Dorar, حكم حلق اللحية (ইবন হাযম/ইবন ক্বাত্তানের ইজমা‘ বর্ণনা) — <span class="badge index">index</span><br /><a class="url" href="https://dorar.net/feqhia/3252/%D8%A7%D9%84%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%AD%D9%83%D9%85-%D8%AD%D9%84%D9%82-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9" target="_blank" rel="noopener">dorar.net/feqhia/3252</a></div></li>
+            <li><span class="sn">১০</span><div>মওদূদীর উদ্ধৃতি — রিজওয়ান রফিকীর সংকলন (গৌণ, প্রতিপক্ষ সূত্র) — <span class="badge index">index</span><br /><a class="url" href="https://rijwanrafiqi.com/archives/3958" target="_blank" rel="noopener">rijwanrafiqi.com/archives/3958</a></div></li>
+            <li><span class="sn">১১</span><div>ইবন বায ফতোয়া-সূচি, binbaz.org.sa — <span class="badge index">index</span><br /><a class="url" href="https://binbaz.org.sa/categories/fiqhi/13?page=10" target="_blank" rel="noopener">binbaz.org.sa/categories/fiqhi/13</a></div></li>
+            <li><span class="sn">১২</span><div>শালতূত, الفتاوى — Shamela-ভিত্তিক পাঠ্য, Khizanat — <span class="badge index">index</span><br /><a class="url" href="https://www.khizanat.com/book/ftawy-mahmud-shltut" target="_blank" rel="noopener">khizanat.com/book/ftawy-mahmud-shltut</a></div></li>
+            <li><span class="sn">১৩</span><div>بوابة الأزهر / مركز الأزهر العالمي للفتوى الإلكترونية — কেন্দ্রের সাইটে দাড়ি-ফতোয়া নেই, সরাসরি ঘেঁটে যাচাই — <span class="badge verified">✓ verified live, ২৮-১১-২০২৬</span><br /><a class="url" href="https://azhar.eg/fatwacenter" target="_blank" rel="noopener">azhar.eg/fatwacenter</a></div></li>
+            <li><span class="sn">১৪</span><div>ইবন ‘আবিদীন, رد المحتار ২/৪১৮, Shamela — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://shamela.ws/book/21613/1074" target="_blank" rel="noopener">shamela.ws/book/21613/1074</a></div></li>
+            <li><span class="sn">১৫</span><div>ইবন হাজার, فتح الباري — হাদীস ৫৮৯২ (তাবারী/হাসান/‘আতা/‘ইয়াযের তালিকা), Bukhari-pedia — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://bukhari-pedia.net/book/scr_fth/7777" target="_blank" rel="noopener">bukhari-pedia.net/book/scr_fth/7777</a></div></li>
+            <li><span class="sn">১৬</span><div>আল-কাযী ‘ইয়ায, إكمال المعلم ২/৬৪-এর উদ্ধৃতি (الآراء الفقهية المعاصرة ج1 ص308), Shamela — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://shamela.ws/book/769/310" target="_blank" rel="noopener">shamela.ws/book/769/310</a></div></li>
+            <li><span class="sn">১৭</span><div>فتاوى اللجنة الدائمة, ফতোয়া ২১৩৯, ج5 ص159, Shamela — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://shamela.ws/book/8381/3359" target="_blank" rel="noopener">shamela.ws/book/8381/3359</a></div></li>
+            <li><span class="sn">১৮</span><div>IslamQA 391702 — কবযার নিচে ছাঁটা ও লাবদীর সতর্কতা — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://islamqa.info/ar/answers/391702" target="_blank" rel="noopener">islamqa.info/ar/answers/391702</a></div></li>
+            <li><span class="sn">১৯</span><div>মওদূদী, رسائل ومسائل খণ্ড ১–৫, archive.org স্ক্যান — দাড়ি-অনুচ্ছেদ (ছাপা পৃ. ১১৩–১১৯) DjVu OCR ও স্ক্যান-পাতার ছবি (leaf n109–n114) থেকে সরাসরি পড়ে যাচাই — <span class="badge verified">✓ verified live, ২৮-১১-২০২৬</span><br /><a class="url" href="https://archive.org/details/1-5_20260609_202606" target="_blank" rel="noopener">archive.org/details/1-5_20260609_202606</a></div></li>
+            <li><span class="sn">২০</span><div>IslamQA 219947 — الموسوعة الفقهية الكويتية ৩৫/২২৫–২২৬-এর উদ্ধৃতিসহ — <span class="badge index">index</span><br /><a class="url" href="https://islamqa.info/ar/answers/219947" target="_blank" rel="noopener">islamqa.info/ar/answers/219947</a></div></li>
+            <li><span class="sn">২১</span><div>আতিয়া সাকরের ফতোয়ার পুনর্মুদ্রণ (أحسن الكلام থেকে) — <span class="badge index">index</span><br /><a class="url" href="https://fatawaeslam.blogspot.com/2020/03/blog-post_18.html" target="_blank" rel="noopener">fatawaeslam.blogspot.com/2020/03/blog-post_18</a></div></li>
+            <li><span class="sn">২২</span><div>Darulifta Deoband ফতোয়া-সংগ্রহ (কবযা ওয়াজিব) — <span class="badge index">index</span><br /><a class="url" href="https://islamqa.org/hanafi/darulifta-deoband/24367/what-should-i-do-now-according-to-islamic-shariya-law-for-trimming-my-beard-shorter-than-one-fist/" target="_blank" rel="noopener">islamqa.org/hanafi/darulifta-deoband/24367</a></div></li>
+            <li><span class="sn">২৩</span><div>المجلس الإسلامي للإفتاء (ফিলিস্তিন) — যুহাইলীর মাকরূহ-অবস্থানের উদ্ধৃতিসহ — <span class="badge index">index</span><br /><a class="url" href="https://www.Fatawah.net/topic-details/fatwa/93/__" target="_blank" rel="noopener">Fatawah.net/topic-details/fatwa/93</a></div></li>
+            <li><span class="sn">২৪</span><div>Dorar — তিরমিযী ২৭৬২-এর তাহকীক (আলবানী: موضوع) — <span class="badge index">index</span><br /><a class="url" href="https://dorar.net/h/tfIzhvFN" target="_blank" rel="noopener">dorar.net/h/tfIzhvFN</a></div></li>
+            <li><span class="sn">২৫</span><div>মুসান্নাফ ইবন আবী শাইবা — «ما قالوا في الأخذ من اللحية», IslamWeb Library, খণ্ড ৬ (মুদ্রিত পৃ. ১০৯) — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://www.islamweb.net/ar/library/content/10/3504/%D9%85%D8%A7-%D9%82%D8%A7%D9%84%D9%88%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9" target="_blank" rel="noopener">islamweb.net/ar/library/content/10/3504</a></div></li>
+            <li><span class="sn">২৬</span><div>IslamWeb ফতোয়া ১৯২৯৮৫ — «حكم تقصير اللحية بما دون القبضة» — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://www.islamweb.net/ar/fatwa/192985/حكم-تقصير-اللحية-بما-دون-القبضة" target="_blank" rel="noopener">islamweb.net/ar/fatwa/192985</a></div></li>
+            <li><span class="sn">২৭</span><div>IslamWeb ফতোয়া ৩১৬৩৪২ — «حكم أخذ ما دون القبضة من اللحية» — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://www.islamweb.net/amp/ar/fatwa/316342/" target="_blank" rel="noopener">islamweb.net/amp/ar/fatwa/316342</a></div></li>
+            <li><span class="sn">২৮</span><div>আদ-দুরার আস-সানিয়্যা, আল-মাওসূ‘আ আল-ফিকহিয়্যা — «حكم حلق اللحية» ও «حكم الأخذ من اللحية» (আল-হাসকাফী, আল-‘আদাবী, আল-কুরতুবী, আল-গাযালীর উদ্ধৃতিসহ) — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://dorar.net/feqhia/3252" target="_blank" rel="noopener">dorar.net/feqhia/3252</a> · <a class="url" href="https://dorar.net/feqhia/3254/%D8%A7%D9%84%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B0-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9" target="_blank" rel="noopener">dorar.net/feqhia/3254</a></div></li>
+            <li><span class="sn">২৯</span><div>পরিপূরক index-সূত্র: ফাতহুল বারী (হাদীস ৫৮৯২-র শরহ, hadeeth.com) · নাইলুল আওতার ১/১৪৩ (altarajim) · IslamWeb ফতোয়া ৩২৬৬৬৫, ১৪০৫৫, ২১৫৮৫১ · IslamQA.org হানাফী (সালাহ আবুল হাজের আধুনিক মতসহ) · কাবুল বিশ্ববিদ্যালয় জার্নাল JIS ১/৪ — <span class="badge index">index</span><br /><a class="url" href="https://hadeeth.com/hadith/353582" target="_blank" rel="noopener">hadeeth.com/hadith/353582</a> · <a class="url" href="https://islamweb.net/ar/fatwa/215851/%D9%85%D8%AF%D9%89-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%82%D9%88%D9%84-%D8%A8%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D8%AD%D9%84%D9%82-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9" target="_blank" rel="noopener">islamweb.net/ar/fatwa/215851</a> · <a class="url" href="https://islamqa.org/hanafi/darul-iftaa-chicago/271167/what-is-the-obligatory-beard-length-in-the-hanafi-madhhab/" target="_blank" rel="noopener">islamqa.org/hanafi/darul-iftaa-chicago/271167</a></div></li>
+            <li><span class="sn">৩০</span><div>IslamWeb ফতোয়া ৭১২১৫ — «الغنية في حكم الأخذ من اللحية» (لا نعلم حديثا يحدد طولها وعرضها; তিরমিযী হাদীসের জারহ) — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://www.islamweb.org/ar/fatwa/print.php?id=71215" target="_blank" rel="noopener">islamweb.org/ar/fatwa/print.php?id=71215</a></div></li>
+            <li><span class="sn">৩১</span><div>বিন বায — «ما السنة في اللحية؟» (কোনো حدّ নেই; ইবন ‘উমরের আমল তাঁর মতে ভুল ইজতিহাদ) — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://binbaz.org.sa/fatwas/12686/%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9-%D9%88%D9%87%D9%84-%D8%AD%D9%84%D9%82%D9%87%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D9%89%D8%B1" target="_blank" rel="noopener">binbaz.org.sa/fatwas/12686</a></div></li>
+            <li><span class="sn">৩২</span><div>MuftiOnline (দেওবন্দী ধারা) — কবযা waajib, নিচে impermissible; আদ-দুরর ৬/৪০৬ ও ২/৪১৭–৪১৮ উদ্ধৃতি — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://islamqa.org/hanafi/muftionline/90456/is-trimming-your-beard-shorter-than-a-fist-a-major-sin/" target="_blank" rel="noopener">islamqa.org/hanafi/muftionline/90456</a></div></li>
+            <li><span class="sn">৩৩</span><div>Darul Iftaa Chicago (হানাফী, ২০২৫) — ফাতহুল কাদীর ২/৩৫১–৩৫২, আল-বাহর ২/৪৯০, আল-ইখতিয়ার ৪/১৭৮, দেওবন্দী ফতোয়া-তালিকা, আবুল-হাজ্জের ভিন্নমতের স্বীকৃতি — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://islamqa.org/hanafi/darul-iftaa-chicago/271167/what-is-the-obligatory-beard-length-in-the-hanafi-madhhab/" target="_blank" rel="noopener">islamqa.org/hanafi/darul-iftaa-chicago/271167</a></div></li>
+            <li><span class="sn">৩৪</span><div>IslamWeb ফতোয়া ৩২৬৬৬৫ — «بيان الواجب من إعفاء اللحية» (ফাতহুল কাদীর, আন-নাফরাবী, ইবন হাজার/আল-মাওসূ‘আ, হানাফী سنة/يجب দ্বৈত কওল, আশ-শানক্বীতী) — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://www.islamweb.net/ar/fatwa/326665/%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D8%A8-%D9%85%D9%86-%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9" target="_blank" rel="noopener">islamweb.net/ar/fatwa/326665</a></div></li>
+            <li><span class="sn">৩৫</span><div>আলবানী ফতোয়া-প্রতিলিপি — অতিরিক্ত কাটা «واجب», ‘আমালুস সালাফ কায়দা — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://al-fatawa.com/fatwa/18080/ما-حكم-الاخذ-من-اللحية-بعد-القبضة-الالباني" target="_blank" rel="noopener">al-fatawa.com/fatwa/18080</a></div></li>
+            <li><span class="sn">৩৬</span><div>রাবিতা মুহাম্মাদিয়্যা — ড. ‘আব্দুল হক্ব ইয়াদীর, ‘আমালুর রাবী গবেষণা (হানাফী বনাম শাফি‘ঈ/জুমহূর, আল-আমিদী) — <span class="badge verified">✓ verified live</span><br /><a class="url" href="https://www.arrabita.ma/%d8%ad%d9%83%d9%85-%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d8%b1%d8%a7%d9%88%d9%8a-%d9%88%d9%81%d8%aa%d9%8a%d8%a7%d9%87-%d8%a8%d8%ae%d9%84%d8%a7%d9%81-%d9%85%d8%a7-%d8%b1%d9%88%d9%89-%d9%88%d8%a3%d8%ab%d8%b1/?s=180&r=g&d=mm" target="_blank" rel="noopener">arrabita.ma — حكم عمل الراوي وفتياه</a></div></li>
+            <li><span class="sn">৩৭</span><div>পরিপূরক index-সূত্র (উসূল): রাদ্দুল মুহতার পাঠ (taqrib.ir) · আল-হুওয়াইনীর আলবানী-সমালোচনা (shamela.ws/book/7693/1365) · ‘ইয়ায/দীব্যান (shamela.ws/book/157/5034) · হানাফী ফরয/ওয়াজিব মাপকাঠি — আস-সারখাসী (feqhweb) · কওলুস সাহাবীর বিভাজন (alukah) · আল-মুতলাক্ব ইয়াজরী ‘আলা ইতলাক্বিহী — আল-মাজাল্লা ৬৪ (thahabi.org) · শালতূতের ফতোয়া-উদ্ধৃতি (monms) · দারুল ইফতা মিসর (youm7) · আবুল-হাজ্জের গ্রন্থের পূর্ণপাঠ OCR (archive.org) — <span class="badge index">index</span><br /><a class="url" href="https://taqrib.ir/ar/library/content/6206/3777" target="_blank" rel="noopener">taqrib.ir/ar/library/content/6206/3777</a> · <a class="url" href="https://shamela.ws/book/7693/1365" target="_blank" rel="noopener">shamela.ws/book/7693/1365</a> · <a class="url" href="https://shamela.ws/book/157/5034" target="_blank" rel="noopener">shamela.ws/book/157/5034</a> · <a class="url" href="https://feqhweb.com/vb/threads/13959/" target="_blank" rel="noopener">feqhweb.com/vb/threads/13959</a> · <a class="url" href="https://majles.alukah.net/showthread.php?t=205086&p=995811" target="_blank" rel="noopener">majles.alukah.net — قول الصحابي</a> · <a class="url" href="https://thahabi.org/book/2016/read/4232" target="_blank" rel="noopener">thahabi.org/book/2016/read/4232</a> · <a class="url" href="https://www.youm7.com/story/2020/3/5/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5%D9%81%D8%AA%D8%A7%D8%A1-%D8%AA%D8%B1%D9%83-%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9-%D8%B3%D9%86%D8%A9-%D9%88%D9%84%D9%8A%D8%B3%D8%AA-%D9%88%D8%A7%D8%AC%D8%A8%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88/4658914" target="_blank" rel="noopener">youm7.com — دار الإفتاء: ترك اللحية سنة</a> · <a class="url" href="https://archive.org/stream/101-pdf/101%20pdf%20%D8%B1%D9%81%D8%B9%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D9%82%D8%B5%20%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9%20%D9%88%D8%AD%D9%84%D9%82%D9%87%D8%A7%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%AD%D9%86%D9%81%D9%8A%D8%A9_djvu.txt" target="_blank" rel="noopener">archive.org — أبو الحاج: رفع المرية (OCR)</a></div></li>
+          <li><span class="sn">৩৮</span><div>সালাহ আবুল হাজ্জ, «رفع المرية في قص اللحية وحلقها عند الحنفية» — archive.org পূর্ণ পাঠ (DjVu OCR), প্রকাশক: مركز أنوار العلماء للدراسات — <span class="badge verified">✓ verified live, পূর্ণ পাঠ পড়া হয়েছে ২৯-১১-২০২৬</span><br /><a class="url" href="https://archive.org/stream/101-pdf/101%20pdf%20%D8%B1%D9%81%D8%B9%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D9%82%D8%B5%20%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9%20%D9%88%D8%AD%D9%84%D9%82%D9%87%D8%A7%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%AD%D9%86%D9%81%D9%8A%D8%A9_djvu.txt" target="_blank" rel="noopener">archive.org — رفع المرية (full text)</a></div></li>
+            <li><span class="sn">৩৯</span><div>আবুল হাজ্জের একই গবেষণার পূর্ববর্তী রূপ «حكم قص اللحية وحلقها عند الحنفية» (২০১৫), archive.org; ইংরেজি অনুবাদ <i>Removing the Confusion on the Ruling of Shaving and Shortening the Beard According to the Hanafi School</i>, Sunni Publications, Rotterdam, 2024, ISBN 9789079294350 — <span class="badge index">index</span><br /><a class="url" href="https://archive.org/stream/lionsunna_KASS_AL_LEHYAH/%D8%AD%D9%83%D9%85%20%D9%82%D8%B5%20%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%A9%20%D9%88%D8%AD%D9%84%D9%82%D9%87%D8%A7%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%AD%D9%86%D9%81%D9%8A%D8%A9%20-%20%D8%B5%D9%84%D8%A7%D8%AD%20%D8%A7%D8%A8%D9%88%20%D8%A7%D9%84%D8%AD%D8%A7%D8%AC_djvu.txt" target="_blank" rel="noopener">archive.org — حكم قص اللحية وحلقها عند الحنفية (2015)</a> · <a class="url" href="https://sunnipubs.com/collections/publications/products/removing-the-confusion" target="_blank" rel="noopener">sunnipubs.com — Removing the Confusion</a></div></li>
+          </ol>
+        </section>
+
+        <footer>
+          <p>এই প্রতিবেদনটি গবেষণা-সহায়ক উপাদান — প্রতিটি উদ্ধৃতি মাকালায় ব্যবহারের আগে মূল সূত্রে মিলিয়ে নেওয়া প্রত্যাশিত। লিংকগুলোর মর্যাদা: “verified live” = ২৮–২৯ নভেম্বর ২০২৬-এ সরাসরি খুলে পড়া; “index” = সার্চ-ইনডেক্স থেকে হুবহু নেওয়া URL, পূর্ণ পেজ খোলা হয়নি; কোনো লিংক অনুমান করে তৈরি করা হয়নি। যেখানে কোনো বক্তব্যের প্রসঙ্গ বা সীমা নিয়ে সংশয় ছিল, সেখানে বক্তব্যটি তার প্রসঙ্গসহই উপস্থাপন করা হয়েছে।</p>
+        </footer>
+      </main>
+    </div>
+
+    <script>
+      (function(){
+        // ---- reading progress ----
+        var bar=document.getElementById('progress');
+        function onScroll(){
+          var h=document.documentElement;
+          var max=h.scrollHeight-h.clientHeight;
+          bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+        }
+        document.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+        // ---- scrollspy ----
+        var links=document.querySelectorAll('nav.toc a');
+        var map={};
+        links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+        var secs=document.querySelectorAll('main section[id]');
+        if('IntersectionObserver' in window){
+          var io=new IntersectionObserver(function(entries){
+            entries.forEach(function(e){
+              if(e.isIntersecting){
+                links.forEach(function(a){a.classList.remove('active');});
+                var a=map[e.target.id]; if(a) a.classList.add('active');
+              }
+            });
+          },{rootMargin:'-20% 0px -70% 0px'});
+          secs.forEach(function(s){io.observe(s);});
+        }
+
+        // ---- scholar filter ----
+        var btns=document.querySelectorAll('.fbtn');
+        var cards=document.querySelectorAll('#egypt .card[data-pos]');
+        btns.forEach(function(b){
+          b.addEventListener('click',function(){
+            btns.forEach(function(x){x.classList.remove('on');});
+            b.classList.add('on');
+            var f=b.getAttribute('data-filter');
+            cards.forEach(function(c){
+              c.classList.toggle('hide', f!=='all' && c.getAttribute('data-pos')!==f);
+            });
+          });
+        });
+
+        // ---- copy corrected ijma formulation ----
+        var txt='نقل ابن حزم وابن القطان الاتفاقَ على أن حلق جميع اللحية مثلة لا تجوز، وخالف في العصر الحديث شلتوت ودار الإفتاء المصرية فعدّوه من العادات، والمعتمد عند الشافعية الكراهة';
+        var btn=document.getElementById('copyIjma'), msg=document.getElementById('copyMsg');
+        if(btn){
+          btn.addEventListener('click',function(){
+            function done(){ btn.classList.add('done'); btn.textContent='কপি হয়েছে ✓'; msg.textContent=''; setTimeout(function(){btn.classList.remove('done');btn.textContent='আরবি প্রণালীটি কপি করুন';},2200); }
+            if(navigator.clipboard && navigator.clipboard.writeText){
+              navigator.clipboard.writeText(txt).then(done,function(){ fallback(); });
+            } else { fallback(); }
+            function fallback(){
+              var ta=document.createElement('textarea'); ta.value=txt; ta.style.position='fixed'; ta.style.opacity='0';
+              document.body.appendChild(ta); ta.select();
+              try{ document.execCommand('copy'); done(); }catch(e){ msg.textContent='কপি করা যায়নি — লেখাটি ম্যানুয়ালি কপি করুন।'; }
+              document.body.removeChild(ta);
+            }
+          });
+        }
+
+        // ---- copy usul ready paragraph ----
+        var r2btn=document.getElementById('copyReady2'), r2msg=document.getElementById('copyReady2Msg'), r2para=document.getElementById('readyText2');
+        if(r2btn && r2para){
+          r2btn.addEventListener('click',function(){
+            var r2txt=r2para.textContent.replace(/\s+/g,' ').trim();
+            function r2done(){ r2btn.classList.add('done'); r2btn.textContent='কপি হয়েছে ✓'; r2msg.textContent=''; setTimeout(function(){r2btn.classList.remove('done');r2btn.textContent='উসূলী অনুচ্ছেদটি কপি করুন';},2200); }
+            function r2fallback(){
+              var ta=document.createElement('textarea'); ta.value=r2txt; ta.style.position='fixed'; ta.style.opacity='0';
+              document.body.appendChild(ta); ta.select();
+              try{ document.execCommand('copy'); r2done(); }catch(e){ r2msg.textContent='কপি করা যায়নি — লেখাটি ম্যানুয়ালি কপি করুন।'; }
+              document.body.removeChild(ta);
+            }
+            if(navigator.clipboard && navigator.clipboard.writeText){
+              navigator.clipboard.writeText(r2txt).then(r2done,function(){ r2fallback(); });
+            } else { r2fallback(); }
+          });
+        }
+
+        // ---- copy ready answer (text taken from the rendered paragraph) ----
+        var rbtn=document.getElementById('copyReady'), rmsg=document.getElementById('copyReadyMsg'), rpara=document.getElementById('readyText');
+        if(rbtn && rpara){
+          rbtn.addEventListener('click',function(){
+            var rtxt=rpara.textContent.replace(/\s+/g,' ').trim();
+            function rdone(){ rbtn.classList.add('done'); rbtn.textContent='কপি হয়েছে ✓'; rmsg.textContent=''; setTimeout(function(){rbtn.classList.remove('done');rbtn.textContent='উত্তরটি কপি করুন';},2200); }
+            function rfallback(){
+              var ta=document.createElement('textarea'); ta.value=rtxt; ta.style.position='fixed'; ta.style.opacity='0';
+              document.body.appendChild(ta); ta.select();
+              try{ document.execCommand('copy'); rdone(); }catch(e){ rmsg.textContent='কপি করা যায়নি — লেখাটি ম্যানুয়ালি কপি করুন।'; }
+              document.body.removeChild(ta);
+            }
+            if(navigator.clipboard && navigator.clipboard.writeText){
+              navigator.clipboard.writeText(rtxt).then(rdone,function(){ rfallback(); });
+            } else { rfallback(); }
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
